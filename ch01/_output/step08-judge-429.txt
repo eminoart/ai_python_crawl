@@ -1,0 +1,4 @@
+$ python ch01/fetch.py https://httpbin.org/status/429
+상태 코드: [429]
+도착 주소: https://httpbin.org/status/429
+판정: 너무 많이 요청함

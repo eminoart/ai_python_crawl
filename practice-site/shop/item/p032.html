@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도톰 하프집업 플리스 | 포근결 옷가게</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  header { border-bottom: 1px solid #ddd; }
+  .logo a { color: inherit; text-decoration: none; font-weight: bold; }
+  .product-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .6rem; }
+  .product { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; }
+  .product p { margin: .15rem 0; font-size: .9rem; }
+  .price del { color: #888; margin-right: .3rem; }
+  .price .now { color: #c0392b; }
+  .price .rate { color: #c0392b; font-size: .85rem; margin-left: .3rem; }
+  .rating { color: #555; }
+  .badge { display: inline-block; background: #555; color: #fff; font-size: .75rem; padding: 0 .4rem; border-radius: 4px; margin-left: .3rem; }
+  .pager { margin: 1rem 0; }
+  .pager a, .pager strong { margin-right: .6rem; }
+  dl.info { display: grid; grid-template-columns: 5rem 1fr; gap: .25rem .75rem; }
+  dl.info dt { font-weight: bold; }
+  .review-list { list-style: none; padding: 0; }
+  .review { border-top: 1px solid #eee; padding: .5rem 0; }
+  .review .stars { color: #e67e22; margin-right: .5rem; }
+  .review .date, .review .option { color: #666; font-size: .85rem; margin-right: .5rem; }
+  .review .body { margin: .2rem 0 0; }
+  #more-reviews { display: block; width: 100%; padding: .6rem; font-size: 1rem; margin: 1rem 0; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo"><a href="../index.html">포근결 옷가게</a> · 실습용</p>
+  <p><a href="../list/3.html">목록으로</a></p>
+</header>
+<main>
+  <article class="product-detail" data-product-id="p032">
+    <p class="category">플리스</p>
+    <h1 class="name">도톰 하프집업 플리스</h1>
+    <p class="price">
+      <strong class="now">35,900원</strong>
+    </p>
+    <dl class="info">
+      <dt>색상</dt><dd class="colors">오트밀, 그레이, 아이보리, 차콜</dd>
+      <dt>사이즈</dt><dd class="sizes">M, L, XL</dd>
+      <dt>소재</dt><dd class="material">면 70% · 폴리에스터 30%</dd>
+      <dt>배송</dt><dd class="shipping">오늘 출발 (오후 2시 전 주문)</dd>
+    </dl>
+    <section class="description">
+      <h2>상품 설명</h2>
+      <p>가을부터 봄까지 손이 가는 두께입니다. 지퍼 끝에 덮개를 달아 턱에 닿아도 차갑지 않습니다. 건조기를 쓰면 줄어들 수 있어 권하지 않습니다.</p>
+    </section>
+    <section class="reviews">
+      <h2>리뷰</h2>
+      <p class="review-summary">평점 <span class="avg">4.5</span>
+        · 리뷰 <span class="count">2</span>개</p>
+      <ul class="review-list" id="review-list"></ul>
+      <button type="button" id="more-reviews" hidden>리뷰 더 보기</button>
+    </section>
+  </article>
+</main>
+<footer>
+  <p>이 책의 7장·부록 실습 페이지입니다.
+  상점·상품·가격·리뷰는 모두 실습용으로 지어낸 값이며,
+  리뷰 작성자 정보는 싣지 않았습니다.</p>
+</footer>
+<script>
+  // 리뷰: 페이지를 연 뒤 20개씩 따로 받아 그림(받은 HTML에는 없음)
+  const productId =
+    document.querySelector(".product-detail").dataset.productId;
+  const list = document.querySelector("#review-list");
+  const more = document.querySelector("#more-reviews");
+  let lastPage = 0;
+
+  function addText(parent, tag, className, text) {
+    const element = document.createElement(tag);
+    element.className = className;
+    element.textContent = text;
+    parent.appendChild(element);
+    return element;
+  }
+
+  function makeReview(review) {
+    const item = document.createElement("li");
+    item.className = "review";
+    item.dataset.reviewId = review.id;
+    const stars = "★".repeat(review.rating) +
+      "☆".repeat(5 - review.rating);
+    const mark = addText(item, "span", "stars", stars);
+    mark.dataset.rating = review.rating;
+    addText(item, "span", "date", review.date);
+    addText(item, "span", "option", review.option);
+    addText(item, "p", "body", review.body);
+    return item;
+  }
+
+  async function loadReviews() {
+    more.disabled = true;
+    const url = "../api/reviews/" + productId + "/" +
+      (lastPage + 1) + ".json";
+    const response = await fetch(url);
+    const data = await response.json();
+    if (data.total === 0) {
+      addText(list, "li", "empty", "아직 리뷰가 없습니다.");
+    }
+    for (const review of data.reviews) {
+      list.appendChild(makeReview(review));
+    }
+    lastPage = data.page;
+    if (data.has_more) {
+      more.hidden = false;
+      more.disabled = false;
+    } else {
+      more.remove();  // 마지막 리뷰까지 받으면 버튼이 사라진다
+    }
+  }
+
+  more.addEventListener("click", loadReviews);
+  loadReviews();
+</script>
+</body>
+</html>

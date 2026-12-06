@@ -1,0 +1,17 @@
+$ python _output/llm/validate_demo.py <깨진 날 raw/list-1.html 사본>
+기대 칸(target_json_example의 키): ['제목', '주소', '날짜']
+[함정 흉내] baseSelector '.news-list .card'
+  success=True  base_elements_found=12  field_coverage=100%
+  제목: 12/12 채움, 예 '11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아'
+  주소: 12/12 채움, 예 '/news/article/n020'
+  날짜: 12/12 채움, 예 '15시간 전'
+  issues=[]
+[사람이 고친 schema.json] baseSelector '[data-article-id]'
+  success=True  base_elements_found=8  field_coverage=100%
+  기사id: 8/8 채움, 예 'n020'
+  제목: 8/8 채움, 예 '11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아'
+  주소: 8/8 채움, 예 '/news/article/n020'
+  날짜: 8/8 채움, 예 '2026-12-04T17:55:00+09:00'
+  issues=[]
+generate_schema(validate=True): LLM 호출 1번, 돌려준 스키마 = 함정 흉내 그대로: True, 이 쪽에서 12건
+[종료 코드 0]

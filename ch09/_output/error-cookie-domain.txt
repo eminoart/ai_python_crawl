@@ -1,0 +1,5 @@
+$ python ch09/collect_jobs.py
+목록: 2쪽, 공고 30건
+멈춤: 상세 0/30 받음 (login_once.py로 다시 로그인한 뒤 돌리면 그다음부터)
+이유: 로그인이 풀림 · 2026-12-05 23:16:34 · http://localhost:8800/jobs/login?next=/jobs/posting/j030&reason=required
+로그인 확인 1번 · 풀림 1번

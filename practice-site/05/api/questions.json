@@ -1,0 +1,125 @@
+{
+  "total": 12,
+  "questions": [
+    {
+      "id": "q01",
+      "apt_id": "a01",
+      "apt_name": "가람 늘봄채 1단지",
+      "title": "지하 주차장에서 각 동 엘리베이터로 바로 이어지나요?",
+      "date": "2026-11-02",
+      "answer_count": 2,
+      "internal_id": 48201,
+      "staff_memo": "자주 묻는 질문 후보"
+    },
+    {
+      "id": "q02",
+      "apt_id": "a03",
+      "apt_name": "여울 하람뜰",
+      "title": "1층 필로티 놀이 공간은 비가 와도 쓸 수 있나요?",
+      "date": "2026-11-04",
+      "answer_count": 1,
+      "internal_id": 48207,
+      "staff_memo": ""
+    },
+    {
+      "id": "q03",
+      "apt_id": "a07",
+      "apt_name": "누리 늘봄채 센트럴",
+      "title": "광역버스 정류장까지 실제로 몇 분 걸리나요?",
+      "date": "2026-11-05",
+      "answer_count": 1,
+      "internal_id": 48215,
+      "staff_memo": ""
+    },
+    {
+      "id": "q04",
+      "apt_id": "a09",
+      "apt_name": "별빛 물푸레",
+      "title": "완판이라고 들었는데 계약 취소분이 나오면 알려 주시나요?",
+      "date": "2026-11-07",
+      "answer_count": 2,
+      "internal_id": 48222,
+      "staff_memo": "자주 묻는 질문 후보"
+    },
+    {
+      "id": "q05",
+      "apt_id": "a09",
+      "apt_name": "별빛 물푸레",
+      "title": "단지 셔틀버스는 주말에도 다니나요?",
+      "date": "2026-11-09",
+      "answer_count": 0,
+      "internal_id": 48230,
+      "staff_memo": "운영사 확인 중"
+    },
+    {
+      "id": "q06",
+      "apt_id": "a13",
+      "apt_name": "새벌 늘봄채",
+      "title": "단지 안 초등학교는 입주할 때 바로 문을 여나요?",
+      "date": "2026-11-11",
+      "answer_count": 1,
+      "internal_id": 48236,
+      "staff_memo": ""
+    },
+    {
+      "id": "q07",
+      "apt_id": "a17",
+      "apt_name": "새벌역 솔빛마루",
+      "title": "광역 철도가 열리기 전에 입주하면 가람시까지 어떻게 가나요?",
+      "date": "2026-11-12",
+      "answer_count": 2,
+      "internal_id": 48241,
+      "staff_memo": ""
+    },
+    {
+      "id": "q08",
+      "apt_id": "a21",
+      "apt_name": "푸른내 별무리",
+      "title": "잔여 세대가 0으로 나오는데 다 팔린 건가요?",
+      "date": "2026-11-14",
+      "answer_count": 1,
+      "internal_id": 48250,
+      "staff_memo": ""
+    },
+    {
+      "id": "q09",
+      "apt_id": "a22",
+      "apt_name": "푸른내 물푸레 1단지",
+      "title": "종합병원까지 걸어갈 때 큰길을 건너야 하나요?",
+      "date": "2026-11-16",
+      "answer_count": 1,
+      "internal_id": 48258,
+      "staff_memo": ""
+    },
+    {
+      "id": "q10",
+      "apt_id": "a01",
+      "apt_name": "가람 늘봄채 1단지",
+      "title": "단지 안 작은 도서관은 입주민만 쓸 수 있나요?",
+      "date": "2026-11-18",
+      "answer_count": 3,
+      "internal_id": 48263,
+      "staff_memo": "자주 묻는 질문 후보"
+    },
+    {
+      "id": "q11",
+      "apt_id": "a22",
+      "apt_name": "푸른내 물푸레 1단지",
+      "title": "단지 안 어린이집 두 곳은 정원이 몇 명인가요?",
+      "date": "2026-11-20",
+      "answer_count": 0,
+      "internal_id": 48270,
+      "staff_memo": ""
+    },
+    {
+      "id": "q12",
+      "apt_id": "a03",
+      "apt_name": "여울 하람뜰",
+      "title": "중도금 대출 은행은 정해졌나요?",
+      "date": "2026-11-23",
+      "answer_count": 1,
+      "internal_id": 48277,
+      "staff_memo": ""
+    }
+  ]
+}

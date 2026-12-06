@@ -1,0 +1,3 @@
+$ python ch08/ai_disclosures.py
+요청 로그: 403 5번
+시세표를 다 받지 못했습니다. 1분 뒤 다시.

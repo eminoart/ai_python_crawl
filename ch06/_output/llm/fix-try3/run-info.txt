@@ -1,0 +1,34 @@
+실행 시각(UTC): 2026-12-05T12:26:47Z ~ 2026-12-05T12:28:21Z
+요청 모델(URL): {'gemini-3.5-flash-lite': 27}
+응답 modelVersion: {}
+HTTP 상태별 요청 수: {429: 27}
+200 응답 0건 토큰 합: 입력 0 / 출력 0 / 생각 0
+
+단지 | 상태 | modelVersion | 입력 | 출력 | 응답 앞부분
+a01 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a01 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a01 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a02 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a02 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a02 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a03 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a03 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a03 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a04 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a04 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a04 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a05 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a05 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a05 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a06 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a06 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a06 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a07 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a07 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a07 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a08 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a08 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a08 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a09 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a09 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a09 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill

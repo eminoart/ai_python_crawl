@@ -1,0 +1,15 @@
+1. 기본(강좌명)	.name
+1. 기본(강좌명, 또는)	h3.name
+1. 기본(일정)	.schedule
+1. 기본(일정, 또는)	p.schedule
+1. 기본(수강료)	.fee
+1. 기본(수강료, 또는)	p.fee
+2-① 강좌 목록만(카드)	.course-list .course
+2-① 강좌 목록만(강좌명)	.course-list .name
+2-① 강좌 목록만(일정)	.course-list .schedule
+2-① 강좌 목록만(수강료)	.course-list .fee
+2-② 추천 포함(카드)	.course
+2-② 추천 포함(강좌명)	.course .name
+2-② 추천 포함(일정)	.course .schedule
+2-② 추천 포함(수강료)	.course .fee
+예시 코드(카드)	.course-list .course

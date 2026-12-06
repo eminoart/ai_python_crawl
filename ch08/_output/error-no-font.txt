@@ -1,0 +1,536 @@
+$ python ch08/chart.py
+거래일: 2026-12-04(금) 장 마감 기준(가상 데이터)
+검수 통과 10/10행으로 그립니다.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44144 (\N{HANGUL SYLLABLE GEO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47000 (\N{HANGUL SYLLABLE RAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47049 (\N{HANGUL SYLLABLE RYANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 54889 (\N{HANGUL SYLLABLE HWANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 52572 (\N{HANGUL SYLLABLE COE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44540 (\N{HANGUL SYLLABLE GEUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44277 (\N{HANGUL SYLLABLE GONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51080 (\N{HANGUL SYLLABLE ISS}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 45716 (\N{HANGUL SYLLABLE NEUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51333 (\N{HANGUL SYLLABLE JONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47785 (\N{HANGUL SYLLABLE MOG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47932 (\N{HANGUL SYLLABLE MUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 48708 (\N{HANGUL SYLLABLE BI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 45720 (\N{HANGUL SYLLABLE NEUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 54644 (\N{HANGUL SYLLABLE HAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 50868 (\N{HANGUL SYLLABLE UN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 49828 (\N{HANGUL SYLLABLE SEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 54168 (\N{HANGUL SYLLABLE PE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 50696 (\N{HANGUL SYLLABLE YE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44536 (\N{HANGUL SYLLABLE GEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 45208 (\N{HANGUL SYLLABLE NA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51228 (\N{HANGUL SYLLABLE JE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 45796 (\N{HANGUL SYLLABLE DA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 49564 (\N{HANGUL SYLLABLE SOM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44172 (\N{HANGUL SYLLABLE GE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51592 (\N{HANGUL SYLLABLE JEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 50500 (\N{HANGUL SYLLABLE A}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 46988 (\N{HANGUL SYLLABLE RAM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47700 (\N{HANGUL SYLLABLE ME}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 46356 (\N{HANGUL SYLLABLE DI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 52860 (\N{HANGUL SYLLABLE KAL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 46944 (\N{HANGUL SYLLABLE DDI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 53552 (\N{HANGUL SYLLABLE TEO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 48148 (\N{HANGUL SYLLABLE BA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 50724 (\N{HANGUL SYLLABLE O}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47492 (\N{HANGUL SYLLABLE REUM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 46300 (\N{HANGUL SYLLABLE DEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 51312 (\N{HANGUL SYLLABLE JO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 49440 (\N{HANGUL SYLLABLE SEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 50557 (\N{HANGUL SYLLABLE YAG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 46028 (\N{HANGUL SYLLABLE DOL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 45320 (\N{HANGUL SYLLABLE NEO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 46308 (\N{HANGUL SYLLABLE DEUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 54540 (\N{HANGUL SYLLABLE PEUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 47112 (\N{HANGUL SYLLABLE RE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44552 (\N{HANGUL SYLLABLE GEUM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 50948 (\N{HANGUL SYLLABLE WI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 45936 (\N{HANGUL SYLLABLE DE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:39: UserWarning: Glyph 44148 (\N{HANGUL SYLLABLE GEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47932 (\N{HANGUL SYLLABLE MUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 48708 (\N{HANGUL SYLLABLE BI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 45720 (\N{HANGUL SYLLABLE NEUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 54644 (\N{HANGUL SYLLABLE HAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 50868 (\N{HANGUL SYLLABLE UN}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 49828 (\N{HANGUL SYLLABLE SEU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 54168 (\N{HANGUL SYLLABLE PE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 50696 (\N{HANGUL SYLLABLE YE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44536 (\N{HANGUL SYLLABLE GEU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 45208 (\N{HANGUL SYLLABLE NA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51228 (\N{HANGUL SYLLABLE JE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 45796 (\N{HANGUL SYLLABLE DA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 49564 (\N{HANGUL SYLLABLE SOM}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44172 (\N{HANGUL SYLLABLE GE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51076 (\N{HANGUL SYLLABLE IM}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51592 (\N{HANGUL SYLLABLE JEU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 50500 (\N{HANGUL SYLLABLE A}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 46988 (\N{HANGUL SYLLABLE RAM}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47700 (\N{HANGUL SYLLABLE ME}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 46356 (\N{HANGUL SYLLABLE DI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 52860 (\N{HANGUL SYLLABLE KAL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 46944 (\N{HANGUL SYLLABLE DDI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 53552 (\N{HANGUL SYLLABLE TEO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 48148 (\N{HANGUL SYLLABLE BA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 50724 (\N{HANGUL SYLLABLE O}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47492 (\N{HANGUL SYLLABLE REUM}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 46300 (\N{HANGUL SYLLABLE DEU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51312 (\N{HANGUL SYLLABLE JO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 49440 (\N{HANGUL SYLLABLE SEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 50557 (\N{HANGUL SYLLABLE YAG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 46028 (\N{HANGUL SYLLABLE DOL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 45320 (\N{HANGUL SYLLABLE NEO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 46308 (\N{HANGUL SYLLABLE DEUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 54540 (\N{HANGUL SYLLABLE PEUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47112 (\N{HANGUL SYLLABLE RE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44552 (\N{HANGUL SYLLABLE GEUM}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44144 (\N{HANGUL SYLLABLE GEO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47000 (\N{HANGUL SYLLABLE RAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47049 (\N{HANGUL SYLLABLE RYANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 50948 (\N{HANGUL SYLLABLE WI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51333 (\N{HANGUL SYLLABLE JONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 47785 (\N{HANGUL SYLLABLE MOG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 45936 (\N{HANGUL SYLLABLE DE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 54889 (\N{HANGUL SYLLABLE HWANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 52572 (\N{HANGUL SYLLABLE COE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44540 (\N{HANGUL SYLLABLE GEUN}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44277 (\N{HANGUL SYLLABLE GONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 51080 (\N{HANGUL SYLLABLE ISS}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 45716 (\N{HANGUL SYLLABLE NEUN}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+/home/user/crawling-lab/ch08/chart.py:40: UserWarning: Glyph 44148 (\N{HANGUL SYLLABLE GEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+저장: chart.png

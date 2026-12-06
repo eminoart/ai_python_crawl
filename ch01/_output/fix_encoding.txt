@@ -1,0 +1,6 @@
+$ python ch01/fix_encoding.py
+content-type: text/html
+requests가 고른 인코딩: ISO-8859-1
+깨진 글자 Â£ 수: 20
+utf-8로 다시 읽은 뒤 Â£ 수: 0
+£ 수: 20

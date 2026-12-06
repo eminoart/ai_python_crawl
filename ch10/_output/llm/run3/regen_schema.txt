@@ -1,0 +1,32 @@
+$ python ch10/regen_schema.py
+{
+  "name": "News Articles",
+  "baseSelector": ".news-list > .card",
+  "baseFields": [
+    {
+      "name": "article_id",
+      "type": "attribute",
+      "attribute": "data-article-id"
+    }
+  ],
+  "fields": [
+    {
+      "name": "제목",
+      "selector": ".tit a",
+      "type": "text"
+    },
+    {
+      "name": "주소",
+      "selector": ".tit a",
+      "type": "attribute",
+      "attribute": "href"
+    },
+    {
+      "name": "날짜",
+      "selector": ".time",
+      "type": "text"
+    }
+  ]
+}
+이 쪽에서 뽑힌 항목: 12건 → schema_ai.json
+토큰: 입력 13,270 / 출력 1,119 (gemini/gemini-3.5-flash-lite)

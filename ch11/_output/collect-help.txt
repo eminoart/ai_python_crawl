@@ -1,0 +1,11 @@
+$ python .claude/skills/news-collector/scripts/collect.py --help
+usage: collect.py [-h] [--selectors SELECTORS] [--out OUT]
+
+'새록' 기사·댓글 수집
+
+options:
+  -h, --help            show this help message and exit
+  --selectors SELECTORS
+                        고친 안(proposals/<폴더>/selectors.json). 없으면 승인된 셀렉터
+  --out OUT             결과 폴더(기본 data). --selectors를 주면 proposals/<폴더>
+[종료 코드 0]

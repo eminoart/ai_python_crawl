@@ -1,0 +1,2 @@
+$ cp proposals/2026-12-06/selectors.json .claude/skills/news-collector/scripts/
+[종료 코드 0]

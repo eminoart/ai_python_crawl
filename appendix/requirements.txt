@@ -1,0 +1,11 @@
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+pandas==3.1.2
+playwright==1.65.3
+crawl4ai==0.9.6
+pydantic==2.14.4
+python-dotenv==1.2.4
+matplotlib==3.11.2
+httpx==0.29.0
+scrapy==2.20.0

@@ -1,0 +1,16 @@
+{
+  "article_id": "n009",
+  "page": 1,
+  "per_page": 5,
+  "total": 1,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c034",
+      "nickname": "등산***",
+      "written_at": "2026-12-02 10:57",
+      "text": "결국 소비자 가격이 오르겠네요.",
+      "likes": 32
+    }
+  ]
+}

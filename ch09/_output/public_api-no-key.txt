@@ -1,0 +1,2 @@
+$ python ch09/public_api.py
+DATA_GO_KR_KEY가 없습니다. ch09/.env를 보세요.

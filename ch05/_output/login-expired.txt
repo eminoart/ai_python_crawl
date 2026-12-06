@@ -1,0 +1,2 @@
+$ python ch05/browser_collect.py
+로그인이 풀렸습니다. save_login.py부터 다시

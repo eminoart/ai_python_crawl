@@ -1,0 +1,16 @@
+# 실행하면 생기는 파일(저장소에 올리지 않음)
+# .env에는 API 키가 들어 있다. 비밀번호처럼 다룬다.
+.env
+/raw/
+/news.csv
+/comments.csv
+/news_log.json
+/news_css.csv
+/news_css_log.json
+/baseline.json
+/check_log.csv
+/schema_ai.json
+/reactions.csv
+/reactions_review.csv
+/chart.png
+__pycache__/

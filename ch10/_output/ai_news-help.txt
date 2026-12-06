@@ -1,0 +1,12 @@
+$ python ch10/ai_news.py --help
+usage: ai_news.py [-h] [--base-url BASE_URL] [schema]
+
+목록을 CSS 스키마로
+
+positional arguments:
+  schema               스키마 파일(ch10 폴더 기준)
+
+options:
+  -h, --help           show this help message and exit
+  --base-url BASE_URL  서버 주소
+[종료 코드 0]

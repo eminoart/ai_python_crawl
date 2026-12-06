@@ -1,0 +1,8 @@
+$ python ch10/ai_news.py
+스키마: schema.json (기준 셀렉터 [data-article-id])
+목록 1쪽: 8건
+목록 2쪽: 8건
+목록 3쪽: 4건
+요청 로그: 200 3번
+news_css.csv 20행 저장 (약 4초)
+[종료 코드 0]

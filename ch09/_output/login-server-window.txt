@@ -1,0 +1,10 @@
+모의 서버를 켰습니다: http://localhost:8800/
+  8장 /stock/ 가상 시세·공시: http://localhost:8800/stock/
+  9장 /jobs/ 가상 채용 공고: http://localhost:8800/jobs/
+  10·11장 /news/ 가상 뉴스(v1 레이아웃): http://localhost:8800/news/
+  robots.txt: http://localhost:8800/robots.txt
+끄려면 이 창에서 Ctrl+C를 누르세요.
+23:13:19  200  GET /jobs/login
+23:13:19  404  GET /favicon.ico
+23:13:19  303  POST /jobs/login
+23:13:19  200  GET /jobs/

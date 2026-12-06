@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "제공해주신 HTML 구조를 바탕으로 **강좌명, 일정, 수강료**를 추출하기 위한 CSS 셀렉터입니다.\n\n상황에 맞게 아래 선택자 중 적절한 것을 선택하여 사용하시면 됩니다.\n\n---\n\n### 1. 기본 CSS 셀렉터 (각 요소 직접 지정)\n\n* **강좌명:** `.name` (또는 `h3.name`)\n* **일정:** `.schedule` (또는 `p.schedule`)\n* **수강료:** `.fee` (또는 `p.fee`)\n\n---\n\n### 2. 범위(Scope)별 상세 셀렉터\n\n크롤링 목적에 따라 영역을 제한할 수 있습니다.\n\n#### ① 메인 '강좌 목록'만 추출할 경우 (추천 강좌 제외)\n* **강좌 카드 전체:** `.course-list .course`\n* **강좌명:** `.course-list .name`\n* **일정:** `.course-list .schedule`\n* **수강료:** `.course-list .fee`\n\n#### ② 추천 강좌를 포함한 페이지 전체 강좌를 추출할 경우\n* **강좌 카드 전체:** `.course`\n* **강좌명:** `.course .name`\n* **일정:** `.course .schedule`\n* **수강료:** `.course .fee`\n\n---\n\n### 💡 파이썬(BeautifulSoup 등) 크롤링 팁\n\n데이터가 엉키지 않도록 먼저 **강좌 카드(`.course`) 단위로 반복문**을 돌린 후, 내부에서 상대 셀렉터로 값을 가져오는 것이 좋습니다.\n\n```python\n# BeautifulSoup 사용 예시\ncourses = soup.select('.course-list .course')\n\nfor course in courses:\n    name = course.select_one('.name').text\n    schedule = course.select_one('.schedule').text\n    fee = course.select_one('.fee').text\n    \n    print(f\"강좌명: {name} | 일정: {schedule} | 수강료: {fee}\")\n```",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 2238,
+    "candidatesTokenCount": 449,
+    "totalTokenCount": 3608,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2238
+      }
+    ],
+    "thoughtsTokenCount": 921,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "TYETa9aCK-KX_uMPm5zKsA0"
+}

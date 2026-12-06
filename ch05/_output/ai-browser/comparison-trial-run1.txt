@@ -1,0 +1,26 @@
+$ python make_comparison.py http://127.0.0.1:8766 auth.json <작업 폴더> run1   # 시작 2026-12-05T06:24:10Z
+[run1] 요청 모델 gemini-3.5-flash
+  1회 2026-12-05T06:24:10Z   31.9초  종료 코드 0  weekly_deals.csv 0행
+      특가 JSON 요청: []
+      [관찰] 닫기 직전 화면 없음
+  2회 2026-12-05T06:24:42Z   31.7초  종료 코드 0  weekly_deals.csv 0행
+      특가 JSON 요청: []
+      [관찰] 닫기 직전 화면 없음
+  3회 2026-12-05T06:25:14Z    1.4초  종료 코드 0  weekly_deals.csv 0행
+      특가 JSON 요청: []
+      [관찰] 닫기 직전 화면 없음
+
+
+# 위 집계의 "특가 JSON 요청: []", "닫기 직전 화면 없음"은 실행기 버그(xvfb-run이 stderr를
+# stdout에 합치는데 stderr만 읽음) 때문이다. 고친 뒤 run1~4를 다시 돌린 것이 comparison.txt다.
+# 이 첫 시도의 run1/stdout-1.txt는 다시 돌릴 때 덮어써졌다. 덮어쓰기 전에 화면에 찍은 내용을
+# 아래에 그대로 옮긴다. 2·3회 stdout은 남지 않았다.
+$ python ai_code.py   # 2026-12-05T06:24:10Z, 종료 코드 0, 31.9초
+페이지로 이동 중...
+[관찰   1.0초] 요청 deals-1.json
+'더 보기' 버튼을 끝까지 누릅니다...
+모든 상품 로드 완료.
+데이터 추출 중...
+총 0개의 상품을 수집했습니다.
+성공적으로 'weekly_deals.csv' 파일에 저장되었습니다.
+[관찰  31.6초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 10, 'total': '총 37건', 'more': '더 보기', 'notice_open': True}

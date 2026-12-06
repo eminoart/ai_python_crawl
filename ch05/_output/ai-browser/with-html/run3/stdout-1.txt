@@ -1,0 +1,12 @@
+$ python ai_code.py   # 2026-12-05T06:30:09Z, 종료 코드 0, 10.9초
+페이지에 접속 중입니다...
+안내 팝업을 닫았습니다.
+모든 특가 목록을 불러오는 중입니다 (시간이 조금 걸릴 수 있습니다)...
+[관찰   1.1초] 요청 deals-1.json
+[관찰   2.5초] 요청 deals-2.json
+[관찰   4.2초] 요청 deals-3.json
+[관찰   5.9초] 요청 deals-4.json
+모든 목록 로딩 완료! 데이터를 수집합니다.
+총 37건의 특가 상품 수집 완료.
+성공적으로 'weekly_deals.csv' 파일로 저장되었습니다.
+[관찰  10.6초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}

@@ -1,0 +1,3 @@
+$ python ch08/collect_async.py
+요청 로그: 200 30번
+quotes_async.csv에 30행 저장 (30.6초)

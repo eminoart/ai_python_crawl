@@ -1,0 +1,8 @@
+$ python .claude/skills/news-collector/scripts/set_baseline.py --help
+usage: set_baseline.py [-h]
+
+오늘 결과를 새 기준으로(사람만, 통과할 때만 저장)
+
+options:
+  -h, --help  show this help message and exit
+[종료 코드 0]

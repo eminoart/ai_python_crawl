@@ -1,0 +1,33 @@
+모의 서버를 켰습니다: http://localhost:8800/
+  8장 /stock/ 가상 시세·공시: http://localhost:8800/stock/
+  9장 /jobs/ 가상 채용 공고: http://localhost:8800/jobs/
+  10·11장 /news/ 가상 뉴스(v1 레이아웃): http://localhost:8800/news/
+  robots.txt: http://localhost:8800/robots.txt
+  로그인 유지 시간(/jobs/): 30초
+끄려면 이 창에서 Ctrl+C를 누르세요.
+23:15:58  200  GET /jobs/login
+23:15:58  404  GET /favicon.ico
+23:15:58  303  POST /jobs/login
+23:15:58  200  GET /jobs/
+23:16:05  200  GET /jobs/?page=1
+23:16:05  404  GET /favicon.ico
+23:16:06  200  GET /jobs/?page=2
+23:16:08  200  GET /jobs/posting/j030
+23:16:09  200  GET /jobs/posting/j029
+23:16:10  200  GET /jobs/posting/j028
+23:16:11  200  GET /jobs/posting/j027
+23:16:13  200  GET /jobs/posting/j026
+23:16:14  200  GET /jobs/posting/j025
+23:16:15  200  GET /jobs/posting/j024
+23:16:16  200  GET /jobs/posting/j023
+23:16:17  200  GET /jobs/posting/j022
+23:16:19  200  GET /jobs/posting/j021
+23:16:20  200  GET /jobs/posting/j020
+23:16:21  200  GET /jobs/posting/j019
+23:16:22  200  GET /jobs/posting/j018
+23:16:23  200  GET /jobs/posting/j017
+23:16:25  200  GET /jobs/posting/j016
+23:16:26  200  GET /jobs/posting/j015
+23:16:27  200  GET /jobs/posting/j014
+23:16:28  302  GET /jobs/posting/j013
+23:16:28  200  GET /jobs/login?next=/jobs/posting/j013&reason=expired

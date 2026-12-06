@@ -1,0 +1,139 @@
+Playwright로 https://crawlingstudy-dd3c9.web.app/06/ 의 '더 보기'를 끝까지 눌러 이번 주 특가 목록을 모두 CSV로 저장하는 파이썬 코드를 짜 줘(로그인 상태는 auth.json에 저장해 뒀어).
+
+<html lang="ko"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 주 특가 | 늘쉼 파트너 포털</title>
+<script>
+  // 로그인하지 않았거나 로그인이 만료됐으면 로그인 쪽으로 보낸다
+  (function () {
+    var saved = null;
+    try {
+      saved = JSON.parse(localStorage.getItem("partner_login"));
+    } catch (error) {
+      saved = null;
+    }
+    if (!saved || !(saved.expires > Date.now())) {
+      localStorage.removeItem("partner_login");
+      location.replace("login.html");
+    }
+  })();
+</script>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; }
+  .account { font-size: .9rem; color: #555; }
+  .total { font-weight: bold; }
+  .deal-list { list-style: none; padding: 0; }
+  .deal { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
+  .deal .name { margin: 0; font-size: 1.05rem; }
+  .deal p { margin: .1rem 0; font-size: .9rem; }
+  .deal .price { color: #c0392b; font-weight: bold; }
+  #more { display: block; width: 100%; padding: .6rem; font-size: 1rem; margin: 1rem 0; }
+  .notice-backdrop { position: fixed; inset: 0; background: rgba(0, 0, 0, .45); display: flex; align-items: center; justify-content: center; }
+  .notice-backdrop[hidden] { display: none; }
+  .notice-box { background: #fff; border-radius: 8px; padding: 1rem 1.25rem; max-width: 22rem; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo">늘쉼 파트너 포털 · 제휴 여행사 전용</p>
+  <p class="account">실습 계정 demo
+    <button type="button" id="logout">로그아웃</button></p>
+</header>
+<main>
+  <h1>이번 주 특가 목록</h1>
+  <p class="total" id="deal-total">총 37건</p>
+  <ul class="deal-list" id="deal-list"><li class="deal" data-deal-id="d01"><h3 class="name">여울 한옥 늘봄재</h3><p class="region">가람시 여울동</p><p class="room">온돌방(2인)</p><p class="price">89,000원</p><p class="stay">12월 8일~12월 11일 투숙</p></li><li class="deal" data-deal-id="d02"><h3 class="name">솔빛 시티호텔</h3><p class="region">가람시 솔빛동</p><p class="room">스탠다드 더블</p><p class="price">72,000원</p><p class="stay">12월 8일~12월 14일 투숙</p></li><li class="deal" data-deal-id="d03"><h3 class="name">파도소리 펜션</h3><p class="region">누리시 바다마을</p><p class="room">오션뷰 트윈</p><p class="price">118,000원</p><p class="stay">12월 9일~12월 12일 투숙</p></li><li class="deal" data-deal-id="d04"><h3 class="name">윗마을 별빛 캠핑장</h3><p class="region">누리시 윗마을</p><p class="room">글램핑 텐트(4인)</p><p class="price">99,000원</p><p class="stay">12월 12일~12월 14일 투숙</p></li><li class="deal" data-deal-id="d05"><h3 class="name">강변 물결 호텔</h3><p class="region">새벌시 강변동</p><p class="room">디럭스 트윈</p><p class="price">105,000원</p><p class="stay">12월 8일~12월 12일 투숙</p></li><li class="deal" data-deal-id="d06"><h3 class="name">숲골 나무집</h3><p class="region">새벌시 숲골</p><p class="room">복층 독채(4인)</p><p class="price">159,000원</p><p class="stay">12월 12일~12월 14일 투숙</p></li><li class="deal" data-deal-id="d07"><h3 class="name">온천동 따순물 리조트</h3><p class="region">다온시 온천동</p><p class="room">패밀리 스위트</p><p class="price">189,000원</p><p class="stay">12월 8일~12월 14일 투숙</p></li><li class="deal" data-deal-id="d08"><h3 class="name">호숫가 물안개 펜션</h3><p class="region">다온시 호숫가</p><p class="room">호수뷰 더블</p><p class="price">94,000원</p><p class="stay">12월 10일~12월 13일 투숙</p></li><li class="deal" data-deal-id="d09"><h3 class="name">산마루 구름쉼터</h3><p class="region">하늬군 산마루</p><p class="room">온돌방(4인)</p><p class="price">81,000원</p><p class="stay">12월 8일~12월 11일 투숙</p></li><li class="deal" data-deal-id="d10"><h3 class="name">솔미섬 바람결 민박</h3><p class="region">솔미섬</p><p class="room">바다뷰 온돌방</p><p class="price">67,000원</p><p class="stay">12월 11일~12월 14일 투숙</p></li></ul>
+  <button type="button" id="more">더 보기</button>
+</main>
+
+<div class="notice-backdrop" id="notice" role="dialog" aria-label="이번 주 안내">
+  <div class="notice-box">
+    <h2>이번 주 안내</h2>
+    <p>특가 객실은 선착순입니다. 고객 예약을 확정하기 전에
+      남은 객실을 숙소에 한 번 더 확인해 주세요.</p>
+    <button type="button" id="notice-close">닫기</button>
+  </div>
+</div>
+
+<footer>
+  <p>연습용 가짜 로그인입니다. 정적 사이트라 데이터 파일(<code>data/</code>
+  아래 JSON)은 로그인 없이도 열립니다. 실제 서비스에서 로그인을 건너뛰는
+  방법을 가르치려는 페이지가 아닙니다.</p>
+  <p>『파이썬 크롤링, AI에게 맡기고 검수하기』 5장 실습 페이지입니다.
+  회사·숙소·지명·가격은 모두 실습용으로 지어낸 값입니다.
+  느린 서버를 흉내 내려고 목록을 받을 때마다 0.3~2.5초를 일부러 기다립니다.</p>
+</footer>
+
+<script>
+  const list = document.querySelector("#deal-list");
+  const total = document.querySelector("#deal-total");
+  const more = document.querySelector("#more");
+  let lastPage = 0;
+
+  function won(price) {
+    return price.toLocaleString("ko-KR") + "원";
+  }
+
+  function makeCard(deal) {
+    const card = document.createElement("li");
+    card.className = "deal";
+    card.dataset.dealId = deal.id;
+    const parts = [
+      ["h3", "name", deal.name],
+      ["p", "region", deal.region],
+      ["p", "room", deal.room],
+      ["p", "price", won(deal.price)],
+      ["p", "stay", deal.stay + " 투숙"],
+    ];
+    for (const [tag, cls, text] of parts) {
+      const node = document.createElement(tag);
+      node.className = cls;
+      node.textContent = text;
+      card.appendChild(node);
+    }
+    return card;
+  }
+
+  function slowDown() {
+    // 느린 서버 흉내: 0.3~2.5초 무작위
+    const ms = 300 + Math.random() * 2200;
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+
+  async function loadNext() {
+    more.disabled = true;
+    more.textContent = "불러오는 중…";
+    await slowDown();
+    const response = await fetch("data/deals-" + (lastPage + 1) + ".json");
+    const data = await response.json();
+    const cards = document.createDocumentFragment();
+    for (const deal of data.deals) {
+      cards.appendChild(makeCard(deal));
+    }
+    list.appendChild(cards);
+    lastPage = data.page;
+    total.textContent = "총 " + data.total + "건";
+    if (data.has_more) {
+      more.disabled = false;
+      more.textContent = "더 보기";
+    } else {
+      more.remove();  // 끝까지 불러오면 버튼이 사라진다
+    }
+  }
+
+  more.addEventListener("click", loadNext);
+  document.querySelector("#notice-close").addEventListener("click", () => {
+    document.querySelector("#notice").hidden = true;
+  });
+  document.querySelector("#logout").addEventListener("click", () => {
+    localStorage.removeItem("partner_login");
+    location.replace("login.html");
+  });
+  loadNext();
+</script>
+
+
+</body></html>

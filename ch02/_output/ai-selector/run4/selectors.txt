@@ -1,0 +1,7 @@
+1. 개별 항목(강좌명)	.course .name
+1. 개별 항목(강좌명, 또는)	.course h3
+1. 개별 항목(일정)	.course .schedule
+1. 개별 항목(수강료)	.course .fee
+2. 카드 단위(카드)	.course
+참고(강좌 목록만)	.course-list .course
+참고(추천)	.recommend .course

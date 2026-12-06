@@ -1,0 +1,54 @@
+--- ch07/ai_reviews.py
++++ ch07/ai_reviews.py (영어 키 실험)
+@@ -55,13 +55,13 @@
+ 
+ 
+ class Review(BaseModel):
+-    리뷰id: str = Field(description="리뷰 제목 자리에 적힌 번호(예: r0001)")
+-    감정: Literal["긍정", "부정", "섞임"] = Field(
++    review_id: str = Field(description="리뷰 제목 자리에 적힌 번호(예: r0001)")
++    sentiment: Literal["긍정", "부정", "섞임"] = Field(
+         description="리뷰 글 전체의 감정. 좋은 점과 아쉬운 점이 함께면 섞임")
+-    장점: str = Field(description="좋다고 한 점을 짧게. 없으면 빈칸")
+-    단점: list[COMPLAINTS] = Field(
++    pros: str = Field(description="좋다고 한 점을 짧게. 없으면 빈칸")
++    cons: list[COMPLAINTS] = Field(
+         description="아쉽다고 한 점의 종류. 없으면 빈 목록")
+-    사이즈: Literal["작다", "크다", "맞다", "없음"] = Field(
++    size: Literal["작다", "크다", "맞다", "없음"] = Field(
+         description="사이즈 이야기. 사이즈 언급이 없으면 없음")
+ 
+ 
+@@ -131,7 +131,7 @@
+         bad = [item for item in items if item.get("error")]
+         if bad:  # success가 True여도 LLM 오류가 숨어 있을 수 있다
+             error = str(bad[0].get("content"))[:200]
+-    found = {item.get("리뷰id"): item for item in items}
++    found = {item.get("review_id"): item for item in items}
+     rows = []
+     for review in batch:
+         item = found.get(review["id"], {})
+@@ -139,10 +139,10 @@
+             "리뷰id": review["id"],
+             "상품번호": review["product_id"],
+             "별점": review["rating"],  # 별점은 원본에서(AI에 넘기지 않음)
+-            "감정": item.get("감정"),
+-            "장점": item.get("장점"),
+-            "단점": ", ".join(item.get("단점") or []),
+-            "사이즈": item.get("사이즈"),
++            "감정": item.get("sentiment"),
++            "장점": item.get("pros"),
++            "단점": ", ".join(item.get("cons") or []),
++            "사이즈": item.get("size"),
+             "오류": error or (None if item else "AI 결과에 없음"),
+         })
+     return rows
+@@ -190,7 +190,7 @@
+     started = time.time()
+     browser = BrowserConfig(user_agent=USER_AGENT, verbose=False)
+     async with AsyncWebCrawler(config=browser) as crawler:
+-        rows, info = await crawl_list(crawler)
++        rows, info = [], {'멈춘이유': '-', '쪽': 0, '총개수': None}
+         print(f"멈춘 이유: {info['멈춘이유']} / {info['쪽']}쪽 "
+               f"(페이지: {info['총개수']})")
+         CSS_INFO.write_text(json.dumps(info, ensure_ascii=False),

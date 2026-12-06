@@ -1,0 +1,41 @@
+$ python -m pytest -v   (appendix/ 폴더에서, requirements-test.txt를 설치한 새 venv. 네트워크 테스트는 RUN_NETWORK=1일 때만)
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- <새 venv>/bin/python
+rootdir: <저장소>/books/web-crawling/code/appendix
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 29 items
+
+tests/test_run_daily.py::test_uses_chapter7_file_unchanged PASSED        [  3%]
+tests/test_run_daily.py::test_pass_day PASSED                            [  6%]
+tests/test_run_daily.py::test_pass_output_lines PASSED                   [ 10%]
+tests/test_run_daily.py::test_broken_day_keeps_html_not_csv PASSED       [ 13%]
+tests/test_run_daily.py::test_broken_day_does_not_overwrite_good_csv PASSED [ 17%]
+tests/test_run_daily.py::test_price_shape_change_is_broken PASSED        [ 20%]
+tests/test_run_daily.py::test_failed_day_resumes_same_day PASSED         [ 24%]
+tests/test_run_daily.py::test_next_day_starts_fresh PASSED               [ 27%]
+tests/test_run_daily.py::test_server_down_is_failed PASSED               [ 31%]
+tests/test_run_daily.py::test_failed_rerun_keeps_earlier_html PASSED     [ 34%]
+tests/test_run_daily.py::test_rerun_after_raw1_deleted PASSED            [ 37%]
+tests/test_run_daily.py::test_deployed_site SKIPPED (RUN_NETWORK=1 ...)  [ 41%]
+tests/test_shop_spider.py::test_cards_match_chapter7[1] PASSED           [ 44%]
+tests/test_shop_spider.py::test_cards_match_chapter7[2] PASSED           [ 48%]
+tests/test_shop_spider.py::test_cards_match_chapter7[3] PASSED           [ 51%]
+tests/test_shop_spider.py::test_cards_match_chapter7[4] PASSED           [ 55%]
+tests/test_shop_spider.py::test_cards_match_chapter7[5] PASSED           [ 58%]
+tests/test_shop_spider.py::test_cards_match_chapter7[6] PASSED           [ 62%]
+tests/test_shop_spider.py::test_cards_match_chapter7[7] PASSED           [ 65%]
+tests/test_shop_spider.py::test_cards_match_chapter7[8] PASSED           [ 68%]
+tests/test_shop_spider.py::test_cards_match_chapter7[9] PASSED           [ 72%]
+tests/test_shop_spider.py::test_cards_match_chapter7[10] PASSED          [ 75%]
+tests/test_shop_spider.py::test_same_selectors_and_address_as_chapter7 PASSED [ 79%]
+tests/test_shop_spider.py::test_parse_follows_next_link PASSED           [ 82%]
+tests/test_shop_spider.py::test_parse_stops_on_last_page PASSED          [ 86%]
+tests/test_shop_spider.py::test_polite_settings PASSED                   [ 89%]
+tests/test_shop_spider.py::test_runspider_makes_same_csv PASSED          [ 93%]
+tests/test_shop_spider.py::test_runspider_obeys_robots PASSED            [ 96%]
+tests/test_shop_spider.py::test_runspider_404_overwrites_with_partial PASSED [100%]
+
+======================== 28 passed, 1 skipped in 8.55s =========================
+(종료 코드 0)

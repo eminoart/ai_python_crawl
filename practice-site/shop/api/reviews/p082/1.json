@@ -1,0 +1,16 @@
+{
+  "product_id": "p082",
+  "page": 1,
+  "per_page": 20,
+  "total": 1,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0729",
+      "rating": 5,
+      "date": "2026-11-13",
+      "option": "브라운 / S",
+      "body": "고민하다 샀는데 사길 잘했어요."
+    }
+  ]
+}

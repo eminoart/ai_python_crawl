@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>소비자 체감 경기 두 달째 제자리… 연말 소비 &#x27;신중 모드&#x27; - 아침뜰일보(가상)</title>
+<style>
+body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
+       padding: 16px; line-height: 1.6; color: #222; }
+header a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
+.up { color: #c62828; } .down { color: #1565c0; }
+nav.pager a, nav.pager strong { margin: 0 4px; }
+footer { margin-top: 32px; font-size: 0.85em; color: #666; }
+code { background: #f3f3f3; padding: 1px 4px; }
+
+body { max-width: 1040px; background: #fafafa; }
+.news-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.card { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px;
+        padding: 12px; }
+.card .tit { display: block; font-size: 1.05em; margin: 0 0 4px; }
+.card-meta { color: #777; font-size: 0.85em; }
+.card-meta > * { margin-right: 8px; }
+.related-news { margin-top: 24px; }
+.paging a, .paging span { margin: 0 4px; }
+.view-head .tit { font-size: 1.6em; }
+.related-box { border-top: 1px dashed #ccc; margin-top: 16px; }
+.cmt-item { border-bottom: 1px solid #eee; padding: 6px 0; }
+</style>
+</head>
+<body>
+<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+</header>
+<main>
+<div class="view-wrap" data-article-id="n014">
+<div class="view-head">
+<span class="cate">경제</span>
+<h1 class="tit" data-field="title">소비자 체감 경기 두 달째 제자리… 연말 소비 &#x27;신중 모드&#x27;</h1>
+<div class="view-info"><span class="writer">한도윤 기자</span> <time datetime="2026-12-03T14:00:00+09:00">2026.12.03. 오후 2:00</time></div>
+</div>
+<div class="view-cont" id="article-body">
+<p>가상 경제연구소가 3일 발표한 11월 소비자 체감 경기 지수는 96으로 10월과 같았다. 100보다 낮으면 경기를 나쁘게 보는 사람이 더 많다는 뜻이다.</p>
+<p>응답자들은 연말 소비를 늘리기보다 필요한 물건만 사겠다고 답한 비율이 높았다.</p>
+<p>연구소는 물가 오름세가 꺾이면 내년 상반기부터 체감 경기가 나아질 수 있다고 내다봤다.</p>
+</div>
+<div class="view-cont related-box">
+<p class="rel-tit">함께 보면 좋은 기사</p>
+<p><a href="/news/v2/article/n020.html">11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></p>
+<p><a href="/news/v2/article/n009.html">환율 높은 수준 이어져… 수입 원재료 쓰는 식품업계 &#x27;한숨&#x27;</a></p>
+<p><a href="/news/v2/article/n016.html">생활용품업계 연말 할인 시작… 리필 세제 최대 30% 할인</a></p>
+</div>
+<p class="copyright">ⓒ 아침뜰일보(가상)</p>
+</div>
+<div class="cmt-area" id="comments" data-article-id="n014"
+ data-api="/news/api/comments/n014/">
+<h3 class="cmt-tit">댓글 <em class="cmt-num">1</em></h3>
+<div class="cmt-list" data-role="list"></div>
+</div>
+<script>
+// 댓글은 HTML에 없고, 이 스크립트가 API에서 쪽마다 받아 그린다
+const box = document.querySelector("#comments");
+const list = box.querySelector("[data-role=list]");
+async function load(page) {
+  const response = await fetch(box.dataset.api + page + ".json");
+  const data = await response.json();
+  for (const c of data.comments) {
+    list.append(render(c));
+  }
+  if (data.has_more) await load(page + 1);
+}
+load(1).catch(() => {
+  list.textContent = "댓글을 불러오지 못했습니다.";
+});
+function el(tag, css, text) {
+  const node = document.createElement(tag);
+  if (css) node.className = css;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function render(c) {
+  const item = el("div", "cmt-item");
+  item.dataset.commentId = c.id;
+  const user = el("div", "cmt-user");
+  user.append(el("strong", "cmt-nick", c.nickname), " ",
+              el("span", "cmt-date", c.written_at));
+  const like = el("button", "cmt-like", "공감 " + c.likes);
+  like.type = "button";
+  item.append(user, el("p", "cmt-txt", c.text), like);
+  return item;
+}
+</script>
+</main>
+<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+</body>
+</html>

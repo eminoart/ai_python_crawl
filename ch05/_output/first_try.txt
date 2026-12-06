@@ -1,0 +1,5 @@
+$ python ch05/first_try.py
+상태 코드: 200
+특가 항목: 0건
+'총 N건' 칸: ''
+login.html이 들어 있나: True

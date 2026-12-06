@@ -1,0 +1,10 @@
+(다섯 번을 돌린 뒤. raw 폴더 안은 개수로 줄여 적음)
+data/
+data/2026-12-06/
+data/2026-12-06/products.csv
+data/2026-12-06/raw/
+data/2026-12-06/raw-1/  (list-01.html ~ list-10.html, 10개)
+data/2026-12-06/raw-2/  (list-01.html ~ list-10.html, 10개)
+data/2026-12-06/raw-3/  (list-01.html ~ list-10.html, 10개)
+logs/
+logs/run_log.csv

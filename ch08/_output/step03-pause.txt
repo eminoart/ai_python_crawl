@@ -1,0 +1,4 @@
+$ python ch08/first_try.py
+요청 로그: 200 150번
+종목명이 빈 행: 0
+quotes_all.csv에 150행 저장 (150.6초)

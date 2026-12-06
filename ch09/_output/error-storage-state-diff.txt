@@ -1,0 +1,9 @@
+140c140
+<     config = run_config(None)
+---
+>     config = run_config(None, storage_state=str(AUTH_FILE))
+210,211c210
+<     browser = BrowserConfig(storage_state=str(AUTH_FILE),  # 로그인 상태
+<                             user_agent=USER_AGENT, verbose=False)
+---
+>     browser = BrowserConfig(user_agent=USER_AGENT, verbose=False)

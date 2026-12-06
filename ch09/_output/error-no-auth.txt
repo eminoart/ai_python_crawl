@@ -1,0 +1,2 @@
+$ python ch09/collect_jobs.py
+auth.json이 없습니다. login_once.py를 먼저 실행하세요.

@@ -1,0 +1,26 @@
+상세 링크 25개, 중복을 빼면 24곳
+1초 간격이라 30초쯤 걸립니다. 멈춘 것이 아닙니다.
+CSS 스키마: 24행 → css.csv (오류 0건) / 호출 27번, 약 33초
+LLM: 4초 간격이라 2~3분 걸립니다.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+LLM: 24행 → llm.csv (오류 5건) / 호출 24번, 약 163초
+토큰(응답 20번): 입력 27,886 / 출력 1,361 (gemini/gemini-3.5-flash-lite)
+
+real	3m17.461s
+user	0m10.976s
+sys	0m1.960s

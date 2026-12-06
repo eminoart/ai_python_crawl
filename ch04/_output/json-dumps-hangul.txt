@@ -1,0 +1,4 @@
+$ python -c "import json; print(json.dumps('한글')); print(json.dumps('한글', ensure_ascii=False)); print(json.loads(json.dumps('한글')))"
+"\ud55c\uae00"
+"한글"
+한글

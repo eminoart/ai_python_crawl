@@ -1,0 +1,33 @@
+$ cat data/baseline.json
+{
+ "건수": {
+  "기사": 20,
+  "새록 기사": 10,
+  "댓글": 55
+ },
+ "빈 값": {
+  "제목": 0.0,
+  "날짜": 0.0,
+  "주소": 0.0
+ },
+ "실행시각": "2026-12-05 23:58:57",
+ "파일": "data/news.csv",
+ "HTML 표본": [
+  "<h1 class=\"section-title\">최신 기사</h1>",
+  "<p class=\"total\">총 20건 · 최신순</p>",
+  "<ul class=\"news-list\">",
+  "<li class=\"news-item\" data-article-id=\"n020\">",
+  "<h2 class=\"title\" data-field=\"title\"><a href=\"/news/article/n020\">11월",
+  "가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></h2>",
+  "<p class=\"summary\">가공식품 물가 오름세가 꺾였지만 음료 가격은 높은 오름세를 이어 갔다.</p>",
+  "<p class=\"info\"><span class=\"category\">경제</span> <span",
+  "class=\"date\">2026.12.04 17:55</span> <span class=\"comment-count\">댓글",
+  "2</span></p>",
+  "</li>",
+  "<li class=\"news-item\" data-article-id=\"n019\">",
+  "<h2 class=\"title\" data-field=\"title\"><a",
+  "href=\"/news/article/n019\">생수·탄산수, 베란다에 쌓아 두면 안 되는 이유</a></h2>",
+  "<p class=\"summary\">페트병 음료는 햇빛과 온도 변화를 피해 보관해야 한다.</p>",
+  "<p class=\"info\"><span class=\"category\">생활</span> <span"
+ ]
+}

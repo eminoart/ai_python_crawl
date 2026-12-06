@@ -1,0 +1,39 @@
+$ python ch07/collect_reviews.py   (collect_products.py를 돌리기 전)
+Traceback (most recent call last):
+  File "/home/user/crawling-lab/ch07/_output/route_to_local.py", line 216, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/crawling-lab/ch07/_output/route_to_local.py", line 212, in main
+    runpy.run_path(script, run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "ch07/collect_reviews.py", line 89, in <module>
+    main()
+    ~~~~^^
+  File "ch07/collect_reviews.py", line 68, in main
+    picked = pick_products()
+  File "ch07/collect_reviews.py", line 39, in pick_products
+    df = pd.read_csv(PRODUCTS_CSV)
+  File "/home/user/crawling-lab/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 1876, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/user/crawling-lab/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 425, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/home/user/crawling-lab/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 2731, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/crawling-lab/.venv/lib/python3.13/site-packages/pandas/io/parsers/readers.py", line 2998, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/user/crawling-lab/.venv/lib/python3.13/site-packages/pandas/io/common.py", line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'ch07/products.csv'
+(종료 코드 1)

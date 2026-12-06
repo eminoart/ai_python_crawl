@@ -1,0 +1,4 @@
+$ python ch09/check.py
+로그인 확인(ai_jobs.py): 30번 · 풀림 0번 · raw/ 상세 30건
+기준값: jobs_hand.csv 30행(본문이 빈 행 0) / jobs_css.csv 30행
+일치 120 · 불일치 0 · 빈칸 0 · LLM 오류 세지 않음(jobs.csv 없음)

@@ -1,0 +1,23 @@
+{
+  "product_id": "p060",
+  "page": 1,
+  "per_page": 20,
+  "total": 2,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0580",
+      "rating": 5,
+      "date": "2026-12-03",
+      "option": "차콜 / XL",
+      "body": "생각보다 훨씬 예뻐요. 원단이 힘이 있어서 모양이 잘 잡혀요."
+    },
+    {
+      "id": "r0579",
+      "rating": 5,
+      "date": "2026-10-18",
+      "option": "차콜 / S",
+      "body": "가격 대비 만족합니다."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+$ python ch09/ai_jobs.py
+CSS 스키마: 30행 → jobs_css.csv (오류 0건) / 호출 2번, 약 2초
+멈춤: 상세 17/30 받음 (login_once.py로 다시 로그인한 뒤 처음부터)
+이유: 로그인이 풀림 · 2026-12-05 23:16:28 · http://localhost:8800/jobs/login?next=/jobs/posting/j013&reason=expired
+로그인 확인 18번 · 풀림 1번

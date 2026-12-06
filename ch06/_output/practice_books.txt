@@ -1,0 +1,8 @@
+$ python ch06/practice_books.py
+[INIT].... → Crawl4AI 0.9.6 
+[FETCH]... ↓ https://books.toscrape.com/                                                                          | ✓ | ⏱: 0.85s 
+[SCRAPE].. ◆ https://books.toscrape.com/                                                                          | ✓ | ⏱: 0.02s 
+[EXTRACT]. ■ https://books.toscrape.com/                                                                          | ✓ | ⏱: 0.08s 
+[COMPLETE] ● https://books.toscrape.com/                                                                          | ✓ | ⏱: 1.21s 
+CSS 스키마로 뽑은 책: 20권 (2장에서 센 개수 20)
+첫 책: {'제목': 'A Light in the Attic', '가격': '£51.77'}

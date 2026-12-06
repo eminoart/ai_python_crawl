@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 달 분양 단지 2쪽 | 가상 분양 소식</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  .apt-list { list-style: none; padding: 0; }
+  .apt-list li { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
+  .apt-list .region { color: #666; font-size: .9rem; margin-left: .5rem; }
+  .apt-list .staff { border-style: dashed; color: #666; font-size: .9rem; }
+  .pager a { margin-right: 1rem; }
+  dl.info { display: grid; grid-template-columns: 7rem 1fr; gap: .25rem .75rem; }
+  dl.info dt { font-weight: bold; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo">가상 분양 소식 · 실습용</p>
+</header>
+<main>
+  <h1 id="page-title">이번 달 분양 단지</h1>
+  <p class="total">총 24개 단지</p>
+  <ul class="apt-list">
+    <li class="apt" data-apt-id="a10">
+      <a href="apt/a10.html">초록 솔빛마루 1단지</a>
+      <span class="region">누리시 초록동</span>
+    </li>
+    <li class="apt" data-apt-id="a11">
+      <a href="apt/a11.html">초록 솔빛마루 2단지</a>
+      <span class="region">누리시 초록동</span>
+    </li>
+    <li class="apt" data-apt-id="a12">
+      <a href="apt/a12.html">누리 다온숲</a>
+      <span class="region">누리시 초록동</span>
+    </li>
+    <li class="apt" data-apt-id="a13">
+      <a href="apt/a13.html">새벌 늘봄채</a>
+      <span class="region">새벌시 너울동</span>
+    </li>
+    <li class="apt" data-apt-id="a14">
+      <a href="apt/a14.html">너울 별무리 파크</a>
+      <span class="region">새벌시 너울동</span>
+    </li>
+    <li class="apt" data-apt-id="a15">
+      <a href="apt/a15.html">너울 하람뜰 2차</a>
+      <span class="region">새벌시 너울동</span>
+    </li>
+    <li class="apt" data-apt-id="a16">
+      <a href="apt/a16.html">바람골 물푸레</a>
+      <span class="region">새벌시 바람골동</span>
+    </li>
+    <li class="apt" data-apt-id="a17">
+      <a href="apt/a17.html">새벌역 솔빛마루</a>
+      <span class="region">새벌시 바람골동</span>
+    </li>
+    <li class="staff">
+      <a href="/private/agents.html">관계자 전용 자료</a>
+    </li>
+  </ul>
+  <nav class="pager">
+    <a class="prev" href="index.html">이전</a>
+    <span>2 / 3쪽</span>
+    <a class="next" href="page3.html">다음</a>
+  </nav>
+</main>
+<footer>
+  <p>이 책의 3장 실습 페이지입니다.
+  단지·지명·가격은 모두 실습용으로 지어낸 값입니다.</p>
+</footer>
+</body>
+</html>

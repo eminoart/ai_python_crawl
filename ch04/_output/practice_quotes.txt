@@ -1,0 +1,4 @@
+$ python ch04/practice_quotes.py
+1쪽: https://quotes.toscrape.com/api/quotes?page=1 → 누적 10개
+2쪽: https://quotes.toscrape.com/api/quotes?page=2 → 누적 20개
+저장: quotes.json (20개)

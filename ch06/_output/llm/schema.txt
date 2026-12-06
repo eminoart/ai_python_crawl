@@ -1,0 +1,63 @@
+pydantic 2.14.4, Intro.model_json_schema()
+(검증용 스크립트가 HEAD의 ai_extract.py와 수정한 파일에서 Intro를 불러 찍음)
+
+## 수정 전(HEAD)
+required: ['역', '교통', '분', '학교', '시설']
+  역: default=(없음) / 소개 글에 나온 가장 가까운 역 이름
+  교통: default=(없음) / 역까지 가는 방법. 글에 적힌 말 그대로(예: 걸어서, 버스)
+  분: default=(없음) / 역까지 걸리는 시간(분)
+  학교: default=(없음) / 소개 글에 이름이 나온 학교. 여럿이면 쉼표로
+  시설: default=(없음) / 단지 안에 있는 시설. 여럿이면 쉼표로
+
+## 수정 후
+required: 없음(키 자체가 없음)
+  역: default='' / 소개 글에 나온 가장 가까운 역 이름. 없으면 빈칸
+  교통: default='' / 역까지 가는 방법. 글에 적힌 말 그대로(예: 걸어서, 버스). 없으면 빈칸
+  분: default=None / 역까지 걸리는 시간(분). 없으면 null
+  학교: default='' / 소개 글에 이름이 나온 학교. 여럿이면 쉼표로. 없으면 빈칸
+  시설: default='' / 단지 안에 있는 시설. 여럿이면 쉼표로. 없으면 빈칸
+
+## 수정 후 전체 JSON
+{
+  "properties": {
+    "역": {
+      "default": "",
+      "description": "소개 글에 나온 가장 가까운 역 이름. 없으면 빈칸",
+      "title": "역",
+      "type": "string"
+    },
+    "교통": {
+      "default": "",
+      "description": "역까지 가는 방법. 글에 적힌 말 그대로(예: 걸어서, 버스). 없으면 빈칸",
+      "title": "교통",
+      "type": "string"
+    },
+    "분": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "역까지 걸리는 시간(분). 없으면 null",
+      "title": "분"
+    },
+    "학교": {
+      "default": "",
+      "description": "소개 글에 이름이 나온 학교. 여럿이면 쉼표로. 없으면 빈칸",
+      "title": "학교",
+      "type": "string"
+    },
+    "시설": {
+      "default": "",
+      "description": "단지 안에 있는 시설. 여럿이면 쉼표로. 없으면 빈칸",
+      "title": "시설",
+      "type": "string"
+    }
+  },
+  "title": "Intro",
+  "type": "object"
+}

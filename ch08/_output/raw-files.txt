@@ -1,0 +1,27 @@
+# 완성본 실행 뒤 ch08/raw/2026-12-04/ 파일 26개(폴더 이름 = 시세표의 거래일)
+disclosure-d001.html
+disclosure-d021.html
+disclosure-d022.html
+disclosure-d023.html
+disclosure-d024.html
+disclosure-d030.html
+disclosure-d032.html
+disclosure-d037.html
+disclosure-d038.html
+disclosure-d039.html
+disclosure-d040.html
+item-VS018.html
+item-VS033.html
+item-VS035.html
+item-VS048.html
+item-VS065.html
+item-VS071.html
+item-VS076.html
+item-VS099.html
+item-VS114.html
+item-VS130.html
+quotes-1.html
+quotes-2.html
+quotes-3.html
+quotes-4.html
+quotes-5.html

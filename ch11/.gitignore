@@ -1,0 +1,6 @@
+# 실행하면 생기는 것(저장소에 올리지 않음)
+.env
+/data/
+/proposals/
+.claude/settings.local.json
+__pycache__/

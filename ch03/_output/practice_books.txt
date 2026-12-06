@@ -1,0 +1,4 @@
+$ python ch03/practice_books.py
+1쪽: https://books.toscrape.com/ → 누적 20권
+2쪽: https://books.toscrape.com/catalogue/page-2.html → 누적 40권
+행 수: 40

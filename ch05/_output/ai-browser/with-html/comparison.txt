@@ -1,0 +1,45 @@
+$ python make_comparison.py http://127.0.0.1:8766 auth.json <작업 폴더> with-html/run1 with-html/run2 with-html/run3 with-html/run4   # 시작 2026-12-05T06:27:46Z
+[with-html/run1] 요청 모델 gemini-3.5-flash
+  1회 2026-12-05T06:27:46Z   37.0초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  36.7초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  2회 2026-12-05T06:28:23Z   34.4초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  34.1초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  3회 2026-12-05T06:28:58Z   37.4초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  37.1초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+
+[with-html/run2] 요청 모델 gemini-3.5-flash
+  1회 2026-12-05T06:29:35Z   13.0초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  12.7초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  2회 2026-12-05T06:29:48Z   11.1초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  10.8초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  3회 2026-12-05T06:29:59Z   10.1초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰   9.8초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+
+[with-html/run3] 요청 모델 gemini-3.5-flash
+  1회 2026-12-05T06:30:09Z   10.9초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  10.6초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  2회 2026-12-05T06:30:20Z   11.8초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰  11.5초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  3회 2026-12-05T06:30:32Z    5.4초  종료 코드 0  weekly_deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰   5.0초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+
+[with-html/run4] 요청 모델 gemini-3.5-flash-lite
+  1회 2026-12-05T06:30:37Z    7.1초  종료 코드 0  deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰   6.9초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  2회 2026-12-05T06:30:45Z    5.8초  종료 코드 0  deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰   5.5초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+  3회 2026-12-05T06:30:50Z   10.1초  종료 코드 0  deals.csv 37행
+      특가 JSON 요청: ['deals-1.json', 'deals-2.json', 'deals-3.json', 'deals-4.json']
+      [관찰   9.8초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+

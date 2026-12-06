@@ -1,0 +1,16 @@
+{
+  "product_id": "p015",
+  "page": 1,
+  "per_page": 20,
+  "total": 1,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0205",
+      "rating": 2,
+      "date": "2026-11-21",
+      "option": "베이지 / XL",
+      "body": "보풀 제거기를 벌써 두 번 썼어요. 평소 XL 입는데 어깨가 좀 끼어요. 한 치수 크게 사세요. 사진이랑 너무 달라요."
+    }
+  ]
+}

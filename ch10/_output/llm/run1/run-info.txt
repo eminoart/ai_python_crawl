@@ -1,0 +1,12 @@
+run1 — 코드 검증관 7일차 LLM 실행(2026-12-06 UTC)
+- regen_schema: 2026-12-06T04:52:58Z~04:53:01Z, Gemini 호출 2번(1번째 스키마 칸 이름이 영어 title·url·date → 도구 시험이 '기대 칸 제목·주소·날짜 없음'으로 고쳐 달라고 한 번 더 부름. 그 시험 글에 'baseSelector matched 12'가 보였지만 건수는 문제로 삼지 않음, regen.jsonl 2번째 프롬프트). 토큰 입력 13,270 / 출력 488 + 생각 587 = 화면 1,075
+- ai_reactions: 2026-12-06T04:54:07Z~04:54:19Z, 호출 3번, 입력 4,012 / 출력 1,602
+- 유료 단가 환산(입력 $0.30·출력 $2.50/100만, 생각 토큰은 출력으로): regen $0.0067 + reactions $0.0052
+- 차트: KOREAN_FONT_FILE=/usr/share/fonts/truetype/nanum/NanumGothic.ttf python ch10/_output/llm/route_gemini.py ch10/chart.py → assets/ch10-chart-daily.png(chart.png 그대로, 두 번 그려 md5 같음). chart.py는 고치지 않음
+- 모델: 코드 상수 MODEL = "gemini/gemini-3.5-flash-lite". 응답 modelVersion은 모두 gemini-3.5-flash-lite. 실패 응답 없음(모두 HTTP 200)
+- 실제 명령: LLM_LOG=<파일> python ch10/_output/llm/route_gemini.py ch10/regen_schema.py · … ch10/ai_reactions.py (프록시가 키를 헤더로 넣는 검증 환경이라 ?key= 쿼리만 지움). 독자 명령은 python ch10/regen_schema.py · python ch10/ai_reactions.py
+- .env: GEMINI_API_KEY=dummy-key-for-proxy(가짜 값). 기록 파일에 키 없음
+- 입력: 모의 서버 v1에서 _steps/01-v1 판으로 수집·첫 검사(기준 저장) → 서버를 --layout v2로 다시 켜고 완성본 collect_news.py(37번 모두 200, 검사 통과) → ai_news.py(schema.json, 통과). 깨진 날(4·5단계)은 이번에 다시 돌리지 않음(LLM 입력에 영향 없음: raw/는 수집마다 새로 씀)
+- 같은 입력: raw/list-1.html md5 4a6555132ce95322b1342247171dc112, comments.csv md5 c1d5a76cf3bf68e3c581ba1ef235c6c6 — 세 run 모두 같은 파일
+- check-news_css.txt 4행 '기준: … 실행 / 오늘: … 실행'의 시각은 실행마다 바뀌는 값
+- 환경: Ubuntu 24.04 컨테이너, Python 3.13.18, crawl4ai 0.9.6, unclecode-litellm 1.81.13, 모의 서버 python mock_server/run.py --layout v2(127.0.0.1:8800)

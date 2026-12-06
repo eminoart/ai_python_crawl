@@ -1,0 +1,4 @@
+$ python ch08/check.py
+요청 로그(ai_disclosures.py): 200 5번
+기준값: quotes.csv 10행 / quotes_css.csv 150행
+일치 40 · 불일치 0 · 빈칸 0 · LLM 오류 세지 않음(disclosures.csv 없음)

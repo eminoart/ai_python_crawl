@@ -1,0 +1,31 @@
+$ python ch01/fetch.py ch01/urls.txt
+번호 코드          판정
+ 1   200           정상
+     https://crawlingstudy-dd3c9.web.app/01/
+ 2   200           정상
+     https://crawlingstudy-dd3c9.web.app/02/
+ 3   301>200       이동함
+     https://crawlingstudy-dd3c9.web.app/01
+     -> https://crawlingstudy-dd3c9.web.app/01/
+ 4   200           정상
+     https://books.toscrape.com/
+ 5   302>200       이동함
+     https://httpbin.org/redirect-to?url=https://example.com/
+     -> https://example.com/
+ 6   302>302>200   이동함
+     https://httpbin.org/redirect/2
+     -> https://httpbin.org/get
+ 7   404           거부·없음
+     https://httpbin.org/status/404
+ 8   403           거부·없음
+     https://httpbin.org/status/403
+ 9   429           너무 많이 요청함
+     https://httpbin.org/status/429
+10   500           서버 오류·응답 없음
+     https://httpbin.org/status/500
+판정별 개수:
+  정상: 3
+  이동함: 3
+  거부·없음: 2
+  너무 많이 요청함: 1
+  서버 오류·응답 없음: 1

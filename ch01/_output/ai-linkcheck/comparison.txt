@@ -1,0 +1,11 @@
+번호 | AI 스크립트 판정 | fetch.py 코드 | fetch.py 판정 | 도착 주소
+1 | ALIVE (200) | 200 | 정상 | 
+2 | ALIVE (200) | 200 | 정상 | 
+3 | ALIVE (200) | 301>200 | 이동함 | https://crawlingstudy-dd3c9.web.app/01/
+4 | ALIVE (200) | 200 | 정상 | 
+5 | ALIVE (200) | 302>200 | 이동함 | https://example.com/
+6 | ALIVE (200) | 302>302>200 | 이동함 | https://httpbin.org/get
+7 | DEAD (404) | 404 | 거부·없음 | 
+8 | DEAD (403) | 403 | 거부·없음 | 
+9 | DEAD (429) | 429 | 너무 많이 요청함 | 
+10 | DEAD (500) | 500 | 서버 오류·응답 없음 | 

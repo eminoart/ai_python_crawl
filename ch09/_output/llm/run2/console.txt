@@ -1,0 +1,6 @@
+$ python ch09/ai_jobs.py
+CSS 스키마: 30행 → jobs_css.csv (오류 0건) / 호출 2번, 약 2초
+로그인 확인 30번 · 풀림 0번
+LLM: 공고 30건, 4초 간격이라 2~3분 걸립니다.
+LLM: 30행 → jobs.csv (오류 0건) / 호출 30번, 약 146초
+토큰(응답 30번): 입력 66,685 / 출력 4,821 (gemini/gemini-3.5-flash-lite)

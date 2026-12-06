@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>겨울 캠핑, 난로보다 먼저 챙길 것은 &#x27;환기&#x27; - 아침뜰일보(가상)</title>
+<style>
+body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
+       padding: 16px; line-height: 1.6; color: #222; }
+header a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
+.up { color: #c62828; } .down { color: #1565c0; }
+nav.pager a, nav.pager strong { margin: 0 4px; }
+footer { margin-top: 32px; font-size: 0.85em; color: #666; }
+code { background: #f3f3f3; padding: 1px 4px; }
+
+body { max-width: 1040px; background: #fafafa; }
+.news-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.card { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px;
+        padding: 12px; }
+.card .tit { display: block; font-size: 1.05em; margin: 0 0 4px; }
+.card-meta { color: #777; font-size: 0.85em; }
+.card-meta > * { margin-right: 8px; }
+.related-news { margin-top: 24px; }
+.paging a, .paging span { margin: 0 4px; }
+.view-head .tit { font-size: 1.6em; }
+.related-box { border-top: 1px dashed #ccc; margin-top: 16px; }
+.cmt-item { border-bottom: 1px solid #eee; padding: 6px 0; }
+</style>
+</head>
+<body>
+<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+</header>
+<main>
+<div class="view-wrap" data-article-id="n013">
+<div class="view-head">
+<span class="cate">생활</span>
+<h1 class="tit" data-field="title">겨울 캠핑, 난로보다 먼저 챙길 것은 &#x27;환기&#x27;</h1>
+<div class="view-info"><span class="writer">문가온 기자</span> <time datetime="2026-12-03T11:30:00+09:00">2026.12.03. 오전 11:30</time></div>
+</div>
+<div class="view-cont" id="article-body">
+<p>겨울 캠핑을 즐기는 사람이 늘면서 텐트 안에서 난로를 쓰다 생기는 사고도 이어지고 있다.</p>
+<p>전문가들은 텐트 안에서 난로를 쓸 때 환기구를 반드시 열어 두고, 일산화탄소 경보기를 함께 두라고 권한다.</p>
+<p>잠들기 전에는 난로를 끄고, 침낭과 깔개로 몸을 데우는 것이 안전하다.</p>
+</div>
+<div class="view-cont related-box">
+<p class="rel-tit">함께 보면 좋은 기사</p>
+<p><a href="/news/v2/article/n003.html">겨울엔 갈증을 덜 느껴도 물은 챙겨 마셔야</a></p>
+<p><a href="/news/v2/article/n007.html">연말 대청소, 세제는 덜 쓰고 물은 미지근하게</a></p>
+<p><a href="/news/v2/article/n019.html">생수·탄산수, 베란다에 쌓아 두면 안 되는 이유</a></p>
+</div>
+<p class="copyright">ⓒ 아침뜰일보(가상)</p>
+</div>
+<div class="cmt-area" id="comments" data-article-id="n013"
+ data-api="/news/api/comments/n013/">
+<h3 class="cmt-tit">댓글 <em class="cmt-num">2</em></h3>
+<div class="cmt-list" data-role="list"></div>
+</div>
+<script>
+// 댓글은 HTML에 없고, 이 스크립트가 API에서 쪽마다 받아 그린다
+const box = document.querySelector("#comments");
+const list = box.querySelector("[data-role=list]");
+async function load(page) {
+  const response = await fetch(box.dataset.api + page + ".json");
+  const data = await response.json();
+  for (const c of data.comments) {
+    list.append(render(c));
+  }
+  if (data.has_more) await load(page + 1);
+}
+load(1).catch(() => {
+  list.textContent = "댓글을 불러오지 못했습니다.";
+});
+function el(tag, css, text) {
+  const node = document.createElement(tag);
+  if (css) node.className = css;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function render(c) {
+  const item = el("div", "cmt-item");
+  item.dataset.commentId = c.id;
+  const user = el("div", "cmt-user");
+  user.append(el("strong", "cmt-nick", c.nickname), " ",
+              el("span", "cmt-date", c.written_at));
+  const like = el("button", "cmt-like", "공감 " + c.likes);
+  like.type = "button";
+  item.append(user, el("p", "cmt-txt", c.text), like);
+  return item;
+}
+</script>
+</main>
+<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+</body>
+</html>

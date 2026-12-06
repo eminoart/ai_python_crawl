@@ -1,0 +1,30 @@
+{
+  "article_id": "n012",
+  "page": 2,
+  "per_page": 5,
+  "total": 8,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c044",
+      "nickname": "커피***",
+      "written_at": "2026-12-03 09:41",
+      "text": "저는 똑같던데요. 여전히 잘 빠져요.",
+      "likes": 39
+    },
+    {
+      "id": "c043",
+      "nickname": "보리***",
+      "written_at": "2026-12-03 09:24",
+      "text": "겨울이라 그렇다는 건 핑계 같아요.",
+      "likes": 26
+    },
+    {
+      "id": "c042",
+      "nickname": "바다***",
+      "written_at": "2026-12-03 09:07",
+      "text": "확실히 예전보다 덜 빠져요. 저만 그런 게 아니었네요.",
+      "likes": 13
+    }
+  ]
+}

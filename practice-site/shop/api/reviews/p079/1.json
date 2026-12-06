@@ -1,0 +1,16 @@
+{
+  "product_id": "p079",
+  "page": 1,
+  "per_page": 20,
+  "total": 1,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0715",
+      "rating": 3,
+      "date": "2026-09-27",
+      "option": "아이보리 / L",
+      "body": "처음엔 마음에 들었는데 빨고 나니 애매해졌어요. 생각보다 작게 나와요. XL로 교환했어요."
+    }
+  ]
+}

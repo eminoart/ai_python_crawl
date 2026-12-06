@@ -1,0 +1,7 @@
+$ cat proposals/2026-12-06/sample.csv
+기사id,제목,날짜,주소,브랜드
+n017,데이터센터 전력 사용 늘어… 냉각 방식 바꾸는 기업들,2026-12-04 10:05,http://localhost:8831/news/article/n017,False
+n015,"[인터뷰] 윤재하 새록생활 대표 ""세제도 다시 채워 쓰는 게 기본""",2026-12-03 16:45,http://localhost:8831/news/article/n015,True
+n014,소비자 체감 경기 두 달째 제자리… 연말 소비 '신중 모드',2026-12-03 14:00,http://localhost:8831/news/article/n014,False
+n013,"겨울 캠핑, 난로보다 먼저 챙길 것은 '환기'",2026-12-03 11:30,http://localhost:8831/news/article/n013,False
+n010,무인 매장 결제 오류 줄이려면… '두 번 찍힘' 막는 장치 늘어,2026-12-02 13:15,http://localhost:8831/news/article/n010,False

@@ -1,0 +1,39 @@
+{
+  "name": "News Articles",
+  "baseSelector": ".news-list > .card",
+  "baseFields": [
+    {
+      "name": "article_id",
+      "type": "attribute",
+      "attribute": "data-article-id"
+    }
+  ],
+  "fields": [
+    {
+      "name": "제목",
+      "selector": ".tit a",
+      "type": "text"
+    },
+    {
+      "name": "주소",
+      "selector": ".tit a",
+      "type": "attribute",
+      "attribute": "href"
+    },
+    {
+      "name": "날짜",
+      "selector": ".time",
+      "type": "text"
+    },
+    {
+      "name": "카테고리",
+      "selector": ".cate",
+      "type": "text"
+    },
+    {
+      "name": "요약",
+      "selector": ".lead",
+      "type": "text"
+    }
+  ]
+}

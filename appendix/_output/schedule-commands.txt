@@ -1,0 +1,19 @@
+(실행 출력이 아니라 등록 명령 원문이다. Windows·macOS에서는 아직 실행하지 않았다(2026-12-06, 예제 개발자).
+ 리눅스 cron 동작만 이 환경에서 확인했다 → cron-check.txt. <사용자>는 내 계정 폴더 이름으로 바꾼다.
+ python 전체 경로는 가상환경을 켠 상태에서 python -c "import sys; print(sys.executable)"로 찍어 복사하면 틀리지 않는다)
+
+== Windows: 작업 스케줄러에 등록(명령 프롬프트 또는 PowerShell, 한 줄)
+schtasks /Create /TN shop-daily /SC DAILY /ST 08:00 /TR "C:\Users\<사용자>\crawling-lab\.venv\Scripts\python.exe C:\Users\<사용자>\crawling-lab\appendix\run_daily.py"
+
+== Windows: 지금 한 번 돌려 보기 / 등록 확인 / 지우기
+schtasks /Run /TN shop-daily
+schtasks /Query /TN shop-daily
+schtasks /Delete /TN shop-daily /F
+
+== macOS: cron에 등록(편집기가 열리면 아래 한 줄을 붙여 넣고 저장. nano는 Ctrl+O, Enter, Ctrl+X)
+EDITOR=nano crontab -e
+0 8 * * * /Users/<사용자>/crawling-lab/.venv/bin/python /Users/<사용자>/crawling-lab/appendix/run_daily.py >> /Users/<사용자>/crawling-lab/appendix/logs/cron.txt 2>&1
+
+== macOS: 등록 확인 / 지우기(crontab -e로 그 줄만 지운다. crontab -r은 내 예약을 모두 지운다)
+crontab -l
+EDITOR=nano crontab -e

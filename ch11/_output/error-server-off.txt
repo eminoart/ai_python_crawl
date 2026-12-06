@@ -1,0 +1,5 @@
+$ python .claude/skills/news-collector/scripts/collect.py
+셀렉터: .claude/skills/news-collector/scripts/selectors.json
+요청 로그: 연결 실패 1번
+멈춤: 연결 실패 http://localhost:8831/news/
+[종료 코드 1]

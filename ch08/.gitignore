@@ -1,0 +1,12 @@
+# 실행하면 생기는 파일(저장소에 올리지 않음)
+# .env에는 인증키가 들어 있다. 비밀번호처럼 다룬다.
+.env
+/raw/
+/quotes.csv
+/quotes_all.csv
+/quotes_async.csv
+/quotes_css.csv
+/css_log.json
+/disclosures.csv
+/chart.png
+__pycache__/

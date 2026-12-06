@@ -1,0 +1,10 @@
+$ python ch10/check.py --help
+usage: check.py [-h] [--news NEWS] [--set-baseline]
+
+깨짐 감지 검사
+
+options:
+  -h, --help      show this help message and exit
+  --news NEWS     견줄 결과 파일(ch10 폴더 기준, 기본 news.csv)
+  --set-baseline  오늘 결과가 통과하면 새 기준으로 저장
+[종료 코드 0]

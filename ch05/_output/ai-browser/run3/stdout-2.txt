@@ -1,0 +1,35 @@
+$ python ai_code.py   # 2026-12-05T06:25:35Z, 종료 코드 0, 31.7초
+https://crawlingstudy-dd3c9.web.app/06/ 페이지로 이동 중...
+[관찰   0.9초] 요청 deals-1.json
+'더 보기' 버튼 클릭 시작...
+클릭 중 오류 발생 또는 더 이상 클릭할 수 없음: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text('더보기'), button:has-text('더 보기')")
+    - locator resolved to <button id="more" type="button">더 보기</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="notice" role="dialog" aria-label="이번 주 안내" class="notice-backdrop">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="notice" role="dialog" aria-label="이번 주 안내" class="notice-backdrop">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="notice" role="dialog" aria-label="이번 주 안내" class="notice-backdrop">…</div> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+데이터 추출 중...
+총 0개의 상품을 수집했습니다.
+성공적으로 'weekly_deals.csv' 파일에 저장되었습니다.
+[관찰  31.4초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 10, 'total': '총 37건', 'more': '더 보기', 'notice_open': True}

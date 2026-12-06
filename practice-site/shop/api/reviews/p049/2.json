@@ -1,0 +1,16 @@
+{
+  "product_id": "p049",
+  "page": 2,
+  "per_page": 20,
+  "total": 21,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0419",
+      "rating": 5,
+      "date": "2026-09-01",
+      "option": "카키 / M",
+      "body": "가격 대비 만족합니다. 주문 다음 날 받았어요. 집 앞 마트 갈 때 걸치기 좋아요."
+    }
+  ]
+}

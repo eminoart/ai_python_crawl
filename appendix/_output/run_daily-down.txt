@@ -1,0 +1,6 @@
+$ python appendix/run_daily.py   (서버가 꺼져 있을 때, 같은 날 다시)
+결과: 수집 못 함 / -
+메모: 연결 실패(ConnectionError) http://127.0.0.1:8779/robots.txt
+상태 코드: 응답 없음
+기록: logs/run_log.csv / 종료 코드 2
+(종료 코드 2)

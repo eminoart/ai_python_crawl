@@ -1,0 +1,23 @@
+{
+  "article_id": "n017",
+  "page": 1,
+  "per_page": 5,
+  "total": 2,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c065",
+      "nickname": "솜사***",
+      "written_at": "2026-12-04 10:39",
+      "text": "전기 아끼는 기술 좋네요.",
+      "likes": 25
+    },
+    {
+      "id": "c064",
+      "nickname": "커피***",
+      "written_at": "2026-12-04 10:22",
+      "text": "액체 냉각은 고장 나면 위험하지 않나요?",
+      "likes": 12
+    }
+  ]
+}

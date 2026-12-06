@@ -1,0 +1,10 @@
+멈춘 이유: - / 0쪽 (페이지: None)
+CSS 스키마: 0행 → css.csv (오류 0건) / 호출 0번, 약 0초
+리뷰 표본: ch07/reviews_raw.json 238건
+LLM: 12묶음, 2분쯤 걸립니다. 멈춘 것이 아닙니다.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+LLM: 238행 → reviews.csv (오류 20건) / 호출 12번, 약 114초
+토큰(응답 11번): 입력 23,146 / 출력 14,309 (gemini/gemini-3.5-flash-lite)

@@ -1,0 +1,4 @@
+$ python ch10/ai_reactions.py
+LLM: 댓글 55개를 3묶음으로, 4초 간격
+LLM: 55행 → reactions.csv (오류 0건) / 호출 3번, 약 18초
+토큰(응답 3번): 입력 4,012 / 출력 1,625 (gemini/gemini-3.5-flash-lite)

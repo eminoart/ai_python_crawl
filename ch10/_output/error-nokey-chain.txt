@@ -1,0 +1,10 @@
+$ python ch10/regen_schema.py
+GEMINI_API_KEY가 없습니다. .env를 확인하세요.
+[종료 코드 1]
+$ python ch10/ai_news.py schema_ai.json
+usage: ai_news.py [-h] [--base-url BASE_URL] [schema]
+ai_news.py: error: schema_ai.json 파일이 없습니다(ch10 폴더 기준).
+[종료 코드 2]
+$ python ch10/check.py --news news_css.csv
+news_css.csv 파일이 없습니다. 수집이 끝까지 돌았는지 보세요.
+[종료 코드 2]

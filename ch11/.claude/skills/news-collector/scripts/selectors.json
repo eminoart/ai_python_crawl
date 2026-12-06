@@ -1,0 +1,8 @@
+{
+  "기사": "[data-article-id]",
+  "제목": ".title a",
+  "날짜": ".date",
+  "전체건수": "p.total",
+  "다음": "nav.pager a.next",
+  "본문": "#article-body p"
+}

@@ -1,0 +1,21 @@
+실행 시각(UTC): 2026-12-05T12:05:56Z ~ 2026-12-05T12:07:01Z
+요청 모델(URL): {'gemini-3.5-flash-lite': 12}
+응답 modelVersion: {'gemini-3.5-flash-lite': 9}
+HTTP 상태별 요청 수: {200: 9, 429: 3}
+200 응답 9건 토큰 합: 입력 13,282 / 출력 561 / 생각 0
+쪽당 평균: 입력 1,475.8 / 출력 62.3
+24쪽 1회 유료 단가 환산(쪽당 평균 x 24, 입력 $0.3·출력 $2.5/100만): $0.0144
+
+단지 | 상태 | modelVersion | 입력 | 출력 | 응답 앞부분
+a01 | 200 | gemini-3.5-flash-lite | 1497 | 81 | <blocks> [   {     "역": "여울역",     "교통": "걸어서",     "분": 7,     "학교": "여울초등학교",     "시설": 
+a02 | 200 | gemini-3.5-flash-lite | 1474 | 55 | ```json [   {     "역": "여울역",     "교통": "마을버스",     "분": 5,     "학교": "",     "시설": ""   }
+a03 | 200 | gemini-3.5-flash-lite | 1472 | 64 | ```json [   {     "역": "",     "교통": "",     "분": null,     "학교": "여울중학교, 여울고등학교",     "시설
+a04 | 200 | gemini-3.5-flash-lite | 1494 | 62 | ```json [   {     "역": "가람역",     "교통": "버스",     "분": 15,     "학교": "",     "시설": "초등학교 신
+a05 | 200 | gemini-3.5-flash-lite | 1461 | 46 | ```json [   {     "역": "",     "교통": "",     "분": null,     "학교": "",     "시설": ""   } ] `
+a06 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a06 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a06 | 429 | None | - | - | {"code": 429, "message": "You exceeded your current quota, please check your plan and bill
+a07 | 200 | gemini-3.5-flash-lite | 1473 | 54 | ```json [   {     "역": "별빛역",     "교통": "걸어서",     "분": 4,     "학교": "",     "시설": ""   } 
+a08 | 200 | gemini-3.5-flash-lite | 1459 | 63 | ```json [   {     "역": "",     "교통": "",     "분": null,     "학교": "별빛초등학교, 별빛중학교",     "시설
+a09 | 200 | gemini-3.5-flash-lite | 1481 | 66 | ```json [   {     "역": "별빛역",     "교통": "걸어서",     "분": 13,     "학교": "",     "시설": "실내 골프
+a10 | 200 | gemini-3.5-flash-lite | 1471 | 70 | <blocks> [   {     "역": "초록역",     "교통": "걸어서",     "분": 6,     "학교": "",     "시설": "초등학교 

@@ -1,0 +1,7 @@
+$ python appendix/run_daily.py   (appendix/에 collect_products.py를 복사하지 않고)
+Traceback (most recent call last):
+  File "/home/user/crawling-lab/appendix/run_daily.py", line 14, in <module>
+    import collect_products as shop  # 7장 파일(이 폴더에 복사)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'collect_products'
+(종료 코드 1)

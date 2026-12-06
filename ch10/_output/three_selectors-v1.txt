@@ -1,0 +1,10 @@
+$ python ch10/three_selectors.py
+ 1개  복사한 경로: body > main > ul.news-list > li:nth-child(3) > h2
+      첫 값: 새록생활, 충북 공장 증설… 2027
+ 1개  순번: .news-list > li:nth-child(3) .title
+      첫 값: 새록생활, 충북 공장 증설… 2027
+ 1개  뜻 있는 이름: [data-article-id="n018"] [data-field="title"]
+      첫 값: 새록생활, 충북 공장 증설… 2027
+ 1개  날짜(이름 없음): [data-article-id="n018"] .date
+      첫 값: 2026.12.04 12:30
+[종료 코드 0]

@@ -1,0 +1,4 @@
+$ python ch08/collect_quotes.py
+멈춤: 시세표 0/5 받음 (다시 돌리면 그다음부터)
+이유: 403 Forbidden · 2026-12-05 11:31:05 · http://localhost:8800/stock/quotes?page=1
+요청 로그: 403 1번

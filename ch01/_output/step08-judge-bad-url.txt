@@ -1,0 +1,4 @@
+$ python ch01/fetch.py www.example.com/page
+상태 코드: bad-url
+도착 주소: 
+판정: 거부·없음

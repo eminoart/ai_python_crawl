@@ -1,0 +1,5 @@
+$ python ch04/qna_collect.py
+맨 바깥 키: ['total', 'questions']
+첫 질문: 지하 주차장에서 각 동 엘리베이터로 바로 이어지나요?
+첫 질문의 키: ['id', 'apt_id', 'apt_name', 'title', 'date', 'answer_count', 'internal_id', 'staff_memo']
+저장: qna.json

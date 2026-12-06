@@ -1,0 +1,5 @@
+$ python ch10/ai_news.py
+스키마: schema.json (기준 셀렉터 [data-article-id])
+요청 로그: 연결 실패 1번
+멈춤: 연결 실패 http://localhost:8810/news/
+[종료 코드 1]

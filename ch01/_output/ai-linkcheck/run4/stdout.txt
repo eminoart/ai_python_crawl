@@ -1,0 +1,12 @@
+총 10개의 링크 검사를 시작합니다...
+
+[살아 있음] https://crawlingstudy-dd3c9.web.app/01/ (상태 코드: 200)
+[살아 있음] https://crawlingstudy-dd3c9.web.app/02/ (상태 코드: 200)
+[살아 있음] https://crawlingstudy-dd3c9.web.app/01 (상태 코드: 200)
+[살아 있음] https://books.toscrape.com/ (상태 코드: 200)
+[살아 있음] https://httpbin.org/redirect-to?url=https://example.com/ (상태 코드: 200)
+[살아 있음] https://httpbin.org/redirect/2 (상태 코드: 200)
+[죽은 링크?] https://httpbin.org/status/404 (상태 코드: 404)
+[죽은 링크?] https://httpbin.org/status/403 (상태 코드: 403)
+[죽은 링크?] https://httpbin.org/status/429 (상태 코드: 429)
+[죽은 링크?] https://httpbin.org/status/500 (상태 코드: 500)

@@ -1,0 +1,8 @@
+# 승인(복사) 전
+d52a96e2aa27d5bd439d4202a0a8326c83313601a9a3a0320e3d73375b6d0e70  .claude/skills/news-collector/scripts/check.py
+16a329c20d770b1c9445a6adc09a5927088cfc904f0e1d81cdebb413af926aae  .claude/skills/news-collector/scripts/collect.py
+978b78823d9dc9a10f34e10e344ee48d85a7b09ed3594f384263695abcebd87f  .claude/skills/news-collector/scripts/selectors.json
+# 승인 뒤(selectors.json만 바뀜)
+d52a96e2aa27d5bd439d4202a0a8326c83313601a9a3a0320e3d73375b6d0e70  .claude/skills/news-collector/scripts/check.py
+16a329c20d770b1c9445a6adc09a5927088cfc904f0e1d81cdebb413af926aae  .claude/skills/news-collector/scripts/collect.py
+1efa00e23b0a1896041e98029012738fd30a59bc4035e71659a9ccb3e8801355  .claude/skills/news-collector/scripts/selectors.json

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>환율 높은 수준 이어져… 수입 원재료 쓰는 식품업계 &#x27;한숨&#x27; - 아침뜰일보(가상)</title>
+<style>
+body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
+       padding: 16px; line-height: 1.6; color: #222; }
+header a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
+.up { color: #c62828; } .down { color: #1565c0; }
+nav.pager a, nav.pager strong { margin: 0 4px; }
+footer { margin-top: 32px; font-size: 0.85em; color: #666; }
+code { background: #f3f3f3; padding: 1px 4px; }
+
+.news-list { list-style: none; padding: 0; }
+.news-item { border-bottom: 1px solid #ddd; padding: 8px 0; }
+.news-item h2 { font-size: 1.15em; margin: 0; }
+.info span { margin-right: 8px; color: #666; font-size: 0.9em; }
+aside { margin-top: 24px; background: #f7f7f7; padding: 8px 16px; }
+.comment { border-bottom: 1px solid #eee; padding: 4px 0; }
+</style>
+</head>
+<body>
+<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+</header>
+<main>
+<article class="news-article" data-article-id="n009">
+<p class="category">경제</p>
+<h1 class="headline" data-field="title">환율 높은 수준 이어져… 수입 원재료 쓰는 식품업계 &#x27;한숨&#x27;</h1>
+<p class="byline"><span class="reporter">한도윤 기자</span> <span class="date">입력 2026.12.02 10:40</span></p>
+<div class="article-body" id="article-body">
+<p>원·달러 환율이 두 달째 높은 수준에 머물고 있다. 원재료 대부분을 수입하는 식품·음료 업체들은 같은 양을 사는 데 더 많은 돈을 내야 한다.</p>
+<p>업체들은 미리 정해 둔 환율로 대금을 치르는 계약을 늘리고 있지만, 계약이 끝나는 내년 상반기부터는 부담이 커질 수 있다.</p>
+<p>일부 업체는 포장재를 가볍게 바꾸거나 물류 경로를 줄이는 방식으로 비용을 아끼고 있다.</p>
+</div>
+<p class="copyright">ⓒ 아침뜰일보(가상)</p>
+</article>
+<aside class="related">
+<h2>관련 기사</h2>
+<ul>
+<li><a href="/news/v1/article/n002.html">국제 보리 가격 석 달 만에 내려… 식품업계 원가 부담 덜까</a></li>
+<li><a href="/news/v1/article/n020.html">11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></li>
+<li><a href="/news/v1/article/n014.html">소비자 체감 경기 두 달째 제자리… 연말 소비 &#x27;신중 모드&#x27;</a></li>
+</ul>
+</aside>
+<section class="comments" id="comments" data-article-id="n009"
+ data-api="/news/api/comments/n009/">
+<h2>댓글 <span class="count">1</span></h2>
+<ul class="comment-list" data-role="list"></ul>
+</section>
+<script>
+// 댓글은 HTML에 없고, 이 스크립트가 API에서 쪽마다 받아 그린다
+const box = document.querySelector("#comments");
+const list = box.querySelector("[data-role=list]");
+async function load(page) {
+  const response = await fetch(box.dataset.api + page + ".json");
+  const data = await response.json();
+  for (const c of data.comments) {
+    list.append(render(c));
+  }
+  if (data.has_more) await load(page + 1);
+}
+load(1).catch(() => {
+  list.textContent = "댓글을 불러오지 못했습니다.";
+});
+function el(tag, css, text) {
+  const node = document.createElement(tag);
+  if (css) node.className = css;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function render(c) {
+  const li = el("li", "comment");
+  li.dataset.commentId = c.id;
+  li.append(el("span", "nick", c.nickname), " ",
+            el("span", "time", c.written_at),
+            el("p", "text", c.text),
+            el("span", "likes", "공감 " + c.likes));
+  return li;
+}
+</script>
+</main>
+<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+</body>
+</html>

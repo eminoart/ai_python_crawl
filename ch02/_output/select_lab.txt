@@ -1,0 +1,25 @@
+$ python ch02/select_lab.py
+ 3개  태그: a
+      첫 값: 시간표 다시 보기
+ 1개  id: #notice
+      첫 값: 공지 1월 강좌 신청은 12월 28일
+ 3개  class: .sale
+      첫 값: 할인 파이썬 업무 자동화 기초 가온
+ 3개  class 두 개: .course.sale
+      첫 값: 할인 파이썬 업무 자동화 기초 가온
+ 0개  공백 그대로: .course sale
+      첫 값: (없음)
+11개  속성: [data-course-id]
+      첫 값: 엑셀 데이터 정리 입문 나래 직무교육
+ 2개  속성 값: a[target="_blank"]
+      첫 값: 나래 직무교육원
+ 7개  후손: .steps li
+      첫 값: 배움다리 회원으로 로그인합니다.
+ 3개  자식: .steps > li
+      첫 값: 배움다리 회원으로 로그인합니다.
+ 1개  복사한 경로: body > main > div.course-list > div:nth-child(3) > h3
+      첫 값: 보고서 차트 만들기
+ 1개  순번: .course-list > div:nth-child(3) .name
+      첫 값: 보고서 차트 만들기
+ 1개  뜻 있는 이름: [data-course-id="c103"] .name
+      첫 값: 보고서 차트 만들기

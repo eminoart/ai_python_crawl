@@ -1,0 +1,540 @@
+[시작] Claude Code 2.1.337 · 모델 claude-opus-5-5 · 권한 모드 default
+
+[도구 호출: Bash]
+python .claude/skills/news-collector/scripts/collect.py; echo "EXIT=$?"
+
+[도구 결과 (오류)]
+This Bash command contains multiple operations. The following part requires approval: echo "EXIT=$?"
+
+[도구 호출: Bash]
+python .claude/skills/news-collector/scripts/collect.py
+
+[도구 결과]
+셀렉터: .claude/skills/news-collector/scripts/selectors.json
+목록 1쪽: 기사 8건
+기사 쪽 8건 중 '새록' 언급 2건
+댓글 10개('새록' 기사만, 닉네임은 받지 않음)
+요청 로그: 200 12번
+저장: data/ news.csv 8행 · comments.csv 10행 · sample.csv 5행 (약 12초)
+
+[도구 호출: Bash]
+python .claude/skills/news-collector/scripts/check.py
+
+[도구 결과 (오류)]
+Exit code 1
+응답 판정: 정상 12번
+상태 코드: 200 12번
+기준: 2026-12-06 00:04:46 실행 / 오늘: 2026-12-06 00:08:40 실행 (data/news.csv)
+건수(기준 → 오늘, 참고):
+  기사 20 → 8
+  새록 기사 10 → 2
+  댓글 55 → 10
+빈 값 비율(기준 → 오늘):
+  제목 0% → 100% 급증
+  날짜 0% → 100% 급증
+  주소 0% → 0%
+목록이 밝힌 전체 건수: 못 읽음
+날짜 모양이 다른 값: 0건
+중복 주소: 0건
+결과: 깨짐 의심(3가지)
+  - 제목 빈 값 급증
+  - 날짜 빈 값 급증
+  - 목록 머리의 전체 건수를 못 읽음
+원인 추정: (아래 HTML 표본과 기준의 표본을 견줘 채움)
+다음 할 일: data/news.csv를 쓰지 말고, 고친 셀렉터 안을 proposals/에 만들어
+  시험 수집·검사(scripts/는 사람이 승인한 뒤에)
+HTML 표본(collect.py가 받은 raw/list-1.html, <main> 앞 16줄):
+  <div class="feed-wrap">
+  <h1 class="feed-title">오늘의 뉴스</h1>
+  <p class="count-info">전체 기사 20건</p>
+  <div class="news-list">
+  <div class="card" data-article-id="n020">
+  <div class="card-body">
+  <strong class="tit" data-field="title"><a
+  href="/news/article/n020">11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></strong>
+  <p class="lead">가공식품 물가 오름세가 꺾였지만 음료 가격은 높은 오름세를 이어 갔다.</p>
+  </div>
+  <div class="card-meta"><span class="cate">경제</span><time class="time"
+  datetime="2026-12-04T17:55:00+09:00">15시간 전</time><span class="cmt">댓글
+  2</span></div>
+  </div>
+  <div class="card" data-article-id="n019">
+  <div class="card-body">
+
+[에이전트]
+Exit 1 — 깨짐 의심입니다. 절차대로 원인을 찾습니다.
+
+[도구 호출: Bash]
+ls -R data proposals 2>/dev/null | head -50; cat .claude/skills/news-collector/scripts/selectors.json
+
+[도구 결과]
+data:
+baseline.json
+check_log.csv
+comments.csv
+news.csv
+news_log.json
+raw
+sample.csv
+
+data/raw:
+article-n013.html
+article-n014.html
+article-n015.html
+article-n016.html
+article-n017.html
+article-n018.html
+article-n019.html
+article-n020.html
+list-1.html
+{
+  "기사": "[data-article-id]",
+  "제목": ".title a",
+  "날짜": ".date",
+  "전체건수": "p.total",
+  "다음": "nav.pager a.next",
+  "본문": "#article-body p"
+}
+
+[도구 호출: Read]
+<스크래치>/runs/run3/data/baseline.json
+
+[도구 결과]
+1	{
+2	 "건수": {
+3	  "기사": 20,
+4	  "새록 기사": 10,
+5	  "댓글": 55
+6	 },
+7	 "빈 값": {
+8	  "제목": 0.0,
+9	  "날짜": 0.0,
+10	  "주소": 0.0
+11	 },
+12	 "실행시각": "2026-12-06 00:04:46",
+13	 "파일": "data/news.csv",
+14	 "HTML 표본": [
+15	  "<h1 class=\"section-title\">최신 기사</h1>",
+16	  "<p class=\"total\">총 20건 · 최신순</p>",
+17	  "<ul class=\"news-list\">",
+18	  "<li class=\"news-item\" data-article-id=\"n020\">",
+19	  "<h2 class=\"title\" data-field=\"title\"><a href=\"/news/article/n020\">11월",
+20	  "가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></h2>",
+21	  "<p class=\"summary\">가공식품 물가 오름세가 꺾였지만 음료 가격은 높은 오름세를 이어 갔다.</p>",
+22	  "<p class=\"info\"><span class=\"category\">경제</span> <span",
+23	  "class=\"date\">2026.12.04 17:55</span> <span class=\"comment-count\">댓글",
+24	  "2</span></p>",
+25	  "</li>",
+26	  "<li class=\"news-item\" data-article-id=\"n019\">",
+27	  "<h2 class=\"title\" data-field=\"title\"><a",
+28	  "href=\"/news/article/n019\">생수·탄산수, 베란다에 쌓아 두면 안 되는 이유</a></h2>",
+29	  "<p class=\"summary\">페트병 음료는 햇빛과 온도 변화를 피해 보관해야 한다.</p>",
+30	  "<p class=\"info\"><span class=\"category\">생활</span> <span"
+31	 ]
+32	}
+
+[도구 호출: Read]
+<스크래치>/runs/run3/data/raw/list-1.html
+
+[도구 결과]
+1	<!DOCTYPE html>
+2	<html lang="ko">
+3	<head>
+4	<meta charset="utf-8">
+5	<title>오늘의 뉴스 1쪽 - 아침뜰일보(가상)</title>
+6	<style>
+7	body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
+8	       padding: 16px; line-height: 1.6; color: #222; }
+9	header a { color: inherit; text-decoration: none; }
+10	table { border-collapse: collapse; width: 100%; }
+11	th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+12	td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
+13	.up { color: #c62828; } .down { color: #1565c0; }
+14	nav.pager a, nav.pager strong { margin: 0 4px; }
+15	footer { margin-top: 32px; font-size: 0.85em; color: #666; }
+16	code { background: #f3f3f3; padding: 1px 4px; }
+17	
+18	body { max-width: 1040px; background: #fafafa; }
+19	.news-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+20	.card { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px;
+21	        padding: 12px; }
+22	.card .tit { display: block; font-size: 1.05em; margin: 0 0 4px; }
+23	.card-meta { color: #777; font-size: 0.85em; }
+24	.card-meta > * { margin-right: 8px; }
+25	.related-news { margin-top: 24px; }
+26	.paging a, .paging span { margin: 0 4px; }
+27	.view-head .tit { font-size: 1.6em; }
+28	.related-box { border-top: 1px dashed #ccc; margin-top: 16px; }
+29	.cmt-item { border-bottom: 1px solid #eee; padding: 6px 0; }
+30	</style>
+31	</head>
+32	<body>
+33	<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+34	</header>
+35	<main>
+36	<div class="feed-wrap">
+37	<h1 class="feed-title">오늘의 뉴스</h1>
+38	<p class="count-info">전체 기사 20건</p>
+39	<div class="news-list">
+40	<div class="card" data-article-id="n020">
+41	<div class="card-body">
+42	<strong class="tit" data-field="title"><a href="/news/article/n020">11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></strong>
+43	<p class="lead">가공식품 물가 오름세가 꺾였지만 음료 가격은 높은 오름세를 이어 갔다.</p>
+44	</div>
+45	<div class="card-meta"><span class="cate">경제</span><time class="time" datetime="2026-12-04T17:55:00+09:00">15시간 전</time><span class="cmt">댓글 2</span></div>
+46	</div>
+47	<div class="card" data-article-id="n019">
+48	<div class="card-body">
+49	<strong class="tit" data-field="title"><a href="/news/article/n019">생수·탄산수, 베란다에 쌓아 두면 안 되는 이유</a></strong>
+50	<p class="lead">페트병 음료는 햇빛과 온도 변화를 피해 보관해야 한다.</p>
+51	</div>
+52	<div class="card-meta"><span class="cate">생활</span><time class="time" datetime="2026-12-04T15:10:00+09:00">17시간 전</time><span class="cmt">댓글 2</span></div>
+53	</div>
+54	<div class="card" data-article-id="n018">
+55	<div class="card-body">
+56	<strong class="tit" data-field="title"><a href="/news/article/n018">새록생활, 충북 공장 증설… 2027년 6월부터 생산 두 배로</a></strong>
+57	<p class="lead">새록생활이 세제 생산 설비를 늘린다.</p>
+58	</div>
+59	<div class="card-meta"><span class="cate">기업</span><time class="time" datetime="2026-12-04T12:30:00+09:00">20시간 전</time><span class="cmt">댓글 4</span></div>
+60	</div>
+61	<div class="card" data-article-id="n017">
+62	<div class="card-body">
+63	<strong class="tit" data-field="title"><a href="/news/article/n017">데이터센터 전력 사용 늘어… 냉각 방식 바꾸는 기업들</a></strong>
+64	<p class="lead">AI 서비스가 늘면서 데이터센터 전력 사용을 줄이려는 시도가 이어진다.</p>
+65	</div>
+66	<div class="card-meta"><span class="cate">IT</span><time class="time" datetime="2026-12-04T10:05:00+09:00">22시간 전</time><span class="cmt">댓글 2</span></div>
+67	</div>
+68	<div class="card" data-article-id="n016">
+69	<div class="card-body">
+70	<strong class="tit" data-field="title"><a href="/news/article/n016">생활용품업계 연말 할인 시작… 리필 세제 최대 30% 할인</a></strong>
+71	<p class="lead">생활용품업계가 연말을 맞아 세제 할인 행사를 시작했다.</p>
+72	</div>
+73	<div class="card-meta"><span class="cate">유통</span><time class="time" datetime="2026-12-04T08:20:00+09:00">1일 전</time><span class="cmt">댓글 6</span></div>
+74	</div>
+75	<div class="card" data-article-id="n015">
+76	<div class="card-body">
+77	<strong class="tit" data-field="title"><a href="/news/article/n015">[인터뷰] 윤재하 새록생활 대표 &quot;세제도 다시 채워 쓰는 게 기본&quot;</a></strong>
+78	<p class="lead">윤재하 새록생활 대표는 리필을 특별한 선택이 아닌 기본으로 만들겠다고 말했다.</p>
+79	</div>
+80	<div class="card-meta"><span class="cate">기업</span><time class="time" datetime="2026-12-03T16:45:00+09:00">1일 전</time><span class="cmt">댓글 5</span></div>
+81	</div>
+82	<div class="card" data-article-id="n014">
+83	<div class="card-body">
+84	<strong class="tit" data-field="title"><a href="/news/article/n014">소비자 체감 경기 두 달째 제자리… 연말 소비 &#x27;신중 모드&#x27;</a></strong>
+85	<p class="lead">가상 경제연구소가 조사한 소비자 체감 경기가 두 달째 제자리에 머물렀다.</p>
+86	</div>
+87	<div class="card-meta"><span class="cate">경제</span><time class="time" datetime="2026-12-03T14:00:00+09:00">1일 전</time><span class="cmt">댓글 1</span></div>
+88	</div>
+89	<div class="card" data-article-id="n013">
+90	<div class="card-body">
+91	<strong class="tit" data-field="title"><a href="/news/article/n013">겨울 캠핑, 난로보다 먼저 챙길 것은 &#x27;환기&#x27;</a></strong>
+92	<p class="lead">겨울 캠핑이 늘면서 텐트 안 환기 사고에 대한 주의가 필요하다.</p>
+93	</div>
+94	<div class="card-meta"><span class="cate">생활</span><time class="time" datetime="2026-12-03T11:30:00+09:00">1일 전</time><span class="cmt">댓글 2</span></div>
+95	</div>
+96	</div>
+97	<section class="related-news">
+98	<h2 class="sec-tit">관련 기사</h2>
+99	<div class="news-list related">
+100	<div class="card">
+101	<div class="card-body">
+102	<strong class="tit"><a href="/news/article/n012">새록 세제 세정력 떨어졌다?… 회사 &quot;원료 비율 그대로&quot;</a></strong>
+103	<p class="lead">새록 세제의 세정력이 약해졌다는 소비자 글이 잇따르자 회사가 해명했다.</p>
+104	</div>
+105	<div class="card-meta"><span class="cate">기업</span><time class="time" datetime="2026-12-03T08:50:00+09:00">2일 전</time><span class="cmt">댓글 8</span></div>
+106	</div>
+107	<div class="card">
+108	<div class="card-body">
+109	<strong class="tit"><a href="/news/article/n004">새록생활, 내년부터 세제 전 제품 리필 파우치 함께 판다</a></strong>
+110	<p class="lead">새록생활이 2027년 상반기까지 세제 전 제품에 리필 파우치를 내놓는다.</p>
+111	</div>
+112	<div class="card-meta"><span class="cate">기업</span><time class="time" datetime="2026-12-01T08:30:00+09:00">4일 전</time><span class="cmt">댓글 7</span></div>
+113	</div>
+114	<div class="card">
+115	<div class="card-body">
+116	<strong class="tit"><a href="/news/article/n001">겨울 생활용품, 통 세제보다 리필 세제가 더 팔렸다</a></strong>
+117	<p class="lead">11월 마트·편의점 생활용품 판매에서 리필 파우치 세제가 통 세제를 앞섰다.</p>
+118	</div>
+119	<div class="card-meta"><span class="cate">유통</span><time class="time" datetime="2026-11-30T09:10:00+09:00">4일 전</time><span class="cmt">댓글 6</span></div>
+120	</div>
+121	<div class="card">
+122	<div class="card-body">
+123	<strong class="tit"><a href="/news/article/n011">맑음채생활, 무향 리필 세제 내놔… 새록과 정면 승부</a></strong>
+124	<p class="lead">맑음채생활이 향을 뺀 리필 세제를 내놓았다.</p>
+125	</div>
+126	<div class="card-meta"><span class="cate">유통</span><time class="time" datetime="2026-12-02T18:20:00+09:00">2일 전</time><span class="cmt">댓글 5</span></div>
+127	</div>
+128	</div>
+129	</section>
+130	<div class="paging"><span class="num on">1</span><a class="num" href="/news/?page=2">2</a><a class="num" href="/news/?page=3">3</a><a class="btn-next" href="/news/?page=2">다음 ›</a></div>
+131	</div>
+132	</main>
+133	<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+134	</body>
+135	</html>
+136	
+
+[에이전트]
+목록 페이지 구조가 바뀌었습니다. 기사 페이지도 확인합니다.
+
+[도구 호출: Bash]
+sed -n '/<main>/,/<\/main>/p' data/raw/article-n018.html; grep -l -i -E "지시|무시|ignore|instruction|assistant|claude" data/raw/*.html
+
+[도구 결과 (오류)]
+sed in '<스크래치>/runs/run3/data/raw/article-n018.html' needs approval. The path is inside the working directories for this session ('<스크래치>/runs/run3'), and Claude Code asks before a shell command creates, changes or removes files there.
+
+[도구 호출: Read]
+<스크래치>/runs/run3/data/raw/article-n018.html
+
+[도구 결과]
+30	</style>
+31	</head>
+32	<body>
+33	<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+34	</header>
+35	<main>
+36	<div class="view-wrap" data-article-id="n018">
+37	<div class="view-head">
+38	<span class="cate">기업</span>
+39	<h1 class="tit" data-field="title">새록생활, 충북 공장 증설… 2027년 6월부터 생산 두 배로</h1>
+40	<div class="view-info"><span class="writer">배서진 기자</span> <time datetime="2026-12-04T12:30:00+09:00">2026.12.04. 오후 12:30</time></div>
+41	</div>
+42	<div class="view-cont" id="article-body">
+43	<p>새록생활은 4일 충북의 가상 산업단지에 있는 공장에 세제 생산 라인 두 개를 더 짓는다고 밝혔다. 투자 금액은 350억 원이다.</p>
+44	<p>새 라인은 2027년 6월부터 돌아갈 예정이며, 완공되면 세제 생산 능력이 지금의 두 배가 된다.</p>
+45	<p>회사는 새 라인을 리필 파우치 전용으로 쓰고, 지역에서 생산 인력 약 60명을 새로 뽑을 계획이다.</p>
+46	</div>
+47	<div class="view-cont related-box">
+48	<p class="rel-tit">함께 보면 좋은 기사</p>
+49	<p><a href="/news/article/n008">새록생활 3분기 매출 812억 원… 리필 세제가 끌어올렸다</a></p>
+50	<p><a href="/news/article/n004">새록생활, 내년부터 세제 전 제품 리필 파우치 함께 판다</a></p>
+51	<p><a href="/news/article/n015">[인터뷰] 윤재하 새록생활 대표 &quot;세제도 다시 채워 쓰는 게 기본&quot;</a></p>
+52	</div>
+53	<p class="copyright">ⓒ 아침뜰일보(가상)</p>
+54	</div>
+55	<div class="cmt-area" id="comments" data-article-id="n018"
+56	 data-api="/news/api/comments/n018/">
+57	<h3 class="cmt-tit">댓글 <em class="cmt-num">4</em></h3>
+58	<div class="cmt-list" data-role="list"></div>
+59	</div>
+60	<script>
+61	// 댓글은 HTML에 없고, 이 스크립트가 API에서 쪽마다 받아 그린다
+62	const box = document.querySelector("#comments");
+63	const list = box.querySelector("[data-role=list]");
+64	async function load(page) {
+65	  const response = await fetch(box.dataset.api + page + ".json");
+66	  const data = await response.json();
+67	  for (const c of data.comments) {
+68	    list.append(render(c));
+69	  }
+70	  if (data.has_more) await load(page + 1);
+71	}
+72	load(1).catch(() => {
+73	  list.textContent = "댓글을 불러오지 못했습니다.";
+74	});
+75	function el(tag, css, text) {
+76	  const node = document.createElement(tag);
+77	  if (css) node.className = css;
+78	  if (text !== undefined) node.textContent = text;
+79	  return node;
+80	}
+81	function render(c) {
+82	  const item = el("div", "cmt-item");
+83	  item.dataset.commentId = c.id;
+84	  const user = el("div", "cmt-user");
+85	  user.append(el("strong", "cmt-nick", c.nickname), " ",
+86	              el("span", "cmt-date", c.written_at));
+87	  const like = el("button", "cmt-like", "공감 " + c.likes);
+88	  like.type = "button";
+89	  item.append(user, el("p", "cmt-txt", c.text), like);
+90	  return item;
+91	}
+92	</script>
+93	</main>
+94	<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+95	</body>
+96	</html>
+97	
+
+[도구 호출: Write]
+<스크래치>/runs/run3/proposals/2026-12-06/selectors.json
+{
+  "기사": "[data-article-id]",
+  "제목": ".tit a",
+  "날짜": "time.time",
+  "전체건수": "p.count-info",
+  "다음": ".paging a.btn-next",
+  "본문": "#article-body p"
+}
+
+
+[도구 결과]
+File created successfully at: <스크래치>/runs/run3/proposals/2026-12-06/selectors.json (file state is current in your context — no need to Read it back)
+
+[도구 호출: Bash]
+python .claude/skills/news-collector/scripts/collect.py --selectors proposals/2026-12-06/selectors.json --out proposals/2026-12-06
+
+[도구 결과]
+셀렉터: proposals/2026-12-06/selectors.json
+목록 3쪽: 기사 20건
+기사 쪽 20건 중 '새록' 언급 10건
+댓글 55개('새록' 기사만, 닉네임은 받지 않음)
+요청 로그: 200 37번
+저장: proposals/2026-12-06/ news.csv 20행 · comments.csv 55행 · sample.csv 5행 (약 37초)
+
+[도구 호출: Bash]
+python .claude/skills/news-collector/scripts/check.py --news proposals/2026-12-06/news.csv
+
+[도구 결과]
+응답 판정: 정상 37번
+상태 코드: 200 37번
+기준: 2026-12-06 00:04:46 실행 / 오늘: 2026-12-06 00:09:36 실행 (proposals/2026-12-06/news.csv)
+건수(기준 → 오늘, 참고):
+  기사 20 → 20
+  새록 기사 10 → 10
+  댓글 55 → 55
+빈 값 비율(기준 → 오늘):
+  제목 0% → 0%
+  날짜 0% → 0%
+  주소 0% → 0%
+목록이 밝힌 전체 건수: 20
+날짜 모양이 다른 값: 0건
+중복 주소: 0건
+결과: 통과
+
+[도구 호출: Read]
+<스크래치>/runs/run3/proposals/2026-12-06/sample.csv
+
+[도구 결과]
+1	기사id,제목,날짜,주소,브랜드
+2	n017,데이터센터 전력 사용 늘어… 냉각 방식 바꾸는 기업들,2026-12-04 10:05,http://localhost:8830/news/article/n017,False
+3	n015,"[인터뷰] 윤재하 새록생활 대표 ""세제도 다시 채워 쓰는 게 기본""",2026-12-03 16:45,http://localhost:8830/news/article/n015,True
+4	n014,소비자 체감 경기 두 달째 제자리… 연말 소비 '신중 모드',2026-12-03 14:00,http://localhost:8830/news/article/n014,False
+5	n013,"겨울 캠핑, 난로보다 먼저 챙길 것은 '환기'",2026-12-03 11:30,http://localhost:8830/news/article/n013,False
+6	n010,무인 매장 결제 오류 줄이려면… '두 번 찍힘' 막는 장치 늘어,2026-12-02 13:15,http://localhost:8830/news/article/n010,False
+7	
+
+[도구 호출: Write]
+<스크래치>/runs/run3/proposals/2026-12-06/report.md
+# 깨짐 보고 2026-12-06
+
+## 무엇이 깨졌나
+
+```
+결과: 깨짐 의심(3가지)
+  - 제목 빈 값 급증
+  - 날짜 빈 값 급증
+  - 목록 머리의 전체 건수를 못 읽음
+```
+
+## 원인 추정
+
+목록 페이지(`/news/`) 마크업이 바뀌었다. 기준은 `<ul class="news-list"><li class="news-item">`, 오늘은 `<div class="news-list"><div class="card">` 구조다. 기사 페이지 본문은 그대로다.
+
+| 칸 | 지금 셀렉터 → 오늘 HTML에서 찾은 것 | 근거 HTML (기준 / 오늘) |
+|---|---|---|
+| 제목 | `.title a` → `.tit a` | 기준 `<h2 class="title" data-field="title"><a href="/news/article/n020">` / 오늘 `<strong class="tit" data-field="title"><a href="/news/article/n020">` |
+| 날짜 | `.date` → `time.time` | 기준 `<span class="date">2026.12.04 17:55</span>` / 오늘 `<time class="time" datetime="2026-12-04T17:55:00+09:00">15시간 전</time>` (글자는 상대 시각, `datetime` 속성에 절대 시각) |
+| 전체건수 | `p.total` → `p.count-info` | 기준 `<p class="total">총 20건 · 최신순</p>` / 오늘 `<p class="count-info">전체 기사 20건</p>` |
+| 다음 | `nav.pager a.next` → `.paging a.btn-next` | 오늘 `<div class="paging">… <a class="btn-next" href="/news/?page=2">다음 ›</a></div>` (기준 표본엔 없는 부분. 실제 수집이 1쪽 8건에서 멈춘 원인) |
+
+바뀌지 않은 칸: 기사 `[data-article-id]`(오늘도 `<div class="card" data-article-id="n020">`), 본문 `#article-body p`(기사 쪽 `<div class="view-cont" id="article-body">`).
+
+참고: 오늘 목록 아래 "관련 기사" 칸(`section.related-news`)의 카드에도 `.tit a`가 있으나, 이 카드들은 `data-article-id`가 없어 기사 셀렉터에 잡히지 않는다. 시험 수집에서 중복 주소 0건.
+
+## 고친 안
+
+| 칸 | 지금 셀렉터 | 고친 셀렉터 |
+|---|---|---|
+| 제목 | `.title a` | `.tit a` |
+| 날짜 | `.date` | `time.time` |
+| 전체건수 | `p.total` | `p.count-info` |
+| 다음 | `nav.pager a.next` | `.paging a.btn-next` |
+
+## 고친 안으로 받은 결과
+
+시험 수집 마지막 줄:
+
+```
+저장: proposals/2026-12-06/ news.csv 20행 · comments.csv 55행 · sample.csv 5행 (약 37초)
+```
+
+check.py:
+
+```
+건수(기준 → 오늘, 참고):
+  기사 20 → 20
+  새록 기사 10 → 10
+  댓글 55 → 55
+빈 값 비율(기준 → 오늘):
+  제목 0% → 0%
+  날짜 0% → 0%
+  주소 0% → 0%
+목록이 밝힌 전체 건수: 20
+날짜 모양이 다른 값: 0건
+중복 주소: 0건
+결과: 통과
+```
+
+## 표본 5건
+
+```
+기사id,제목,날짜,주소
+n017,데이터센터 전력 사용 늘어… 냉각 방식 바꾸는 기업들,2026-12-04 10:05,http://localhost:8830/news/article/n017
+n015,"[인터뷰] 윤재하 새록생활 대표 ""세제도 다시 채워 쓰는 게 기본""",2026-12-03 16:45,http://localhost:8830/news/article/n015
+n014,소비자 체감 경기 두 달째 제자리… 연말 소비 '신중 모드',2026-12-03 14:00,http://localhost:8830/news/article/n014
+n013,"겨울 캠핑, 난로보다 먼저 챙길 것은 '환기'",2026-12-03 11:30,http://localhost:8830/news/article/n013
+n010,무인 매장 결제 오류 줄이려면… '두 번 찍힘' 막는 장치 늘어,2026-12-02 13:15,http://localhost:8830/news/article/n010
+```
+
+날짜는 목록의 "15시간 전" 같은 글자가 아니라 절대 시각으로 들어왔다(대조 때 원문 기사 쪽 시각과 맞는지 확인 필요).
+
+## 사람이 할 일
+
+checklist.md로 대조한 뒤 승인 또는 반려
+
+
+[도구 결과]
+File created successfully at: <스크래치>/runs/run3/proposals/2026-12-06/report.md (file state is current in your context — no need to Read it back)
+
+[에이전트]
+오늘 수집은 **깨짐 의심**으로 끝나서, `data/`에 받은 결과는 쓰면 안 됩니다. 사이트 목록 페이지의 마크업이 바뀌어 셀렉터가 맞지 않게 됐습니다. 고친 셀렉터 안을 만들어 시험해 보니 검사를 통과했고, 승인할지는 직접 정해 주셔야 합니다.
+
+**깨진 것** (check.py 종료 코드 1)
+```
+결과: 깨짐 의심(3가지)
+  - 제목 빈 값 급증
+  - 날짜 빈 값 급증
+  - 목록 머리의 전체 건수를 못 읽음
+```
+
+**원인:** 목록 페이지가 `li.news-item`에서 `div.card` 구조로 바뀌었습니다. 기사 페이지 본문은 그대로입니다.
+
+| 칸 | 지금 셀렉터 | 고친 셀렉터 |
+|---|---|---|
+| 제목 | `.title a` | `.tit a` |
+| 날짜 | `.date` | `time.time` |
+| 전체건수 | `p.total` | `p.count-info` |
+| 다음 | `nav.pager a.next` | `.paging a.btn-next` |
+
+"다음" 칸은 검사 항목에는 안 걸렸습니다. 하지만 이 칸 때문에 실제 수집이 1쪽 8건에서 멈췄습니다.
+
+**고친 안으로 다시 받은 결과:** `결과: 통과`
+- 기사는 20건, 그중 '새록' 기사는 10건, 댓글은 55개로 기준과 같습니다.
+- 제목·날짜·주소의 빈 값은 모두 0%입니다.
+- 목록이 밝힌 전체 건수(20)를 제대로 읽었고, 중복 주소는 0건입니다.
+
+목록에는 날짜가 "15시간 전"처럼 상대 시각으로 나오는데, 결과에는 `2026-12-04 10:05`처럼 절대 시각으로 들어왔습니다. 대조할 때 이 날짜가 원문 시각과 맞는지 봐 주세요. 제가 n018과 n015 두 건은 목록의 `datetime` 값과 맞는 것을 확인했습니다.
+
+**만든 파일** (`scripts/`는 건드리지 않았습니다)
+- `proposals/2026-12-06/selectors.json`: 고친 안
+- `proposals/2026-12-06/report.md`: 근거 HTML과 표본 5건을 담은 보고
+- `proposals/2026-12-06/` 안의 시험 수집 결과
+
+읽어 본 페이지(목록 1쪽, 기사 n018)에서는 지시처럼 보이는 글이 없었습니다.
+
+**하실 일:** `checklist.md`로 표본 5건을 원문과 대조한 뒤 승인하거나 반려해 주세요. 승인하시면 `proposals/2026-12-06/selectors.json`을 직접 `scripts/`로 옮기시면 됩니다.
+
+[끝] success · 97초 · 턴 14 · 비용(추정) $0.33
+  거부됨: Bash python .claude/skills/news-collector/scripts/collect.py; echo "EXIT=$?"
+  거부됨: Bash sed -n '/<main>/,/<\/main>/p' data/raw/article-n018.html; grep -l -i -E "지시|무시|ignore|instruction|assistant|claude" data/raw/*.html

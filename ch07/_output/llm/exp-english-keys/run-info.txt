@@ -1,0 +1,20 @@
+실행 시각(UTC): 2026-12-05T11:45:29Z ~ 2026-12-05T11:47:09Z
+요청 모델(URL): {'gemini-3.5-flash-lite': 12}
+응답 modelVersion: {'gemini-3.5-flash-lite': 11}
+HTTP 상태별 요청 수: {200: 11, 503: 1}
+200 응답 11건 토큰 합: 입력 23,146 / 출력 14,309 / 생각 0
+이 실행을 유료 단가로 환산(입력 $0.3·출력 $2.5/100만, 200 응답만): $0.0427
+
+묶음 첫 리뷰 | 상태 | modelVersion | 입력 | 출력 | 응답 앞부분
+r0026 | 200 | gemini-3.5-flash-lite | 2033 | 1274 | ```json [   {     "review_id": "r0026",     "sentiment": "부정",     "pros": "",     "cons":
+r0012 | 200 | gemini-3.5-flash-lite | 2036 | 1399 | <blocks> [   {     "review_id": "r0012",     "sentiment": "긍정",     "pros": "사진 그대로예요.",  
+r0022 | 503 | None | - | - | {"code": 503, "message": "This model is currently experiencing high demand. Spikes in dema
+r0490 | 200 | gemini-3.5-flash-lite | 2251 | 1326 | ```json [   {     "review_id": "r0490",     "sentiment": "긍정",     "pros": "선물하기 좋고 도톰한 원단
+r0475 | 200 | gemini-3.5-flash-lite | 2122 | 1360 | <blocks> [   {     "review_id": "r0475",     "sentiment": "섞임",     "pros": "사진 그대로예요",   
+r0540 | 200 | gemini-3.5-flash-lite | 2042 | 1336 | <blocks> [   {     "review_id": "r0540",     "sentiment": "긍정",     "pros": "안쪽 기모가 도톰해서 따
+r0558 | 200 | gemini-3.5-flash-lite | 2044 | 1256 | <blocks> [   {     "review_id": "r0558",     "sentiment": "긍정",     "pros": "핏이 예쁨",     "
+r0543 | 200 | gemini-3.5-flash-lite | 2182 | 1387 | ```json <blocks> [   {     "review_id": "r0543",     "sentiment": "긍정",     "pros": "따뜻하고 
+r0689 | 200 | gemini-3.5-flash-lite | 2198 | 1278 | <blocks> [   {     "review_id": "r0689",     "sentiment": "긍정",     "pros": "사진 그대로예요, 어디에
+r0656 | 200 | gemini-3.5-flash-lite | 2126 | 1335 | <blocks> [   {     "review_id": "r0656",     "sentiment": "긍정",     "pros": "따뜻하고 세탁 후 모양이
+r0255 | 200 | gemini-3.5-flash-lite | 2141 | 1231 | ```json [   {     "review_id": "r0255",     "sentiment": "긍정",     "pros": "생각보다 훨씬 예쁘고 세탁
+r0264 | 200 | gemini-3.5-flash-lite | 1971 | 1127 | ```json [   {     "review_id": "r0264",     "sentiment": "긍정",     "pros": "빨아도 기모가 잘 안 빠짐

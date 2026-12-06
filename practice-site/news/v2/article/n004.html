@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>새록생활, 내년부터 세제 전 제품 리필 파우치 함께 판다 - 아침뜰일보(가상)</title>
+<style>
+body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
+       padding: 16px; line-height: 1.6; color: #222; }
+header a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
+.up { color: #c62828; } .down { color: #1565c0; }
+nav.pager a, nav.pager strong { margin: 0 4px; }
+footer { margin-top: 32px; font-size: 0.85em; color: #666; }
+code { background: #f3f3f3; padding: 1px 4px; }
+
+body { max-width: 1040px; background: #fafafa; }
+.news-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.card { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px;
+        padding: 12px; }
+.card .tit { display: block; font-size: 1.05em; margin: 0 0 4px; }
+.card-meta { color: #777; font-size: 0.85em; }
+.card-meta > * { margin-right: 8px; }
+.related-news { margin-top: 24px; }
+.paging a, .paging span { margin: 0 4px; }
+.view-head .tit { font-size: 1.6em; }
+.related-box { border-top: 1px dashed #ccc; margin-top: 16px; }
+.cmt-item { border-bottom: 1px solid #eee; padding: 6px 0; }
+</style>
+</head>
+<body>
+<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+</header>
+<main>
+<div class="view-wrap" data-article-id="n004">
+<div class="view-head">
+<span class="cate">기업</span>
+<h1 class="tit" data-field="title">새록생활, 내년부터 세제 전 제품 리필 파우치 함께 판다</h1>
+<div class="view-info"><span class="writer">배서진 기자</span> <time datetime="2026-12-01T08:30:00+09:00">2026.12.01. 오전 8:30</time></div>
+</div>
+<div class="view-cont" id="article-body">
+<p>새록생활은 1일 &#x27;새록 세제&#x27; 1L와 2L 제품의 리필 파우치를 내년 3월부터 팔고, 나머지 제품도 6월까지 리필 파우치를 갖추겠다고 밝혔다.</p>
+<p>리필 파우치는 통보다 플라스틱을 덜 쓴다. 회사는 이번 전환으로 한 해 플라스틱 약 40톤을 줄일 수 있다고 설명했다.</p>
+<p>새록생활 관계자는 &quot;통을 다시 쓰고 싶다는 소비자 의견이 많아 전환 시점을 앞당겼다&quot;고 말했다.</p>
+</div>
+<div class="view-cont related-box">
+<p class="rel-tit">함께 보면 좋은 기사</p>
+<p><a href="/news/v2/article/n018.html">새록생활, 충북 공장 증설… 2027년 6월부터 생산 두 배로</a></p>
+<p><a href="/news/v2/article/n012.html">새록 세제 세정력 떨어졌다?… 회사 &quot;원료 비율 그대로&quot;</a></p>
+<p><a href="/news/v2/article/n015.html">[인터뷰] 윤재하 새록생활 대표 &quot;세제도 다시 채워 쓰는 게 기본&quot;</a></p>
+</div>
+<p class="copyright">ⓒ 아침뜰일보(가상)</p>
+</div>
+<div class="cmt-area" id="comments" data-article-id="n004"
+ data-api="/news/api/comments/n004/">
+<h3 class="cmt-tit">댓글 <em class="cmt-num">7</em></h3>
+<div class="cmt-list" data-role="list"></div>
+</div>
+<script>
+// 댓글은 HTML에 없고, 이 스크립트가 API에서 쪽마다 받아 그린다
+const box = document.querySelector("#comments");
+const list = box.querySelector("[data-role=list]");
+async function load(page) {
+  const response = await fetch(box.dataset.api + page + ".json");
+  const data = await response.json();
+  for (const c of data.comments) {
+    list.append(render(c));
+  }
+  if (data.has_more) await load(page + 1);
+}
+load(1).catch(() => {
+  list.textContent = "댓글을 불러오지 못했습니다.";
+});
+function el(tag, css, text) {
+  const node = document.createElement(tag);
+  if (css) node.className = css;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function render(c) {
+  const item = el("div", "cmt-item");
+  item.dataset.commentId = c.id;
+  const user = el("div", "cmt-user");
+  user.append(el("strong", "cmt-nick", c.nickname), " ",
+              el("span", "cmt-date", c.written_at));
+  const like = el("button", "cmt-like", "공감 " + c.likes);
+  like.type = "button";
+  item.append(user, el("p", "cmt-txt", c.text), like);
+  return item;
+}
+</script>
+</main>
+<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+</body>
+</html>

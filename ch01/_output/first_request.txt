@@ -1,0 +1,16 @@
+$ python ch01/first_request.py
+상태 코드: 200
+content-type: text/html; charset=utf-8
+본문 글자 수: 1130
+본문 앞 200자:
+<!DOCTYPE html>
+<html>
+<head>
+<title>크롤링 연습사이트 01</title>
+</head>
+<body>
+<h1>저의 첫 웹사이트 오신것을 환영합니다.</h1>
+<h1 title="welcome">인사이트캠퍼스.</h1>
+<h2>이곳은 크롤링 연습을 위한 웹사이트입니다.</h2>
+<table border="1">
+    <thead

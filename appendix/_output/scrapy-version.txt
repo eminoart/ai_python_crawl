@@ -1,0 +1,3 @@
+$ scrapy version
+Scrapy 2.20.0
+(종료 코드 0)

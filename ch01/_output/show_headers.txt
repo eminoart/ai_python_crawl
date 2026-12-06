@@ -1,0 +1,15 @@
+$ python ch01/show_headers.py
+기본 User-Agent: python-requests/2.34.2
+[보낸 요청 헤더]
+  User-Agent: my-crawler/1.0 (+https://example.com/contact)
+  Accept-Encoding: gzip, deflate
+  Accept: */*
+  Connection: keep-alive
+[받은 응답 헤더]
+  access-control-allow-credentials: true
+  access-control-allow-origin: *
+  access-control-expose-headers: Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate
+  content-length: 177
+  content-type: application/json
+  x-content-type-options: nosniff
+  date: Sat, 05 Dec 2026 00:47:15 GMT

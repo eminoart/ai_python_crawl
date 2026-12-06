@@ -1,0 +1,23 @@
+{
+  "product_id": "p098",
+  "page": 1,
+  "per_page": 20,
+  "total": 2,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0819",
+      "rating": 1,
+      "date": "2026-10-29",
+      "option": "블랙 / FREE",
+      "body": "프리 사이즈인데 저한테는 어깨가 좀 끼어요. 반품할까 고민 중이에요."
+    },
+    {
+      "id": "r0820",
+      "rating": 4,
+      "date": "2026-10-07",
+      "option": "소라 / FREE",
+      "body": "올겨울 내내 입을 것 같아요. 소라 색이 정말 예뻐요."
+    }
+  ]
+}

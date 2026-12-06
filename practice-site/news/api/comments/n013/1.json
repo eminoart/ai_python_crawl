@@ -1,0 +1,23 @@
+{
+  "article_id": "n013",
+  "page": 1,
+  "per_page": 5,
+  "total": 2,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c051",
+      "nickname": "눈사***",
+      "written_at": "2026-12-03 12:04",
+      "text": "텐트용 경보기는 어떤 걸 사야 하나요?",
+      "likes": 7
+    },
+    {
+      "id": "c050",
+      "nickname": "봄비***",
+      "written_at": "2026-12-03 11:47",
+      "text": "경보기 꼭 챙기세요. 정말 중요합니다.",
+      "likes": 35
+    }
+  ]
+}

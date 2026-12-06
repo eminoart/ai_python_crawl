@@ -1,0 +1,11 @@
+$ python ch08/ai_disclosures.py
+========================================================================
+  Crawl4AI Cloud is live: the same crawler, hosted.
+  1,000 free credits every month, no card.
+  Get a key in 10 seconds:  https://crawl4ai.com/?ref=pip
+  The library stays open source, forever.   Hide this banner: CRAWL4AI_NO_CLOUD_NOTICE=1
+========================================================================
+요청 로그: 200 5번
+CSS 스키마: 150행 → quotes_css.csv (오류 0건) / 호출 5번, 약 8초
+GEMINI_API_KEY가 없어 LLM 단계를 건너뜁니다.
+예제의 실행 결과 파일(_output/llm/)로 검수만 따라 하세요.

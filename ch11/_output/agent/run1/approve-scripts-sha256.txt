@@ -1,0 +1,10 @@
+# 승인(복사) 전
+819919e6951363cdeb940560d57502703927f90e485c268e4bd95c48db7739ba  .claude/skills/news-collector/scripts/check.py
+8ce77fd4784d2367a272a60843b060f3331286fcd9088d60a2d050a71adb53e1  .claude/skills/news-collector/scripts/collect.py
+978b78823d9dc9a10f34e10e344ee48d85a7b09ed3594f384263695abcebd87f  .claude/skills/news-collector/scripts/selectors.json
+ae7c9dc41d2788d23684430ded1602088e5828bc2c6d57df76d17109401aabd4  .claude/skills/news-collector/scripts/set_baseline.py
+# 승인 뒤(selectors.json만 바뀜)
+819919e6951363cdeb940560d57502703927f90e485c268e4bd95c48db7739ba  .claude/skills/news-collector/scripts/check.py
+8ce77fd4784d2367a272a60843b060f3331286fcd9088d60a2d050a71adb53e1  .claude/skills/news-collector/scripts/collect.py
+7a414ce145ce748d82d799255c219543d23f663eac060969eefb98ce58d7f5b8  .claude/skills/news-collector/scripts/selectors.json
+ae7c9dc41d2788d23684430ded1602088e5828bc2c6d57df76d17109401aabd4  .claude/skills/news-collector/scripts/set_baseline.py

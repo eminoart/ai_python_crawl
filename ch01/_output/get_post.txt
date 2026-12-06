@@ -1,0 +1,6 @@
+$ python ch01/get_post.py
+GET 주소: https://httpbin.org/get?keyword=%EB%85%B8%ED%8A%B8%EB%B6%81&page=2
+서버가 받은 값: {'keyword': '노트북', 'page': '2'}
+POST 폼으로 보낸 값: {'keyword': '노트북', 'page': '2'}
+POST JSON으로 보낸 값: {'keyword': '노트북', 'page': 2}
+/post에 GET으로 보내면: 405

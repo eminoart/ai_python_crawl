@@ -1,0 +1,2 @@
+$ python ch09/public_api.py
+요청 실패: ReadTimeout

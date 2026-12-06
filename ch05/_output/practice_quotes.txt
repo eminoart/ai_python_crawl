@@ -1,0 +1,4 @@
+$ python ch05/practice_quotes.py
+requests로 받은 인용문: 0개
+Playwright로 그린 뒤 인용문: 10개
+첫 인용문: “The world as we have created it is a pr

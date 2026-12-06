@@ -1,0 +1,2 @@
+$ python ch06/sync_page.py
+가람 늘봄채 1단지

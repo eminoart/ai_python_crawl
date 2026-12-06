@@ -1,0 +1,16 @@
+{
+  "product_id": "p043",
+  "page": 1,
+  "per_page": 20,
+  "total": 1,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0383",
+      "rating": 4,
+      "date": "2026-11-30",
+      "option": "아이보리 / FREE",
+      "body": "예쁘긴 한데 이 가격이면 좀 더 두꺼웠으면 해요. 첫 세탁 때 아이보리 물이 빠졌어요."
+    }
+  ]
+}

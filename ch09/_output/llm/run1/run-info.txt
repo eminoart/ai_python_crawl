@@ -1,0 +1,10 @@
+run1 — 코드 검증관 7일차 LLM 실행(2026-12-06 UTC)
+- console.txt 2~7행(====로 둘러싼 Crawl4AI Cloud 안내 6줄)은 새 Crawl4AI 홈 폴더의 그날 첫 실행이라 나온 stderr. run2·run3에는 없음. 원고 출력 블록은 8~12행
+- 실행 시각(UTC) 2026-12-06T04:39:23Z ~ 2026-12-06T04:41:44Z · HTTP {200: 30} · modelVersion {'gemini-3.5-flash-lite': 30}
+- 토큰(200 응답 합) 입력 66,685 / 출력 4,884 · 유료 단가 환산 $0.0322
+- 실제 명령: python _output/llm/route_gemini.py ch09/ai_jobs.py (LLM_LOG 기록, 프록시 키 주입 환경이라 ?key= 쿼리만 지움). 독자 명령은 python ch09/ai_jobs.py
+- .env: GEMINI_API_KEY=dummy-key-for-proxy(가짜 값, 진짜 키는 프록시가 넣음). 기록 파일에 키 없음
+- 입력: 같은 서버(기본 30분)·같은 auth.json으로 run마다 상세 30건을 다시 받음. raw/ 30개 md5가 세 run 모두 같음(입력 토큰 66,685로 같음)
+- 환경: Ubuntu 24.04 컨테이너, Python 3.13.18, crawl4ai 0.9.6, unclecode-litellm 1.81.13, 모의 서버 python mock_server/run.py(127.0.0.1:8800)
+- 차트: KOREAN_FONT_FILE=/usr/share/fonts/truetype/nanum/NanumGothic.ttf python _output/llm/route_gemini.py ch09/chart.py (chart.py의 'AppleGothic' 이름으로 나눔고딕을 찾게 하는 검증용 래퍼. chart.py는 고치지 않음)
+- 다시 녹화(2026-12-06 UTC, 예제 개발자): chart.py를 고친 뒤(연봉 줄에 뺀 사유별 건수, 끝점을 점으로) 이 run의 jobs.csv로 chart.py만 다시 실행해 chart.txt를 바꿈(LLM 재호출 없음, 같은 래퍼). 위 차트 줄의 "chart.py는 고치지 않음"은 처음 녹화 때 이야기

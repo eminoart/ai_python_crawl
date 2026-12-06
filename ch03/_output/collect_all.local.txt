@@ -1,0 +1,32 @@
+$ python ch03/collect_all.py
+목록 1쪽: 링크 9개
+목록 2쪽: 링크 9개
+목록 3쪽: 링크 8개
+건너뜀(robots.txt): http://127.0.0.1:8763/private/agents.html
+200 a01.html
+200 a02.html
+200 a03.html
+200 a04.html
+200 a05.html
+200 a06.html
+200 a07.html
+200 a08.html
+200 a09.html
+200 a10.html
+200 a11.html
+200 a12.html
+200 a13.html
+200 a14.html
+200 a15.html
+200 a16.html
+200 a17.html
+200 a18.html
+200 a19.html
+200 a20.html
+200 a21.html
+200 a22.html
+200 a23.html
+200 a24.html
+요청 28번, 약 27초
+상세 링크 25개, 중복을 빼면 24개
+건너뛴 주소: ['http://127.0.0.1:8763/private/agents.html']

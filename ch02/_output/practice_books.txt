@@ -1,0 +1,4 @@
+$ python ch02/practice_books.py
+개수: 20
+첫 제목(화면 글자): A Light in the ...
+첫 제목(title 속성): A Light in the Attic

@@ -1,0 +1,4 @@
+$ python ch06/crawl_template.py
+/home/user/crawling-lab/ch06/crawl_template.py:22: RuntimeWarning: coroutine 'main' was never awaited
+  main()  # asyncio.run 없이 부름
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback

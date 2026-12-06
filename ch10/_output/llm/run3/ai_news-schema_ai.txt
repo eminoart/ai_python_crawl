@@ -1,0 +1,7 @@
+$ python ch10/ai_news.py schema_ai.json
+스키마: schema_ai.json (기준 셀렉터 .news-list > .card)
+목록 1쪽: 12건
+목록 2쪽: 12건
+목록 3쪽: 8건
+요청 로그: 200 3번
+news_css.csv 32행 저장 (약 4초)

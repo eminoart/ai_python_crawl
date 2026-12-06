@@ -1,0 +1,4 @@
+$ python ch10/ai_news.py ch10/schema_ai.json
+usage: ai_news.py [-h] [--base-url BASE_URL] [schema]
+ai_news.py: error: ch10/schema_ai.json 파일이 없습니다(ch10 폴더 기준).
+[종료 코드 2]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 테스트용 손글씨 표본(실제 피드 아님): RSS 2.0, 날짜는 dc:date -->
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>시험용 RSS</title>
+<item>
+<title>시험 항목 하나</title>
+<link>https://example.com/a?no=1</link>
+<description>본문은 받지 않는다</description>
+<dc:date>2026-12-04 10:00:00</dc:date>
+</item>
+<item>
+<title>시험 항목 둘</title>
+<link>https://example.com/a?no=2</link>
+<dc:date>2026-12-04 15:30:00</dc:date>
+</item>
+<item>
+<title>시험 항목 셋</title>
+<link>https://example.com/a?no=3</link>
+<dc:date>2026-12-03 09:00:00</dc:date>
+</item>
+</channel>
+</rss>

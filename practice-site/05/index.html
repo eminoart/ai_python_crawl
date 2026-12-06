@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>입주 문의 게시판 | 가상 분양 소식</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  .qna-list { list-style: none; padding: 0; }
+  .qna-list > li { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
+  .qna-list button.title { background: none; border: 0; padding: 0; font: inherit; font-weight: bold; text-align: left; cursor: pointer; color: #1a4fa0; }
+  .qna-list .meta { color: #666; font-size: .9rem; }
+  .answers { list-style: none; margin: .5rem 0 0; padding: 0 0 0 1rem; border-left: 3px solid #ddd; }
+  .answers li { margin: .4rem 0; }
+  .answers .author { font-weight: bold; margin-right: .5rem; }
+  .answers .date { color: #666; font-size: .9rem; }
+  .answers .body { margin: .15rem 0 0; }
+  .answers .empty { color: #666; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo">가상 분양 소식 · 실습용</p>
+</header>
+<main>
+  <h1>입주 문의 게시판</h1>
+  <p>단지별로 올라온 질문입니다. 질문을 누르면 답변이 펼쳐집니다.</p>
+  <p class="total" id="total"></p>
+  <ul class="qna-list" id="qna-list"></ul>
+</main>
+<footer>
+  <p>이 책의 4장 실습 페이지입니다.
+  단지·질문·답변은 모두 실습용으로 지어낸 값이며, 작성자는 역할만 적었습니다.</p>
+</footer>
+<script>
+  // 목록과 답변은 페이지를 연 뒤 따로 받아 그림(받은 HTML에는 없음)
+  const API = "/05/api/";
+
+  function addText(parent, tag, className, text) {
+    const element = document.createElement(tag);
+    element.className = className;
+    element.textContent = text;
+    parent.appendChild(element);
+    return element;
+  }
+
+  function showAnswers(item, question) {
+    const old = item.querySelector(".answers");
+    if (old) {  // 다시 누르면 접기
+      old.remove();
+      return;
+    }
+    fetch(API + "answers/" + question.id + ".json")
+      .then((response) => response.json())
+      .then((data) => {
+        const list = addText(item, "ul", "answers", "");
+        if (data.answers.length === 0) {
+          addText(list, "li", "empty", "아직 답변이 없습니다.");
+        }
+        for (const answer of data.answers) {
+          const line = addText(list, "li", "answer", "");
+          addText(line, "span", "author", answer.author);
+          addText(line, "span", "date", answer.date);
+          addText(line, "p", "body", answer.body);
+        }
+      });
+  }
+
+  fetch(API + "questions.json")
+    .then((response) => response.json())
+    .then((data) => {
+      document.querySelector("#total").textContent =
+        "총 " + data.total + "건";
+      const list = document.querySelector("#qna-list");
+      for (const question of data.questions) {
+        const item = addText(list, "li", "question", "");
+        const button = addText(item, "button", "title", question.title);
+        button.type = "button";
+        addText(item, "div", "meta",
+          question.apt_name + " · " + question.date +
+          " · 답변 " + question.answer_count + "개");
+        button.addEventListener("click", () => showAnswers(item, question));
+      }
+    });
+</script>
+</body>
+</html>

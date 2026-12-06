@@ -1,0 +1,3 @@
+$ python ch10/rss_titles.py
+멈춤: 연결 실패 https://www.moel.go.kr/rss/policy.do
+[종료 코드 1]

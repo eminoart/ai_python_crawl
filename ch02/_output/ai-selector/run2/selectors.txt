@@ -1,0 +1,10 @@
+1. 기본 표(카드)	.course
+1. 기본 표(강좌명)	.name
+1. 기본 표(강좌명, 또는)	.course .name
+1. 기본 표(일정)	.schedule
+1. 기본 표(일정, 또는)	.course .schedule
+1. 기본 표(수강료)	.fee
+1. 기본 표(수강료, 또는)	.course .fee
+2. 강좌 목록 8개만(범위)	.course-list .course
+2. 추천 3개까지 포함(범위)	.course
+3. 예시 코드(카드)	.course-list .course

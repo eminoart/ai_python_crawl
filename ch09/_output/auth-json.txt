@@ -1,0 +1,16 @@
+$ cat ch09/auth.json   # 값은 앞 4글자만 남기고 가림
+{
+  "cookies": [
+    {
+      "name": "jobs_session",
+      "value": "9DOT…(가림)",
+      "domain": "localhost",
+      "path": "/jobs/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

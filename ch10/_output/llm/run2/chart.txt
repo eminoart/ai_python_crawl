@@ -1,0 +1,4 @@
+$ python ch10/chart.py   # reactions.csv = run2
+기사 20건(새록 언급 10건), 날짜 5일
+댓글 반응: 55/55개로 그립니다.
+저장: chart.png

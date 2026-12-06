@@ -1,0 +1,10 @@
+$ python ch08/ai_disclosures.py
+요청 로그: 200 5번
+CSS 스키마: 150행 → quotes_css.csv (오류 0건) / 호출 5번, 약 6초
+LLM: 공시 11건, 4초 간격이라 1분쯤 걸립니다.
+LLM: 11행 → disclosures.csv (오류 0건) / 호출 11번, 약 88초
+토큰(응답 11번): 입력 17,236 / 출력 1,202 (gemini/gemini-3.5-flash-lite)
+
+real	1m35.592s
+user	0m5.062s
+sys	0m0.633s

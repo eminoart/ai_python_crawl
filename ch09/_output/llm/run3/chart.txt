@@ -1,0 +1,7 @@
+$ python ch09/chart.py
+요구 기술(원문과 같은 쪽만, 이름 통일): 공고 30건
+필수 상위 10: Python 24 · SQL 24 · Excel 9 · Airflow 5 · Spark 4 · Tableau 4 · AWS 3 · Kafka 3 · PyTorch 3 · R 3
+우대에만 나오는 기술(필수로 요구한 공고 0건): GA4 6 · Kubernetes 6 · Looker 3
+연봉(검수 통과 7건, 숫자 없음 7건 · 검수에 걸림 16건 제외):
+  신입 2,760~4,500만 원(4건) · 1~2년 3,360~4,200만 원(2건) · 3~4년 4,500~5,500만 원(1건)
+저장: chart_skills.png chart_salary.png

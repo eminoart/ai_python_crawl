@@ -1,0 +1,2 @@
+$ python ch09/chart.py
+jobs.csv가 없습니다. ai_jobs.py를 먼저 실행하세요. 키가 없으면 _output/llm/run1/jobs.csv를 ch09/에 복사합니다.

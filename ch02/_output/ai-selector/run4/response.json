@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "제공해주신 HTML 구조에서 **강좌 목록(메인 강좌와 추천 강좌 포함)**의 강좌명, 일정, 수강료를 한 번에 또는 각각 추출할 수 있는 CSS 셀렉터는 다음과 같습니다.\n\n### 1. 개별 항목별 CSS 셀렉터 (크롤링 시 주로 사용)\n\n각 요소를 개별적으로 가져오고 싶을 때 사용합니다.\n\n*   **강좌명:** `.course .name` (또는 `.course h3`)\n*   **일정:** `.course .schedule`\n*   **수강료:** `.course .fee`\n\n---\n\n### 2. 강좌 카드 단위로 묶어서 가져오기 (추천)\n\n웹 크롤링 시 하나의 강좌에 대한 정보(강좌명, 일정, 수강료)가 서로 섞이지 않게 하려면, **강좌 카드 전체(.course)**를 먼저 선택한 후 그 안에서 세부 요소를 찾는 방식이 안전합니다.\n\n*   **강좌 카드 전체:** `.course`\n*   **카드 안에서의 강좌명:** `h3.name` (또는 `h3`)\n*   **카드 안에서의 일정:** `.schedule`\n*   **카드 안에서의 수강료:** `.fee`\n\n*(참고: 하단의 '이번 주 강의실 시간표' 테이블 데이터와 겹치지 않고 정확히 강좌 목록만 타겟팅하려면 `.course-list .course` 및 `.recommend .course`를 사용하시면 됩니다.)*",
+            "thoughtSignature": "EqQBCqEBAVjVB3teO72S2V9AsnFh2LDnBkSCTQmqTnht9vbsF1ctAASqlT/RJTI7/OvMmdm+IBwZPWudhvD49tB29bQjpuvt8h5qZGNbSeLA2q8xv2M1iD4MFcP17dBOOCGRVBh3LbfTXlo2qMGxBOhbyGDjBYjPpqSA1M8EbULsCvw4t0OG1osWxO0AV39r8xMwY44agUJ/3ecv4kE7+ntZwRiMjGQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 2238,
+    "candidatesTokenCount": 328,
+    "totalTokenCount": 2566,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2238
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "t4ETa7CPEqeD39IPgpKWmQY"
+}

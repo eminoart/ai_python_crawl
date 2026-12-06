@@ -1,0 +1,2 @@
+29:        session.cookies.set(cookie["name"], cookie["value"],
+30-                            domain=cookie["domain"])

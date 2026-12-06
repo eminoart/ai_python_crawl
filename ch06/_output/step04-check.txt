@@ -1,0 +1,27 @@
+$ python ch06/check.py
+기준값: ch04/listings_filled.csv 24행 / css.csv 24행
+일치 96 · 불일치 0 · 빈칸 24 · LLM 오류 세지 않음(llm.csv 없음)
+  a01 잔여세대 빈칸: 기준 37 / AI None
+  a02 잔여세대 빈칸: 기준 12 / AI None
+  a03 잔여세대 빈칸: 기준 5 / AI None
+  a04 잔여세대 빈칸: 기준 88 / AI None
+  a05 잔여세대 빈칸: 기준 3 / AI None
+  a06 잔여세대 빈칸: 기준 64 / AI None
+  a07 잔여세대 빈칸: 기준 21 / AI None
+  a08 잔여세대 빈칸: 기준 9 / AI None
+  a09 잔여세대 빈칸: 기준 0 / AI None
+  a10 잔여세대 빈칸: 기준 45 / AI None
+  a11 잔여세대 빈칸: 기준 30 / AI None
+  a12 잔여세대 빈칸: 기준 7 / AI None
+  a13 잔여세대 빈칸: 기준 102 / AI None
+  a14 잔여세대 빈칸: 기준 16 / AI None
+  a15 잔여세대 빈칸: 기준 4 / AI None
+  a16 잔여세대 빈칸: 기준 58 / AI None
+  a17 잔여세대 빈칸: 기준 26 / AI None
+  a18 잔여세대 빈칸: 기준 33 / AI None
+  a19 잔여세대 빈칸: 기준 11 / AI None
+  a20 잔여세대 빈칸: 기준 19 / AI None
+  a21 잔여세대 빈칸: 기준 0 / AI None
+  a22 잔여세대 빈칸: 기준 74 / AI None
+  a23 잔여세대 빈칸: 기준 40 / AI None
+  a24 잔여세대 빈칸: 기준 13 / AI None

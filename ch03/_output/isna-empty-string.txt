@@ -1,0 +1,5 @@
+$ python -c "import pandas as pd; df = pd.DataFrame({'잔여세대': ['', '']}); print(df.isna().sum()); print(df.replace('', None).isna().sum())"
+잔여세대    0
+dtype: int64
+잔여세대    2
+dtype: int64

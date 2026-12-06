@@ -1,0 +1,22 @@
+# 비밀값 — 절대 올리지 않습니다
+.env
+auth.json
+*.storage.json
+
+# 가상환경·캐시
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 실행하면 생기는 파일(각 장 폴더의 .gitignore도 함께 봅니다)
+raw/
+logs/
+progress.json
+progress.tmp
+baseline.json
+
+# 운영체제
+.DS_Store
+Thumbs.db

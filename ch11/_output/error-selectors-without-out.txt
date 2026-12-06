@@ -1,0 +1,4 @@
+$ python .claude/skills/news-collector/scripts/collect.py --selectors proposals/2026-12-06/selectors.json
+usage: collect.py [-h] [--selectors SELECTORS] [--out OUT]
+collect.py: error: --selectors를 쓰면 --out도 proposals/<폴더>여야 합니다
+[종료 코드 2]

@@ -1,0 +1,23 @@
+{
+  "article_id": "n002",
+  "page": 1,
+  "per_page": 5,
+  "total": 2,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c008",
+      "nickname": "감귤***",
+      "written_at": "2026-11-30 14:54",
+      "text": "환율 때문에 별 차이 없을 것 같네요.",
+      "likes": 22
+    },
+    {
+      "id": "c007",
+      "nickname": "고양***",
+      "written_at": "2026-11-30 14:37",
+      "text": "원가가 내리면 제품 가격도 내리겠죠?",
+      "likes": 9
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+$ python ch10/chart.py
+기사 20건(새록 언급 10건), 날짜 5일
+reactions.csv가 없어 반응 칸은 비웠습니다. ai_reactions.py를 먼저 실행하세요(키가 없으면 예제의 실행 결과 파일을 복사).
+저장: chart.png
+[종료 코드 0]

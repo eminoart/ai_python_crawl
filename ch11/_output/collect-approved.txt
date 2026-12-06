@@ -1,0 +1,8 @@
+$ python .claude/skills/news-collector/scripts/collect.py
+셀렉터: .claude/skills/news-collector/scripts/selectors.json
+목록 3쪽: 기사 20건
+기사 쪽 20건 중 '새록' 언급 10건
+댓글 55개('새록' 기사만, 닉네임은 받지 않음)
+요청 로그: 200 37번
+저장: data/ news.csv 20행 · comments.csv 55행 · sample.csv 5행 (약 37초)
+[종료 코드 0]

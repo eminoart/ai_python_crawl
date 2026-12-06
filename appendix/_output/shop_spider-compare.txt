@@ -1,0 +1,4 @@
+(Scrapy 결과와 7장 collect_products.py 결과 비교. pandas로 둘 다 읽어 견줌)
+행 수: 115 / 115
+칸: True
+값까지 같은가: True

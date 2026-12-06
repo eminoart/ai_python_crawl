@@ -1,0 +1,19 @@
+🔍 총 10개의 링크를 검사합니다... (동시 작업: 10개)
+
+[LIVE] 200 - https://crawlingstudy-dd3c9.web.app/01
+[DEAD] 429 - https://httpbin.org/status/429
+[LIVE] 200 - https://crawlingstudy-dd3c9.web.app/01/
+[DEAD] 500 - https://httpbin.org/status/500
+[DEAD] 404 - https://httpbin.org/status/404
+[DEAD] 403 - https://httpbin.org/status/403
+[LIVE] 200 - https://crawlingstudy-dd3c9.web.app/02/
+[LIVE] 200 - https://httpbin.org/redirect/2
+[LIVE] 200 - https://books.toscrape.com/
+[LIVE] 200 - https://httpbin.org/redirect-to?url=https://example.com/
+
+========================================
+📊 검사 완료!
+✅ 살아있는 링크: 6개
+❌ 죽은 링크: 4개
+📄 결과가 'link_results.txt' 파일에 저장되었습니다.
+========================================

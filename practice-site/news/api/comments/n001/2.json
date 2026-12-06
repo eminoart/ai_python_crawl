@@ -1,0 +1,16 @@
+{
+  "article_id": "n001",
+  "page": 2,
+  "per_page": 5,
+  "total": 6,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c001",
+      "nickname": "주말***",
+      "written_at": "2026-11-30 09:27",
+      "text": "새록 리필만 사요. 통 버릴 일이 없어서 좋아요.",
+      "likes": 13
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+$ (ch05/auth.json 내용, 실습 계정 demo의 가짜 로그인 표시)
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://crawlingstudy-dd3c9.web.app",
+      "localStorage": [
+        {
+          "name": "partner_login",
+          "value": "{\"user\":\"demo\",\"expires\":1797057384713}"
+        }
+      ]
+    }
+  ]
+}

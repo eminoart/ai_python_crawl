@@ -1,0 +1,23 @@
+{
+  "article_id": "n004",
+  "page": 2,
+  "per_page": 5,
+  "total": 7,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c011",
+      "nickname": "눈사***",
+      "written_at": "2026-12-01 09:04",
+      "text": "환경 생각하는 회사라 더 사고 싶어지네요.",
+      "likes": 20
+    },
+    {
+      "id": "c010",
+      "nickname": "봄비***",
+      "written_at": "2026-12-01 08:47",
+      "text": "리필 좋아요. 통이 집에 쌓이는 게 제일 싫었어요.",
+      "likes": 7
+    }
+  ]
+}

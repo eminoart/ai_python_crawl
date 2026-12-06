@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파트너 로그인 | 늘쉼 파트너 포털</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  .demo-account { background: #fff6d8; border: 1px solid #e6c84f; padding: .5rem 1rem; }
+  form { display: grid; grid-template-columns: 6rem 1fr; gap: .5rem .75rem; margin: 1rem 0; }
+  form button { grid-column: 2; padding: .4rem; }
+  #login-error { grid-column: 1 / -1; color: #c0392b; min-height: 1.6em; margin: 0; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo">늘쉼 파트너 포털 · 제휴 여행사 전용</p>
+</header>
+<main>
+  <h1>파트너 로그인</h1>
+  <p class="demo-account">실습용 계정입니다.
+    아이디 <code>demo</code> · 비밀번호 <code>demo1234</code></p>
+  <form id="login-form">
+    <label for="user-id">아이디</label>
+    <input id="user-id" name="user-id" autocomplete="username" autofocus>
+    <label for="password">비밀번호</label>
+    <input id="password" name="password" type="password"
+           autocomplete="current-password">
+    <button type="submit">로그인</button>
+    <p id="login-error" role="alert"></p>
+  </form>
+  <p>로그인 상태는 이 브라우저에 7일 동안 남습니다.</p>
+</main>
+<footer>
+  <p>연습용 가짜 로그인입니다. 정적 사이트라 데이터 파일(<code>data/</code>
+  아래 JSON)은 로그인 없이도 열립니다. 실제 서비스에서 로그인을 건너뛰는
+  방법을 가르치려는 페이지가 아닙니다.</p>
+  <p>이 책의 5장 실습 페이지입니다.
+  회사·숙소·지명·가격은 모두 실습용으로 지어낸 값입니다.</p>
+</footer>
+<script>
+  const WEEK = 7 * 24 * 60 * 60 * 1000;  // 7일(밀리초)
+  document.querySelector("#login-form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    const userId = document.querySelector("#user-id").value.trim();
+    const password = document.querySelector("#password").value;
+    if (userId !== "demo" || password !== "demo1234") {
+      document.querySelector("#login-error").textContent =
+        "아이디 또는 비밀번호가 맞지 않습니다.";
+      return;
+    }
+    // 가짜 로그인: 브라우저 저장소(localStorage)에 표시만 남긴다
+    const login = { user: userId, expires: Date.now() + WEEK };
+    localStorage.setItem("partner_login", JSON.stringify(login));
+    location.href = "./";
+  });
+</script>
+</body>
+</html>

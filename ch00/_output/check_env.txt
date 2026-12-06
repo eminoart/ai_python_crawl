@@ -1,0 +1,12 @@
+$ python ch00/check_env.py
+파이썬 버전: 3.13.18
+파이썬 위치: /home/user/crawling-lab/.venv/bin/python
+라이브러리 버전:
+  requests        2.34.2
+  beautifulsoup4  4.15.0
+  lxml            6.2.1
+  pandas          3.1.2
+  playwright      1.65.3
+연습 사이트 응답: 200
+브라우저 창 제목: 크롤링 연습사이트 01
+작업대 준비 끝

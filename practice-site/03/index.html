@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이번 달 분양 단지 1쪽 | 가상 분양 소식</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  .apt-list { list-style: none; padding: 0; }
+  .apt-list li { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
+  .apt-list .region { color: #666; font-size: .9rem; margin-left: .5rem; }
+  .apt-list .staff { border-style: dashed; color: #666; font-size: .9rem; }
+  .pager a { margin-right: 1rem; }
+  dl.info { display: grid; grid-template-columns: 7rem 1fr; gap: .25rem .75rem; }
+  dl.info dt { font-weight: bold; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo">가상 분양 소식 · 실습용</p>
+</header>
+<main>
+  <h1 id="page-title">이번 달 분양 단지</h1>
+  <p class="total">총 24개 단지</p>
+  <ul class="apt-list">
+    <li class="apt" data-apt-id="a01">
+      <a href="apt/a01.html">가람 늘봄채 1단지</a>
+      <span class="region">가람시 여울동</span>
+    </li>
+    <li class="apt" data-apt-id="a02">
+      <a href="apt/a02.html">가람 늘봄채 2단지</a>
+      <span class="region">가람시 여울동</span>
+    </li>
+    <li class="apt" data-apt-id="a03">
+      <a href="apt/a03.html">여울 하람뜰</a>
+      <span class="region">가람시 여울동</span>
+    </li>
+    <li class="apt" data-apt-id="a04">
+      <a href="apt/a04.html">물빛 솔빛마루</a>
+      <span class="region">가람시 물빛동</span>
+    </li>
+    <li class="apt" data-apt-id="a05">
+      <a href="apt/a05.html">물빛 다온숲 리버</a>
+      <span class="region">가람시 물빛동</span>
+    </li>
+    <li class="apt" data-apt-id="a06">
+      <a href="apt/a06.html">가람역 별무리</a>
+      <span class="region">가람시 물빛동</span>
+    </li>
+    <li class="apt" data-apt-id="a07">
+      <a href="apt/a07.html">누리 늘봄채 센트럴</a>
+      <span class="region">누리시 별빛동</span>
+    </li>
+    <li class="apt" data-apt-id="a08">
+      <a href="apt/a08.html">별빛 하람뜰</a>
+      <span class="region">누리시 별빛동</span>
+    </li>
+    <li class="apt" data-apt-id="a09">
+      <a href="apt/a09.html">별빛 물푸레</a>
+      <span class="region">누리시 별빛동</span>
+    </li>
+  </ul>
+  <nav class="pager">
+    <span>1 / 3쪽</span>
+    <a class="next" href="page2.html">다음</a>
+  </nav>
+</main>
+<footer>
+  <p>이 책의 3장 실습 페이지입니다.
+  단지·지명·가격은 모두 실습용으로 지어낸 값입니다.</p>
+</footer>
+</body>
+</html>

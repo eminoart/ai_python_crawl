@@ -1,0 +1,15 @@
+# 실행하면 생기는 파일(저장소에 올리지 않음)
+# .env에는 인증키, auth.json에는 로그인 쿠키가 들어 있다. 비밀번호처럼 다룬다.
+.env
+auth.json
+/progress.json
+/progress.tmp
+/raw/
+/jobs_hand.csv
+/jobs_css.csv
+/jobs.csv
+/login_log.json
+/chart_skills.png
+/chart_salary.png
+__pycache__/
+.pytest_cache/

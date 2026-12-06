@@ -1,0 +1,3 @@
+$ python ch09/collect_jobs.py
+목록: 2쪽, 공고 30건
+jobs_hand.csv에 30행 저장 (약 32초)

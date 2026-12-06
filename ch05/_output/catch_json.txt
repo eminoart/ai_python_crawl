@@ -1,0 +1,5 @@
+$ python ch05/catch_json.py
+잡은 응답: https://crawlingstudy-dd3c9.web.app/06/data/deals-2.json
+브라우저 안: 10건, 총 37건, 첫 항목 d11 여울역 비즈니스호텔
+직접 요청: 10건, 총 37건, 첫 항목 d11 여울역 비즈니스호텔
+두 길의 데이터가 같은가: True

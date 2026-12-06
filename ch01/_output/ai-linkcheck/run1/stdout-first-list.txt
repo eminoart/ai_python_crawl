@@ -1,0 +1,20 @@
+🔍 총 11개의 링크 검사를 시작합니다... (동시 작업 수: 10)
+
+[🟢 OK] https://crawlingstudy-dd3c9.web.app/01/ (응답 코드: 200)
+[🟢 OK] https://crawlingstudy-dd3c9.web.app/02/ (응답 코드: 200)
+[🟢 OK] https://crawlingstudy-dd3c9.web.app/01 (응답 코드: 200)
+[🟢 OK] https://books.toscrape.com/ (응답 코드: 200)
+[🟢 OK] https://httpbin.org/redirect-to?url=https://example.com/ (응답 코드: 200)
+[🟢 OK] https://httpbin.org/redirect/2 (응답 코드: 200)
+[🔴 DEAD] https://httpbin.org/status/404 (사유: 404)
+[🔴 DEAD] https://httpbin.org/status/403 (사유: 403)
+[🔴 DEAD] https://httpbin.org/status/429 (사유: 429)
+[🔴 DEAD] https://httpbin.org/status/500 (사유: 500)
+[🔴 DEAD] https://httpbin.org/delay/15 (사유: 400)
+
+========================================
+📊 검사 결과 요약
+ - 전체 링크: 11개
+ - 살아있음(ALIVE): 6개
+ - 죽어있음(DEAD) : 5개
+========================================

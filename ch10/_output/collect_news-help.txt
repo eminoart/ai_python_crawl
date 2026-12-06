@@ -1,0 +1,9 @@
+$ python ch10/collect_news.py --help
+usage: collect_news.py [-h] [--base-url BASE_URL]
+
+'새록' 기사·댓글 수집
+
+options:
+  -h, --help           show this help message and exit
+  --base-url BASE_URL  서버 주소
+[종료 코드 0]

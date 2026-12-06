@@ -1,0 +1,10 @@
+{
+  "name": "테스트용: 카드 class로 잡은 스키마(관련 기사 함정 흉내, AI 결과 아님)",
+  "baseSelector": ".news-list .card",
+  "fields": [
+    {"name": "제목", "selector": ".tit a", "type": "text"},
+    {"name": "주소", "selector": ".tit a", "type": "attribute",
+     "attribute": "href"},
+    {"name": "날짜", "selector": "time", "type": "text"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "article_id": "n019",
+  "page": 1,
+  "per_page": 5,
+  "total": 2,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c071",
+      "nickname": "눈사***",
+      "written_at": "2026-12-04 15:44",
+      "text": "얼었다 녹은 탄산수는 마셔도 되나요?",
+      "likes": 21
+    },
+    {
+      "id": "c070",
+      "nickname": "봄비***",
+      "written_at": "2026-12-04 15:27",
+      "text": "베란다에 잔뜩 쌓아 뒀는데 옮겨야겠네요.",
+      "likes": 8
+    }
+  ]
+}

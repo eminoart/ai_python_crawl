@@ -1,0 +1,14 @@
+(LLM 단계도 1초 간격이던 코드로 실행. 터미널 표시에서 요약 줄만 옮겼다.
+ 가운데 LiteLLM 안내 2번과 429 본문 전체는 gemini-log.jsonl 17·19번째 줄에 그대로 있다)
+$ python ch06/ai_extract.py
+상세 링크 25개, 중복을 빼면 24곳
+1초 간격이라 1분쯤 걸립니다. 멈춘 것이 아닙니다.
+CSS 스키마: 24행 → css.csv (오류 0건) / 호출 27번, 약 33초
+Rate limit error: litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, ... limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. ...",
+    (중략)
+Waiting for 2 seconds before retrying...
+LLM: 24행 → llm.csv (오류 3건) / 호출 22번, 약 77초
+토큰: 입력 30,665 / 출력 1,526 (gemini/gemini-3.5-flash-lite)

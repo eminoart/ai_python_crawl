@@ -1,0 +1,2 @@
+$ python ch08/openapi_quotes.py
+STOCK_API_KEY가 없습니다. ch08/.env를 보세요.

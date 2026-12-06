@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>물빛 솔빛마루 | 가상 분양 소식</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  .apt-list { list-style: none; padding: 0; }
+  .apt-list li { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
+  .apt-list .region { color: #666; font-size: .9rem; margin-left: .5rem; }
+  .apt-list .staff { border-style: dashed; color: #666; font-size: .9rem; }
+  .pager a { margin-right: 1rem; }
+  dl.info { display: grid; grid-template-columns: 7rem 1fr; gap: .25rem .75rem; }
+  dl.info dt { font-weight: bold; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo">가상 분양 소식 · 실습용</p>
+  <p><a href="../index.html">목록으로</a></p>
+</header>
+<main>
+  <article class="apt-detail" data-apt-id="a04">
+    <h1 class="name">물빛 솔빛마루</h1>
+    <dl class="info">
+      <dt>지역</dt><dd class="region">가람시 물빛동</dd>
+      <dt>분양가</dt><dd class="price">3억 9,800만원</dd>
+      <dt>세대수</dt><dd class="households">1,032세대</dd>
+      <dt>입주 예정</dt><dd class="move-in">2027년 11월</dd>
+      <dt>잔여 세대</dt><dd class="remaining" id="remaining"></dd>
+    </dl>
+    <section class="intro">
+      <h2>단지 소개</h2>
+      <p>물빛동 중심 상가와 맞닿아 있어 장보기와 병원 이용이 편합니다. 가람역까지 버스로 15분, 고속버스 터미널까지 20분이 걸립니다. 단지 안 초등학교 신설 부지가 계획되어 있으나 개교 시기는 정해지지 않았습니다.</p>
+    </section>
+  </article>
+</main>
+<footer>
+  <p>이 책의 3장 실습 페이지입니다.
+  단지·지명·가격은 모두 실습용으로 지어낸 값입니다.</p>
+</footer>
+<script>
+  // 잔여 세대: 페이지를 연 뒤 따로 받아 채움
+  fetch("../remaining.json")
+    .then((response) => response.json())
+    .then((data) => {
+      const box = document.querySelector("#remaining");
+      box.textContent = data["a04"] + "세대";
+    });
+</script>
+</body>
+</html>

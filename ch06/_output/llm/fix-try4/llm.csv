@@ -1,0 +1,88 @@
+﻿단지코드,오류,역,교통,분,학교,시설
+a01,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a02,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a03,,,,,"여울중학교, 여울고등학교",필로티
+a04,,가람역,버스로,15.0,,초등학교 신설 부지
+a05,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a06,,가람역,지하 통로,,물빛초등학교,"실내 수영장, 독서실"
+a07,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a08,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a09,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a10,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a11,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a12,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a13,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a14,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a15,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a16,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a17,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a18,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a19,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a20,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a21,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a22,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a23,"litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more ",,,,,
+a24,"litellm.BadRequestError: GeminiException BadRequestError - {
+  ""error"": {
+    ""code"": 429,
+    ""message"": ""You exceeded your current quota, please check your plan and billing details. For more informa",,,,,

@@ -1,0 +1,14 @@
+$ python ch08/ai_disclosures.py   # raw/에 공시 40건
+요청 로그: 200 5번
+CSS 스키마: 150행 → quotes_css.csv (오류 0건) / 호출 5번, 약 7초
+LLM: 공시 40건, 4초 간격이라 1분쯤 걸립니다.
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+LLM: 40행 → disclosures.csv (오류 1건) / 호출 40번, 약 314초
+토큰(응답 39번): 입력 61,007 / 출력 4,440 (gemini/gemini-3.5-flash-lite)
+
+real	5m22.351s
+user	0m5.069s
+sys	0m0.818s

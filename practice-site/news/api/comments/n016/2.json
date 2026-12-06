@@ -1,0 +1,16 @@
+{
+  "article_id": "n016",
+  "page": 2,
+  "per_page": 5,
+  "total": 6,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c058",
+      "nickname": "라면***",
+      "written_at": "2026-12-04 08:37",
+      "text": "30% 할인이면 이번에 쟁여 둬야겠어요.",
+      "likes": 16
+    }
+  ]
+}

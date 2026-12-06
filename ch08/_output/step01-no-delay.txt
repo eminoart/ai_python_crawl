@@ -1,0 +1,2 @@
+$ python ch08/first_try.py
+quotes_all.csv에 150행 저장 (0.3초)

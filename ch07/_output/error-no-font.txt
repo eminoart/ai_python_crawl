@@ -1,0 +1,521 @@
+$ python ch07/chart.py
+기준값: ch07/products.csv 115행 / css.csv 115행
+검수 통과: 상품 115개, 리뷰 166건
+가격대별 상품 수: 1만 1 · 2만 15 · 3만 38 · 4만 33 · 5만 25 · 6만 3
+불만 상위 5(리뷰 표본 166건 기준, 상품 5개): 사이즈 24 · 배송·포장 12 · 세탁 후 변형 10 · 소재·두께 8 · 색상 7
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 47564 (\N{HANGUL SYLLABLE MAN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 54032 (\N{HANGUL SYLLABLE PAN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 47588 (\N{HANGUL SYLLABLE MAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 45824 (\N{HANGUL SYLLABLE DAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 44201 (\N{HANGUL SYLLABLE GYEOG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 48324 (\N{HANGUL SYLLABLE BYEOL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 54408 (\N{HANGUL SYLLABLE PUM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 48624 (\N{HANGUL SYLLABLE BYU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 49353 (\N{HANGUL SYLLABLE SAEG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 49548 (\N{HANGUL SYLLABLE SO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 51116 (\N{HANGUL SYLLABLE JAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 46160 (\N{HANGUL SYLLABLE DU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 44760 (\N{HANGUL SYLLABLE GGE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 49464 (\N{HANGUL SYLLABLE SE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 53441 (\N{HANGUL SYLLABLE TAG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 54980 (\N{HANGUL SYLLABLE HU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 48320 (\N{HANGUL SYLLABLE BYEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 54805 (\N{HANGUL SYLLABLE HYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 49569 (\N{HANGUL SYLLABLE SONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 51109 (\N{HANGUL SYLLABLE JANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 49324 (\N{HANGUL SYLLABLE SA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 51592 (\N{HANGUL SYLLABLE JEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:45: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 50948 (\N{HANGUL SYLLABLE WI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 54364 (\N{HANGUL SYLLABLE PYO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 48376 (\N{HANGUL SYLLABLE BON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+ch07/chart.py:45: UserWarning: Glyph 44148 (\N{HANGUL SYLLABLE GEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 44201 (\N{HANGUL SYLLABLE GYEOG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 45824 (\N{HANGUL SYLLABLE DAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 48324 (\N{HANGUL SYLLABLE BYEOL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 49345 (\N{HANGUL SYLLABLE SANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 54408 (\N{HANGUL SYLLABLE PUM}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 47564 (\N{HANGUL SYLLABLE MAN}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 54032 (\N{HANGUL SYLLABLE PAN}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 47588 (\N{HANGUL SYLLABLE MAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 49353 (\N{HANGUL SYLLABLE SAEG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 49548 (\N{HANGUL SYLLABLE SO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 51116 (\N{HANGUL SYLLABLE JAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 46160 (\N{HANGUL SYLLABLE DU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 44760 (\N{HANGUL SYLLABLE GGE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 49464 (\N{HANGUL SYLLABLE SE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 53441 (\N{HANGUL SYLLABLE TAG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 54980 (\N{HANGUL SYLLABLE HU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 48320 (\N{HANGUL SYLLABLE BYEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 54805 (\N{HANGUL SYLLABLE HYEONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 48176 (\N{HANGUL SYLLABLE BAE}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 49569 (\N{HANGUL SYLLABLE SONG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 51109 (\N{HANGUL SYLLABLE JANG}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 49324 (\N{HANGUL SYLLABLE SA}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 51592 (\N{HANGUL SYLLABLE JEU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+ch07/chart.py:46: UserWarning: Glyph 48520 (\N{HANGUL SYLLABLE BUL}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 50948 (\N{HANGUL SYLLABLE WI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 48624 (\N{HANGUL SYLLABLE BYU}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 54364 (\N{HANGUL SYLLABLE PYO}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 48376 (\N{HANGUL SYLLABLE BON}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+ch07/chart.py:46: UserWarning: Glyph 44148 (\N{HANGUL SYLLABLE GEON}) missing from font(s) DejaVu Sans.
+  fig.savefig(CHART_PATH, dpi=150)
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+findfont: Font family 'AppleGothic' not found.
+저장: chart.png

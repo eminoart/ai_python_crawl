@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>고객센터에 생성형 AI… 상담 대기 줄었지만 &#x27;되묻기&#x27;는 숙제 - 아침뜰일보(가상)</title>
+<style>
+body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
+       padding: 16px; line-height: 1.6; color: #222; }
+header a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
+.up { color: #c62828; } .down { color: #1565c0; }
+nav.pager a, nav.pager strong { margin: 0 4px; }
+footer { margin-top: 32px; font-size: 0.85em; color: #666; }
+code { background: #f3f3f3; padding: 1px 4px; }
+
+.news-list { list-style: none; padding: 0; }
+.news-item { border-bottom: 1px solid #ddd; padding: 8px 0; }
+.news-item h2 { font-size: 1.15em; margin: 0; }
+.info span { margin-right: 8px; color: #666; font-size: 0.9em; }
+aside { margin-top: 24px; background: #f7f7f7; padding: 8px 16px; }
+.comment { border-bottom: 1px solid #eee; padding: 4px 0; }
+</style>
+</head>
+<body>
+<header><p class="site-name"><a href="/">아침뜰일보(가상)</a></p>
+</header>
+<main>
+<article class="news-article" data-article-id="n005">
+<p class="category">IT</p>
+<h1 class="headline" data-field="title">고객센터에 생성형 AI… 상담 대기 줄었지만 &#x27;되묻기&#x27;는 숙제</h1>
+<p class="byline"><span class="reporter">오세린 기자</span> <span class="date">입력 2026.12.01 11:00</span></p>
+<div class="article-body" id="article-body">
+<p>가상 유통기업 다섯 곳이 올해 고객센터에 생성형 AI 상담을 들였다. 단순 문의는 AI가 먼저 답하고, 어려운 문의만 상담원에게 넘기는 방식이다.</p>
+<p>도입한 기업들은 상담 대기 시간이 줄었다고 밝혔다. 다만 AI가 질문을 잘못 이해해 같은 내용을 여러 번 되묻는 일이 잦다는 불만도 함께 늘었다.</p>
+<p>업계는 AI 답변을 사람이 정기적으로 점검하고, 틀린 답을 고치는 절차를 함께 갖춰야 한다고 지적했다.</p>
+</div>
+<p class="copyright">ⓒ 아침뜰일보(가상)</p>
+</article>
+<aside class="related">
+<h2>관련 기사</h2>
+<ul>
+<li><a href="/news/v1/article/n010.html">무인 매장 결제 오류 줄이려면… &#x27;두 번 찍힘&#x27; 막는 장치 늘어</a></li>
+<li><a href="/news/v1/article/n017.html">데이터센터 전력 사용 늘어… 냉각 방식 바꾸는 기업들</a></li>
+<li><a href="/news/v1/article/n014.html">소비자 체감 경기 두 달째 제자리… 연말 소비 &#x27;신중 모드&#x27;</a></li>
+</ul>
+</aside>
+<section class="comments" id="comments" data-article-id="n005"
+ data-api="/news/api/comments/n005/">
+<h2>댓글 <span class="count">3</span></h2>
+<ul class="comment-list" data-role="list"></ul>
+</section>
+<script>
+// 댓글은 HTML에 없고, 이 스크립트가 API에서 쪽마다 받아 그린다
+const box = document.querySelector("#comments");
+const list = box.querySelector("[data-role=list]");
+async function load(page) {
+  const response = await fetch(box.dataset.api + page + ".json");
+  const data = await response.json();
+  for (const c of data.comments) {
+    list.append(render(c));
+  }
+  if (data.has_more) await load(page + 1);
+}
+load(1).catch(() => {
+  list.textContent = "댓글을 불러오지 못했습니다.";
+});
+function el(tag, css, text) {
+  const node = document.createElement(tag);
+  if (css) node.className = css;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function render(c) {
+  const li = el("li", "comment");
+  li.dataset.commentId = c.id;
+  li.append(el("span", "nick", c.nickname), " ",
+            el("span", "time", c.written_at),
+            el("p", "text", c.text),
+            el("span", "likes", "공감 " + c.likes));
+  return li;
+}
+</script>
+</main>
+<footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+</body>
+</html>

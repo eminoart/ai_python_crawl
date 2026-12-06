@@ -1,0 +1,12 @@
+$ python ch10/ai_news.py
+Traceback (most recent call last):
+  File "<스크래치>/ch10/ai_news.py", line 22, in <module>
+    from collect_news import BASE_URL, SELECTORS, clean_date, log_text, read
+ModuleNotFoundError: No module named 'collect_news'
+[종료 코드 1]
+$ python ch10/chart.py
+Traceback (most recent call last):
+  File "<스크래치>/ch10/chart.py", line 7, in <module>
+    from check import NEWS_PATH
+ModuleNotFoundError: No module named 'check'
+[종료 코드 1]

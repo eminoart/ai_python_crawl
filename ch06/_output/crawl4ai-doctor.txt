@@ -1,0 +1,9 @@
+$ crawl4ai-doctor
+[INIT].... → Running Crawl4AI health check... 
+[INIT].... → Crawl4AI 0.9.6 
+[TEST].... ℹ Testing crawling capabilities... 
+[EXPORT].. ℹ Exporting media (PDF/MHTML/screenshot) took 0.09s 
+[FETCH]... ↓ https://crawl4ai.com                                                                                 | ✓ | ⏱: 1.13s 
+[SCRAPE].. ◆ https://crawl4ai.com                                                                                 | ✓ | ⏱: 0.12s 
+[COMPLETE] ● https://crawl4ai.com                                                                                 | ✓ | ⏱: 1.27s 
+[COMPLETE] ● ✅ Crawling test passed! 

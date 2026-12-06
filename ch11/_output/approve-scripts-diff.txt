@@ -1,0 +1,4 @@
+3c3
+< 978b78823d9dc9a10f34e10e344ee48d85a7b09ed3594f384263695abcebd87f  .claude/skills/news-collector/scripts/selectors.json
+---
+> ca1b48cfd2474766f03e3a5aa2b322b2bc7e38e8abd552956624554c71129488  .claude/skills/news-collector/scripts/selectors.json

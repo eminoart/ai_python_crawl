@@ -1,0 +1,23 @@
+{
+  "article_id": "n010",
+  "page": 1,
+  "per_page": 5,
+  "total": 2,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c036",
+      "nickname": "도시***",
+      "written_at": "2026-12-02 13:49",
+      "text": "확인 화면 좋네요. 빨리 다 바뀌었으면 해요.",
+      "likes": 17
+    },
+    {
+      "id": "c035",
+      "nickname": "퇴근***",
+      "written_at": "2026-12-02 13:32",
+      "text": "저도 두 번 결제된 적 있어요. 환불받느라 고생했어요.",
+      "likes": 4
+    }
+  ]
+}

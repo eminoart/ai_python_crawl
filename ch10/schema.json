@@ -1,0 +1,14 @@
+{
+  "name": "기사 카드",
+  "baseSelector": "[data-article-id]",
+  "fields": [
+    {"name": "기사id", "type": "attribute",
+     "attribute": "data-article-id"},
+    {"name": "제목", "selector": "[data-field=\"title\"] a",
+     "type": "text"},
+    {"name": "주소", "selector": "[data-field=\"title\"] a",
+     "type": "attribute", "attribute": "href"},
+    {"name": "날짜", "selector": "time", "type": "attribute",
+     "attribute": "datetime"}
+  ]
+}

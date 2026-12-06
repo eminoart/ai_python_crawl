@@ -1,0 +1,10 @@
+https://crawlingstudy-dd3c9.web.app/01/
+https://crawlingstudy-dd3c9.web.app/02/
+https://crawlingstudy-dd3c9.web.app/01
+https://books.toscrape.com/
+https://httpbin.org/redirect-to?url=https://example.com/
+https://httpbin.org/redirect/2
+https://httpbin.org/status/404
+https://httpbin.org/status/403
+https://httpbin.org/status/429
+https://httpbin.org/status/500

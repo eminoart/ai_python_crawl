@@ -1,0 +1,7 @@
+$ python ch08/ai_disclosures.py
+========================================================================
+  Blocked? Crawl4AI Cloud gets through the hard sites, 1,000 free credits every month.
+  https://crawl4ai.com/?ref=blocked   Hide this banner: CRAWL4AI_NO_CLOUD_NOTICE=1
+========================================================================
+요청 로그: 403 5번
+시세표를 다 받지 못했습니다. 1분 뒤 다시.

@@ -1,0 +1,5 @@
+$ (https://books.toscrape.com/robots.txt 상태 코드, 2026-12-05)
+404
+$ (첫 쪽 건수 문구, form.form-horizontal)
+1000 results - showing 1 to 20.
+Page 1 of 50

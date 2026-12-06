@@ -1,0 +1,20 @@
+실행 시각(UTC): 2026-12-05T12:08:55Z ~ 2026-12-05T12:10:22Z
+요청 모델(URL): {'gemini-3.5-flash-lite': 12}
+응답 modelVersion: {'gemini-3.5-flash-lite': 10}
+HTTP 상태별 요청 수: {200: 10, 503: 2}
+200 응답 10건 토큰 합: 입력 21,921 / 출력 13,739 / 생각 0
+이 실행을 유료 단가로 환산(입력 $0.3·출력 $2.5/100만, 200 응답만): $0.0409
+
+묶음 첫 리뷰 | 상태 | modelVersion | 입력 | 출력 | 응답 앞부분
+r0026 | 200 | gemini-3.5-flash-lite | 2137 | 1360 | ```json <blocks> [   {     "리뷰id": "r0026",     "감정": "부정",     "장점": "",     "단점": ["사이즈"
+r0012 | 200 | gemini-3.5-flash-lite | 2140 | 1575 | ```json <blocks> [   {     "리뷰id": "r0012",     "감정": "긍정",     "장점": "사진 그대로예요.",     "단점
+r0022 | 200 | gemini-3.5-flash-lite | 2216 | 1407 | ```json <blocks> [   {     "리뷰id": "r0022",     "감정": "섞임",     "장점": "예쁘다",     "단점": ["소
+r0490 | 503 | None | - | - | {"code": 503, "message": "This model is currently experiencing high demand. Spikes in dema
+r0475 | 200 | gemini-3.5-flash-lite | 2226 | 1506 | <blocks> [   {     "리뷰id": "r0475",     "감정": "섞임",     "장점": "사진 그대로예요.",     "단점": [    
+r0540 | 200 | gemini-3.5-flash-lite | 2146 | 1327 | ```json [   {     "리뷰id": "r0540",     "감정": "긍정",     "장점": "안쪽 기모가 도톰해서 따뜻함",     "단점": 
+r0558 | 200 | gemini-3.5-flash-lite | 2148 | 1247 | ```json [   {     "리뷰id": "r0558",     "감정": "긍정",     "장점": "핏이 예쁨",     "단점": [],     "사
+r0543 | 200 | gemini-3.5-flash-lite | 2286 | 1435 | <blocks> [   {     "리뷰id": "r0543",     "감정": "긍정",     "장점": "따뜻하고 목 시보리가 탄탄하며 카키 색이 예쁨",
+r0689 | 200 | gemini-3.5-flash-lite | 2302 | 1347 | ```json [   {     "리뷰id": "r0689",     "감정": "긍정",     "장점": "어디에나 잘 어울리고 사이즈가 잘 맞음",     
+r0656 | 503 | None | - | - | {"code": 503, "message": "This model is currently experiencing high demand. Spikes in dema
+r0255 | 200 | gemini-3.5-flash-lite | 2245 | 1381 | ```json <blocks> [   {     "리뷰id": "r0255",     "감정": "긍정",     "장점": "디자인이 예쁘고 세탁 후 모양 유지
+r0264 | 200 | gemini-3.5-flash-lite | 2075 | 1154 | ```json [   {     "리뷰id": "r0264",     "감성": "긍정",     "장점": "빨아도 기모가 잘 안 빠짐",     "단점": [

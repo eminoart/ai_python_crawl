@@ -1,0 +1,2 @@
+$ python ch05/browser_collect.py
+0건 (화면 )

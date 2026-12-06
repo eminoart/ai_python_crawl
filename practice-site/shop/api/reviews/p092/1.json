@@ -1,0 +1,16 @@
+{
+  "product_id": "p092",
+  "page": 1,
+  "per_page": 20,
+  "total": 1,
+  "has_more": false,
+  "reviews": [
+    {
+      "id": "r0788",
+      "rating": 5,
+      "date": "2026-09-14",
+      "option": "버건디 / M",
+      "body": "출근할 때 셔츠 위에 입기 좋아요. 바느질이 꼼꼼하게 되어 있어요."
+    }
+  ]
+}

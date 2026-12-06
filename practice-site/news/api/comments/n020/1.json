@@ -1,0 +1,23 @@
+{
+  "article_id": "n020",
+  "page": 1,
+  "per_page": 5,
+  "total": 2,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c073",
+      "nickname": "자전***",
+      "written_at": "2026-12-04 18:29",
+      "text": "점검만 하지 말고 대책을 내놓았으면 합니다.",
+      "likes": 6
+    },
+    {
+      "id": "c072",
+      "nickname": "새벽***",
+      "written_at": "2026-12-04 18:12",
+      "text": "음료값 진짜 많이 올랐어요. 체감은 두 배예요.",
+      "likes": 34
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+(깨진 날 실행 뒤. 통과한 products.csv는 그대로, 첫 실행 원본은 raw-1로 옮겨짐)
+data/
+data/2026-12-06/
+data/2026-12-06/products.csv
+data/2026-12-06/raw/  (list-01.html ~ list-10.html, 10개)
+data/2026-12-06/raw-1/  (list-01.html ~ list-10.html, 10개)
+logs/
+logs/run_log.csv

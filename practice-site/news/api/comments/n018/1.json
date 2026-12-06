@@ -1,0 +1,37 @@
+{
+  "article_id": "n018",
+  "page": 1,
+  "per_page": 5,
+  "total": 4,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c069",
+      "nickname": "산책***",
+      "written_at": "2026-12-04 13:38",
+      "text": "투자보다 세정력 논란부터 해결하세요.",
+      "likes": 36
+    },
+    {
+      "id": "c068",
+      "nickname": "감귤***",
+      "written_at": "2026-12-04 13:21",
+      "text": "채용 공고는 언제 나오나요?",
+      "likes": 23
+    },
+    {
+      "id": "c067",
+      "nickname": "고양***",
+      "written_at": "2026-12-04 13:04",
+      "text": "생산 늘리면 품절 걱정은 없겠네요.",
+      "likes": 10
+    },
+    {
+      "id": "c066",
+      "nickname": "겨울***",
+      "written_at": "2026-12-04 12:47",
+      "text": "지역에 일자리가 생기니 반갑네요.",
+      "likes": 38
+    }
+  ]
+}

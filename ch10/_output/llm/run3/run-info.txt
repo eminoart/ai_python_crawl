@@ -1,0 +1,10 @@
+run3 — 코드 검증관 7일차 LLM 실행(2026-12-06 UTC)
+- regen_schema: 04:53:22Z~04:53:24Z, 호출 2번, 입력 13,270 / 출력 424 + 생각 695 = 화면 1,119. 스키마는 제목·주소·날짜 세 칸만(baseSelector 같음)
+- ai_reactions: 04:54:49Z~04:55:00Z, 호출 3번, 입력 4,012 / 출력 1,625. reactions.csv가 run1과 글자까지 같음
+- 모델: 코드 상수 MODEL = "gemini/gemini-3.5-flash-lite". 응답 modelVersion은 모두 gemini-3.5-flash-lite. 실패 응답 없음(모두 HTTP 200)
+- 실제 명령: LLM_LOG=<파일> python ch10/_output/llm/route_gemini.py ch10/regen_schema.py · … ch10/ai_reactions.py (프록시가 키를 헤더로 넣는 검증 환경이라 ?key= 쿼리만 지움). 독자 명령은 python ch10/regen_schema.py · python ch10/ai_reactions.py
+- .env: GEMINI_API_KEY=dummy-key-for-proxy(가짜 값). 기록 파일에 키 없음
+- 입력: 모의 서버 v1에서 _steps/01-v1 판으로 수집·첫 검사(기준 저장) → 서버를 --layout v2로 다시 켜고 완성본 collect_news.py(37번 모두 200, 검사 통과) → ai_news.py(schema.json, 통과). 깨진 날(4·5단계)은 이번에 다시 돌리지 않음(LLM 입력에 영향 없음: raw/는 수집마다 새로 씀)
+- 같은 입력: raw/list-1.html md5 4a6555132ce95322b1342247171dc112, comments.csv md5 c1d5a76cf3bf68e3c581ba1ef235c6c6 — 세 run 모두 같은 파일
+- check-news_css.txt 4행 '기준: … 실행 / 오늘: … 실행'의 시각은 실행마다 바뀌는 값
+- 환경: Ubuntu 24.04 컨테이너, Python 3.13.18, crawl4ai 0.9.6, unclecode-litellm 1.81.13, 모의 서버 python mock_server/run.py --layout v2(127.0.0.1:8800)

@@ -1,0 +1,33 @@
+실행 시각(UTC): 2026-12-05T10:58:59Z ~ 2026-12-05T11:01:21Z
+요청 모델(URL): {'gemini-3.5-flash-lite': 24}
+응답 modelVersion: {'gemini-3.5-flash-lite': 23}
+HTTP 상태별 요청 수: {200: 23, 503: 1}
+200 응답 23건 토큰 합: 입력 32,081 / 출력 1,662 / 생각 0
+쪽당 평균: 입력 1,394.8 / 출력 72.3
+24쪽 1회 유료 단가 환산(쪽당 평균 x 24, 입력 $0.3·출력 $2.5/100만): $0.0144
+
+단지 | 상태 | modelVersion | 입력 | 출력 | 응답 앞부분
+a01 | 200 | gemini-3.5-flash-lite | 1418 | 70 | ```json [   {     "역": "여울역",     "교통": "걸어서",     "분": 7,     "학교": "여울초등학교",     "시설": "
+a02 | 200 | gemini-3.5-flash-lite | 1395 | 60 | ```json [   {     "역": "여울역",     "교통": "마을버스",     "분": 5,     "학교": null,     "시설": "산책로
+a03 | 503 | None | - | - | {"code": 503, "message": "This model is currently experiencing high demand. Spikes in dema
+a04 | 200 | gemini-3.5-flash-lite | 1415 | 74 | <blocks> [   {     "역": "가람역",     "교통": "버스로",     "분": 15,     "학교": null,     "시설": "초등
+a05 | 200 | gemini-3.5-flash-lite | 1382 | 49 | ```json [   {     "역": null,     "교통": null,     "분": null,     "학교": null,     "시설": null
+a06 | 200 | gemini-3.5-flash-lite | 1400 | 70 | ```json [   {     "역": "가람역",     "교통": "지하 통로",     "분": null,     "학교": "물빛초등학교",     "시
+a07 | 200 | gemini-3.5-flash-lite | 1394 | 66 | <blocks> [   {     "역": "별빛역",     "교통": "걸어서",     "분": 4,     "학교": null,     "시설": null
+a08 | 200 | gemini-3.5-flash-lite | 1380 | 65 | ```json [   {     "역": null,     "교통": null,     "분": null,     "학교": "별빛초등학교, 별빛중학교",    
+a09 | 200 | gemini-3.5-flash-lite | 1402 | 67 | ```json [   {     "역": "별빛역",     "교통": "걸어서",     "분": 13,     "학교": null,     "시설": "실내 
+a10 | 200 | gemini-3.5-flash-lite | 1392 | 60 | ```json [   {     "역": "초록역",     "교통": "걸어서",     "분": 6,     "학교": null,     "시설": "초등학교
+a11 | 200 | gemini-3.5-flash-lite | 1396 | 59 | ```json [   {     "역": null,     "교통": null,     "분": null,     "학교": null,     "시설": "커뮤니
+a12 | 200 | gemini-3.5-flash-lite | 1390 | 94 | <blocks> [   {     "\uc5ed": null,     "\uad50\ud1b5": null,     "\ubd84": null,     "\ud5
+a13 | 200 | gemini-3.5-flash-lite | 1408 | 82 | <blocks> [   {     "역": "너울역",     "교통": "걸어서",     "분": 9,     "학교": "너울초등학교, 너울중학교",    
+a14 | 200 | gemini-3.5-flash-lite | 1388 | 73 | ```json [   {     "역": "너울역",     "교통": "마을버스",     "분": 7,     "학교": null,     "시설": "너울호
+a15 | 200 | gemini-3.5-flash-lite | 1383 | 62 | <blocks> [   {     "역": null,     "교통": null,     "분": null,     "학교": "초등학교",     "시설": n
+a16 | 200 | gemini-3.5-flash-lite | 1386 | 65 | <blocks> [   {     "역": null,     "교통": null,     "분": null,     "학교": "바람골초등학교",     "시설"
+a17 | 200 | gemini-3.5-flash-lite | 1407 | 71 | <blocks> [   {     "역": "새벌역",     "교통": "걸어서",     "분": 2,     "학교": null,     "시설": "대형 
+a18 | 200 | gemini-3.5-flash-lite | 1399 | 81 | <blocks> [   {     "역": "이음역",     "교통": "걸어서",     "분": 8,     "학교": "이음초등학교, 이음중학교",    
+a19 | 200 | gemini-3.5-flash-lite | 1383 | 61 | ```json [   {     "역": "이음역",     "교통": "걸어서",     "분": 5,     "학교": null,     "시설": "공영 주
+a20 | 200 | gemini-3.5-flash-lite | 1390 | 66 | ```json [   {     "역": null,     "교통": null,     "분": null,     "학교": "다온고등학교, 이음초등학교",   
+a21 | 200 | gemini-3.5-flash-lite | 1380 | 64 | ```json [   {     "역": "푸른내역",     "교통": "버스",     "분": 10,     "학교": null,     "시설": "푸른내
+a22 | 200 | gemini-3.5-flash-lite | 1399 | 74 | <blocks> [   {     "역": "푸른내역",     "교통": null,     "분": null,     "학교": "초등학교",     "시설":
+a23 | 200 | gemini-3.5-flash-lite | 1402 | 56 | ```json [   {     "역": "푸른내역",     "교통": "걸어서",     "분": 7,     "학교": null,     "시설": null
+a24 | 200 | gemini-3.5-flash-lite | 1392 | 173 | <blocks> [   {     "\uc5ed": "\ud478\ub978\ub0b4\uc5ed",     "\uad50\ud1b5": "\uc154\ud2c0

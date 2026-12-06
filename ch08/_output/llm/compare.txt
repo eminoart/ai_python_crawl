@@ -1,0 +1,50 @@
+## run1: 11행, 오류 행 0
+  d021 원문 표기에 단위를 붙임: '96,000백만 원'(원문은 숫자만, 단위는 표 위 줄)
+  틀린 칸: 없음
+
+## run2: 11행, 오류 행 0
+  틀린 칸: 없음
+
+## run3: 11행, 오류 행 1
+  d030 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  틀린 칸: 없음
+
+## run4: 11행, 오류 행 0
+  틀린 칸: 없음
+
+## final: 11행, 오류 행 0
+  틀린 칸: 없음
+
+## all40-run1: 40행, 오류 행 1
+  d012 종류 틀림: 정답 '조회공시요구(현저한시황변동)에대한답변' / AI '조회공시요구(현저한시황변동)에 대한 답변' (원문 표기 AI '')
+  d013 종류 틀림: 정답 '기업설명회(IR)개최(안내공시)' / AI '기업설명회(IR)개خ최(안내공시)' (원문 표기 AI '')
+  d015 원문 표기에 단위를 붙임: '43,840 백만 원'(원문은 숫자만, 단위는 표 위 줄)
+  d017 원문 표기에 단위를 붙임: '8,280 백만 원'(원문은 숫자만, 단위는 표 위 줄)
+  d025 종류 틀림: 정답 '[기재정정]단일판매·공급계약체결' / AI '단일판매·공급계약체결' (원문 표기 AI '4,820,000,000')
+  d026 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d028 종류 틀림: 정답 '[기재정정]단일판매·공급계약체결' / AI '단일판매·공급계약체결' (원문 표기 AI '126억 원')
+  틀린 칸: {'종류': 4}
+
+## all40-run2: 40행, 오류 행 2
+  d002 종류 틀림: 정답 '조회공시요구(현저한시황변동)에대한답변' / AI '조회공시요구(현저한시황변동)에 대한 답변' (원문 표기 AI '')
+  d012 종류 틀림: 정답 '조회공시요구(현저한시황변동)에대한답변' / AI '조회공시요구(현저한시황변동)에 대한 답변' (원문 표기 AI '')
+  d014 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d015 원문 표기에 단위를 붙임: '43,840 백만 원'(원문은 숫자만, 단위는 표 위 줄)
+  d017 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d021 원문 표기에 단위를 붙임: '96,000백만 원'(원문은 숫자만, 단위는 표 위 줄)
+  d025 종류 틀림: 정답 '[기재정정]단일판매·공급계약체결' / AI '단일판매·공급계약체결' (원문 표기 AI '4,820,000,000')
+  d028 종류 틀림: 정답 '[기재정정]단일판매·공급계약체결' / AI '단일판매·공급계약체결' (원문 표기 AI '126억 원')
+  틀린 칸: {'종류': 4}
+
+## all40-run3: 40행, 오류 행 5
+  d002 종류 틀림: 정답 '조회공시요구(현저한시황변동)에대한답변' / AI '조회공시요구(현저한시황변동)에 대한 답변' (원문 표기 AI '')
+  d012 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d013 종류 틀림: 정답 '기업설명회(IR)개최(안내공시)' / AI '기업설명회(IR)개خ(안내공시)' (원문 표기 AI '')
+  d015 원문 표기에 단위를 붙임: '43,840 백만 원'(원문은 숫자만, 단위는 표 위 줄)
+  d020 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d025 종류 틀림: 정답 '[기재정정]단일판매·공급계약체결' / AI '단일판매·공급계약체결' (원문 표기 AI '4,820,000,000')
+  d028 종류 틀림: 정답 '[기재정정]단일판매·공급계약체결' / AI '단일판매·공급계약체결' (원문 표기 AI '126억 원')
+  d030 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d033 오류 행: 'litellm.ServiceUnavailableError: GeminiException - {\n  "erro'
+  d034 오류 행: 'litellm.RateLimitError: litellm.RateLimitError: geminiExcept'
+  틀린 칸: {'종류': 4}

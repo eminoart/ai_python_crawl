@@ -1,0 +1,9 @@
+$ python .claude/skills/news-collector/scripts/check.py --help
+usage: check.py [-h] [--news NEWS]
+
+깨짐 감지 검사
+
+options:
+  -h, --help   show this help message and exit
+  --news NEWS  견줄 결과 파일(기본 data/news.csv)
+[종료 코드 0]

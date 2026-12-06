@@ -1,0 +1,28 @@
+$ python ch09/ai_jobs.py
+CSS 스키마: 30행 → jobs_css.csv (오류 0건) / 호출 2번, 약 2초
+Traceback (most recent call last):
+  File "/home/user/crawling-lab/ch09/ai_jobs.py", line 226, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/user/crawling-lab/ch09/ai_jobs.py", line 216, in main
+    finished = await fetch_details(crawler, ids, log)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/crawling-lab/ch09/ai_jobs.py", line 140, in fetch_details
+    config = run_config(None, storage_state=str(AUTH_FILE))
+  File "/home/user/crawling-lab/ch09/ai_jobs.py", line 107, in run_config
+    return CrawlerRunConfig(extraction_strategy=strategy,
+                            check_robots_txt=True, verbose=False,
+                            **options)
+  File "/home/user/crawling-lab/.venv/lib/python3.13/site-packages/crawl4ai/async_configs.py", line 71, in wrapped_init
+    original_init(self, *args, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: CrawlerRunConfig.__init__() got an unexpected keyword argument 'storage_state'

@@ -1,0 +1,15 @@
+# 로컬 모의 서버 robots.txt
+# 이 책의 8~11장 실습용 서버입니다.
+# 이 서버는 내 PC(127.0.0.1)에서만 열립니다.
+# 요청 사이에는 1초 이상 쉬어 주세요.
+# (요청 간격은 robots.txt 표준 RFC 9309에 없는 항목이라 주석으로만 적습니다.)
+# 자동으로 시세를 모으려면 OpenAPI(/stock/openapi/)를 이용해 주세요.
+# 채용 공고 상세(/jobs/posting/)는 로그인한 회원에게만 보입니다.
+# 공고 자동 수집 조건은 회원 약관(/jobs/terms) 제5조를 따라 주세요.
+# 기사 댓글 작성자의 닉네임은 모으지 마세요.
+
+User-agent: *
+Disallow: /_admin/
+# 아래 줄은 robots.txt 읽기 연습용 예시입니다(실제 페이지 없음).
+Disallow: /stock/search
+Allow: /

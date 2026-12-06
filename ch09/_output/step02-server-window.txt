@@ -1,0 +1,51 @@
+모의 서버를 켰습니다: http://localhost:8800/
+  8장 /stock/ 가상 시세·공시: http://localhost:8800/stock/
+  9장 /jobs/ 가상 채용 공고: http://localhost:8800/jobs/
+  10·11장 /news/ 가상 뉴스(v1 레이아웃): http://localhost:8800/news/
+  robots.txt: http://localhost:8800/robots.txt
+  로그인 유지 시간(/jobs/): 30초
+끄려면 이 창에서 Ctrl+C를 누르세요.
+23:13:20  200  GET /jobs/login
+23:13:20  404  GET /favicon.ico
+23:13:20  303  POST /jobs/login
+23:13:20  200  GET /jobs/
+23:13:27  200  GET /jobs/?page=1
+23:13:28  200  GET /jobs/?page=2
+23:13:29  200  GET /jobs/posting/j030
+23:13:30  200  GET /jobs/posting/j029
+23:13:31  200  GET /jobs/posting/j028
+23:13:32  200  GET /jobs/posting/j027
+23:13:33  200  GET /jobs/posting/j026
+23:13:34  200  GET /jobs/posting/j025
+23:13:35  200  GET /jobs/posting/j024
+23:13:36  200  GET /jobs/posting/j023
+23:13:37  200  GET /jobs/posting/j022
+23:13:38  200  GET /jobs/posting/j021
+23:13:39  200  GET /jobs/posting/j020
+23:13:40  200  GET /jobs/posting/j019
+23:13:41  200  GET /jobs/posting/j018
+23:13:42  200  GET /jobs/posting/j017
+23:13:43  200  GET /jobs/posting/j016
+23:13:44  200  GET /jobs/posting/j015
+23:13:45  200  GET /jobs/posting/j014
+23:13:46  200  GET /jobs/posting/j013
+23:13:47  200  GET /jobs/posting/j012
+23:13:48  200  GET /jobs/posting/j011
+23:13:49  200  GET /jobs/posting/j010
+23:13:50  200  GET /jobs/posting/j009
+23:13:51  302  GET /jobs/posting/j008
+23:13:51  200  GET /jobs/login?next=/jobs/posting/j008&reason=expired
+23:13:52  302  GET /jobs/posting/j007
+23:13:52  200  GET /jobs/login?next=/jobs/posting/j007&reason=expired
+23:13:53  302  GET /jobs/posting/j006
+23:13:53  200  GET /jobs/login?next=/jobs/posting/j006&reason=expired
+23:13:54  302  GET /jobs/posting/j005
+23:13:54  200  GET /jobs/login?next=/jobs/posting/j005&reason=expired
+23:13:55  302  GET /jobs/posting/j004
+23:13:55  200  GET /jobs/login?next=/jobs/posting/j004&reason=expired
+23:13:56  302  GET /jobs/posting/j003
+23:13:56  200  GET /jobs/login?next=/jobs/posting/j003&reason=expired
+23:13:57  302  GET /jobs/posting/j002
+23:13:57  200  GET /jobs/login?next=/jobs/posting/j002&reason=expired
+23:13:58  302  GET /jobs/posting/j001
+23:13:58  200  GET /jobs/login?next=/jobs/posting/j001&reason=expired

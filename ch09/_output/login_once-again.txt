@@ -1,0 +1,3 @@
+$ python ch09/login_once.py
+열린 창에서 아이디와 비밀번호를 직접 넣고 로그인하세요.
+로그인 상태를 저장했습니다: auth.json

@@ -1,0 +1,10 @@
+$ python ch10/_output/llm/compare_reactions.py ch10/reactions.csv   # 검증용, 독자 명령 아님
+== ch10/reactions.csv: 55행, 오류 0행
+  다름 c044 정답 긍정 / AI 부정: 저는 똑같던데요. 여전히 잘 빠져요.
+  다름 c042 정답 부정 / AI 긍정: 확실히 예전보다 덜 빠져요. 저만 그런 게 아니었네요.
+  맞음 53/55
+  정답 긍정 → AI 긍정: 21
+  정답 긍정 → AI 부정: 1
+  정답 부정 → AI 긍정: 1
+  정답 부정 → AI 부정: 17
+  정답 질문 → AI 질문: 15

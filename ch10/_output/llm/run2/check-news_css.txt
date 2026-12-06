@@ -1,0 +1,36 @@
+$ python ch10/check.py --news news_css.csv
+응답 판정: 정상 3번
+상태 코드: 200 3번
+기준: 2026-12-06 04:51:53 실행 / 오늘: 2026-12-06 04:53:18 실행 (news_css.csv)
+건수(기준 → 오늘, 참고):
+  기사 20 → 32
+빈 값 비율(기준 → 오늘):
+  제목 0% → 0%
+  날짜 0% → 0%
+  주소 0% → 0%
+목록이 밝힌 전체 건수: 20
+날짜 모양이 다른 값: 32건
+중복 주소: 12건
+결과: 깨짐 의심(3가지)
+  - 전체 20건과 모은 32건이 다름
+  - 날짜 모양이 다른 값 32건(예: '15시간 전')
+  - 중복 주소 12건
+원인 추정: (사람이 채움 — 아래 HTML 표본과 개발자도구로)
+다음 할 일: news_css.csv를 쓰지 말고, 바뀐 곳을 찾아 셀렉터를 고친 뒤 다시 수집·검사
+HTML 표본(collect_news.py가 받은 raw/list-1.html, <main> 앞 16줄):
+  <div class="feed-wrap">
+  <h1 class="feed-title">오늘의 뉴스</h1>
+  <p class="count-info">전체 기사 20건</p>
+  <div class="news-list">
+  <div class="card" data-article-id="n020">
+  <div class="card-body">
+  <strong class="tit" data-field="title"><a
+  href="/news/article/n020">11월 가공식품 물가 상승률 둔화… 음료는 여전히 높아</a></strong>
+  <p class="lead">가공식품 물가 오름세가 꺾였지만 음료 가격은 높은 오름세를 이어 갔다.</p>
+  </div>
+  <div class="card-meta"><span class="cate">경제</span><time class="time"
+  datetime="2026-12-04T17:55:00+09:00">15시간 전</time><span class="cmt">댓글
+  2</span></div>
+  </div>
+  <div class="card" data-article-id="n019">
+  <div class="card-body">

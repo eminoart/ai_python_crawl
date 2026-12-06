@@ -1,0 +1,2 @@
+$ python ch05/save_login.py
+로그인 상태를 저장했습니다: auth.json

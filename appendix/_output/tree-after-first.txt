@@ -1,0 +1,7 @@
+(첫 실행 뒤 appendix/ 아래 data·logs. raw 폴더 안은 개수로 줄여 적음)
+data/
+data/2026-12-06/
+data/2026-12-06/products.csv
+data/2026-12-06/raw/  (list-01.html ~ list-10.html, 10개)
+logs/
+logs/run_log.csv

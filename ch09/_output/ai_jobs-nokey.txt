@@ -1,0 +1,5 @@
+$ python ch09/ai_jobs.py
+CSS 스키마: 30행 → jobs_css.csv (오류 0건) / 호출 2번, 약 2초
+로그인 확인 30번 · 풀림 0번
+GEMINI_API_KEY가 없어 LLM 단계를 건너뜁니다.
+예제의 실행 결과 파일(_output/llm/)로 검수만 따라 하세요.

@@ -1,0 +1,4 @@
+$ python ch01/fetch.py "https://httpbin.org/redirect-to?url=https://example.com/"
+상태 코드: [302, 200]
+도착 주소: https://example.com/
+판정: 이동함

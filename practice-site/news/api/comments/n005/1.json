@@ -1,0 +1,30 @@
+{
+  "article_id": "n005",
+  "page": 1,
+  "per_page": 5,
+  "total": 3,
+  "has_more": false,
+  "comments": [
+    {
+      "id": "c019",
+      "nickname": "책갈***",
+      "written_at": "2026-12-01 11:51",
+      "text": "간단한 배송 조회는 AI가 더 빠르긴 해요.",
+      "likes": 1
+    },
+    {
+      "id": "c018",
+      "nickname": "라면***",
+      "written_at": "2026-12-01 11:34",
+      "text": "어떤 회사들이 도입했는지 알 수 있을까요?",
+      "likes": 29
+    },
+    {
+      "id": "c017",
+      "nickname": "느린***",
+      "written_at": "2026-12-01 11:17",
+      "text": "AI 상담 연결되면 그냥 상담원 연결부터 눌러요.",
+      "likes": 16
+    }
+  ]
+}

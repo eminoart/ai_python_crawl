@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>겨울 상의 1쪽 | 포근결 옷가게</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  header { border-bottom: 1px solid #ddd; }
+  .logo a { color: inherit; text-decoration: none; font-weight: bold; }
+  .product-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .6rem; }
+  .product { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; }
+  .product p { margin: .15rem 0; font-size: .9rem; }
+  .price del { color: #888; margin-right: .3rem; }
+  .price .now { color: #c0392b; }
+  .price .rate { color: #c0392b; font-size: .85rem; margin-left: .3rem; }
+  .rating { color: #555; }
+  .badge { display: inline-block; background: #555; color: #fff; font-size: .75rem; padding: 0 .4rem; border-radius: 4px; margin-left: .3rem; }
+  .pager { margin: 1rem 0; }
+  .pager a, .pager strong { margin-right: .6rem; }
+  dl.info { display: grid; grid-template-columns: 5rem 1fr; gap: .25rem .75rem; }
+  dl.info dt { font-weight: bold; }
+  .review-list { list-style: none; padding: 0; }
+  .review { border-top: 1px solid #eee; padding: .5rem 0; }
+  .review .stars { color: #e67e22; margin-right: .5rem; }
+  .review .date, .review .option { color: #666; font-size: .85rem; margin-right: .5rem; }
+  .review .body { margin: .2rem 0 0; }
+  #more-reviews { display: block; width: 100%; padding: .6rem; font-size: 1rem; margin: 1rem 0; }
+  footer { margin-top: 2rem; color: #666; font-size: .85rem; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<header>
+  <p class="logo"><a href="../index.html">포근결 옷가게</a> · 실습용</p>
+</header>
+<main>
+  <h1 id="page-title">겨울 상의</h1>
+  <p class="total">총 115개 상품 · 등록순</p>
+  <ul class="product-list">
+    <li class="product" data-product-id="p001">
+      <a class="name" href="../item/p001.html">투톤 터틀넥 니트</a>
+      <p class="price">
+        <del class="original">45,900원</del>
+        <strong class="now">39,000원</strong>
+        <span class="rate">15%</span>
+      </p>
+      <p class="rating"><span class="score">★ 4.3</span> <span class="review-count">리뷰 48</span></p>
+    </li>
+    <li class="product" data-product-id="p002">
+      <a class="name" href="../item/p002.html">베이직 라운드넥 니트</a>
+      <p class="price">
+        <strong class="now">55,000원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.0</span> <span class="review-count">리뷰 29</span></p>
+    </li>
+    <li class="product" data-product-id="p003">
+      <a class="name" href="../item/p003.html">도톰 하프 터틀넥 니트</a>
+      <p class="price">
+        <del class="original">47,900원</del>
+        <strong class="now">33,500원</strong>
+        <span class="rate">30%</span>
+      </p>
+      <p class="rating"><span class="score">★ 4.0</span> <span class="review-count">리뷰 5</span></p>
+    </li>
+    <li class="product" data-product-id="p004">
+      <a class="name" href="../item/p004.html">투톤 니트 조끼</a>
+      <p class="price">
+        <strong class="now">29,900원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.5</span> <span class="review-count">리뷰 2</span></p>
+    </li>
+    <li class="product" data-product-id="p005">
+      <a class="name" href="../item/p005.html">도톰 스트라이프 맨투맨</a>
+      <p class="price">
+        <strong class="now">42,000원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.0</span> <span class="review-count">리뷰 4</span></p>
+    </li>
+    <li class="product" data-product-id="p006">
+      <a class="name" href="../item/p006.html">데일리 기모 후드티</a>
+      <p class="price">
+        <strong class="now">49,900원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.3</span> <span class="review-count">리뷰 3</span></p>
+    </li>
+    <li class="product" data-product-id="p007">
+      <a class="name" href="../item/p007.html">포근 후드 집업</a>
+      <p class="price">
+        <strong class="now">42,900원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.2</span> <span class="review-count">리뷰 5</span></p>
+    </li>
+    <li class="product" data-product-id="p008">
+      <a class="name" href="../item/p008.html">크롭 울 블렌드 카디건</a>
+      <p class="price">
+        <strong class="now">69,000원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.3</span> <span class="review-count">리뷰 44</span></p>
+    </li>
+    <li class="product" data-product-id="p009">
+      <a class="name" href="../item/p009.html">소프트 브이넥 니트</a>
+      <p class="price">
+        <del class="original">39,900원</del>
+        <strong class="now">33,900원</strong>
+        <span class="rate">15%</span>
+      </p>
+      <p class="rating"><span class="score">★ 4.0</span> <span class="review-count">리뷰 26</span></p>
+    </li>
+    <li class="product" data-product-id="p010">
+      <a class="name" href="../item/p010.html">베이직 기모 맨투맨</a>
+      <p class="price">
+        <strong class="now">34,900원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.3</span> <span class="review-count">리뷰 8</span></p>
+    </li>
+    <li class="product" data-product-id="p011">
+      <a class="name" href="../item/p011.html">도톰 후드 집업</a>
+      <p class="price">
+        <del class="original">42,900원</del>
+        <strong class="now">30,000원</strong>
+        <span class="rate">30%</span>
+      </p>
+      <p class="rating"><span class="score">★ 5.0</span> <span class="review-count">리뷰 1</span></p>
+    </li>
+    <li class="product" data-product-id="p012">
+      <a class="name" href="../item/p012.html">세미오버 스트라이프 맨투맨</a>
+      <p class="price">
+        <strong class="now">32,900원</strong>
+      </p>
+      <p class="rating"><span class="score">★ 4.6</span> <span class="review-count">리뷰 5</span></p>
+    </li>
+  </ul>
+  <nav class="pager">
+    <strong class="current">1</strong>
+    <a class="page" href="2.html">2</a>
+    <a class="page" href="3.html">3</a>
+    <a class="page" href="4.html">4</a>
+    <a class="page" href="5.html">5</a>
+    <a class="next" href="2.html">다음</a>
+  </nav>
+  <p class="page-info">1 / 10쪽</p>
+</main>
+<footer>
+  <p>이 책의 7장·부록 실습 페이지입니다.
+  상점·상품·가격·리뷰는 모두 실습용으로 지어낸 값이며,
+  리뷰 작성자 정보는 싣지 않았습니다.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+$ python ch10/ai_reactions.py
+GEMINI_API_KEY가 없어 LLM 단계를 건너뜁니다.
+예제의 실행 결과 파일(_output/llm/)로 검수만 따라 하세요.
+[종료 코드 0]

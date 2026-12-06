@@ -1,0 +1,36 @@
+$ python ch07/collect_products.py   (99행 ".price .now"를 ".price"로 바꿔 실행)
+목록 1쪽: 상품 12개
+목록 2쪽: 상품 12개
+목록 3쪽: 상품 12개
+목록 4쪽: 상품 12개
+목록 5쪽: 상품 12개
+목록 6쪽: 상품 12개
+목록 7쪽: 상품 12개
+목록 8쪽: 상품 12개
+목록 9쪽: 상품 12개
+목록 10쪽: 상품 7개
+Traceback (most recent call last):
+  File "/home/user/crawling-lab/ch07/_output/route_to_local.py", line 216, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/crawling-lab/ch07/_output/route_to_local.py", line 212, in main
+    runpy.run_path(script, run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "ch07/collect_products.py", line 175, in <module>
+    main()
+    ~~~~^^
+  File "ch07/collect_products.py", line 164, in main
+    df, total = read_raw()
+                ~~~~~~~~^^
+  File "ch07/collect_products.py", line 130, in read_raw
+    rows += [read_card(card) for card in soup.select(CARD)]
+             ~~~~~~~~~^^^^^^
+  File "ch07/collect_products.py", line 99, in read_card
+    now = parse_won(text_of(card, ".price"))  # 판매가만
+  File "ch07/collect_products.py", line 94, in parse_won
+    raise ValueError(f"가격 규칙 밖: {text!r}")
+ValueError: 가격 규칙 밖: '45,900원39,000원15%'
+(종료 코드 1)

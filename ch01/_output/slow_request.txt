@@ -1,0 +1,5 @@
+$ python ch01/slow_request.py
+https://httpbin.org/delay/5
+  -> timeout으로 멈춤, 약 3초 걸림
+https://httpbin.org/drip?duration=6&numbytes=6&delay=0
+  -> 상태 코드 200, 약 6초 걸림
