@@ -61,7 +61,7 @@ def test_one_private_link_blocked_by_robots():
     assert len(private) == 1
     robots = RobotFileParser()
     robots.parse((SITE_DIR / "robots.txt").read_text().splitlines())
-    site = "https://crawlingstudy-dd3c9.web.app"
+    site = "https://ai-python-crawl.vercel.app"
     assert not robots.can_fetch("my-crawler/1.0", site + private[0])
     assert robots.can_fetch("my-crawler/1.0", site + "/03/apt/a01.html")
 

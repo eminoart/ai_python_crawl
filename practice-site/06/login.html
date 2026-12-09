@@ -5,12 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>파트너 로그인 | 늘쉼 파트너 포털</title>
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
-  .demo-account { background: #fff6d8; border: 1px solid #e6c84f; padding: .5rem 1rem; }
-  form { display: grid; grid-template-columns: 6rem 1fr; gap: .5rem .75rem; margin: 1rem 0; }
-  form button { grid-column: 2; padding: .4rem; }
-  #login-error { grid-column: 1 / -1; color: #c0392b; min-height: 1.6em; margin: 0; }
-  footer { margin-top: 2rem; color: #666; font-size: .85rem; border-top: 1px solid #ddd; }
+  :root { --violet: #6d28d9; --lav: #ede9fe; --ink: #221a33; --muted: #6f6787; --line: #e7e2f2; }
+  * { box-sizing: border-box; }
+  body { display: flex; flex-direction: column; align-items: center; min-height: 100vh; margin: 0; padding: 0 0 2rem; font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", NanumBarunGothic, system-ui, sans-serif; line-height: 1.6; color: var(--ink); background: radial-gradient(circle at 15% 20%, rgba(167, 139, 250, .35), rgba(167, 139, 250, 0) 40%), radial-gradient(circle at 85% 75%, rgba(244, 114, 182, .22), rgba(244, 114, 182, 0) 40%), linear-gradient(160deg, #1d1033, #3b1f6e 60%, #5b2a9a); -webkit-font-smoothing: antialiased; }
+  header { align-self: stretch; display: flex; align-items: center; min-height: 60px; padding: 0 1.5rem; color: #fff; background: rgba(15, 8, 30, .45); border-bottom: 1px solid rgba(255, 255, 255, .08); }
+  .logo { display: flex; align-items: center; gap: .6rem; margin: 0; font-weight: 800; font-size: 1rem; }
+  .logo::before { content: ""; flex: none; width: 34px; height: 34px; border-radius: 10px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23a78bfa'/%3E%3Cpath d='M8 27q12-14 24 0' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='14' r='4' fill='%23fde68a'/%3E%3Cpath d='M8 31h24' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  main { width: min(27rem, calc(100% - 2rem)); margin: 3.5rem 0 1.5rem; padding: 2rem 1.8rem 1.4rem; background: #fff; border-radius: 20px; box-shadow: 0 30px 70px rgba(10, 4, 25, .45); }
+  main h1 { margin: 0 0 1rem; font-size: 1.45rem; letter-spacing: -.02em; text-align: center; }
+  main h1::before { content: ""; display: block; width: 52px; height: 52px; margin: 0 auto .7rem; border-radius: 16px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23a78bfa'/%3E%3Cpath d='M8 27q12-14 24 0' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='14' r='4' fill='%23fde68a'/%3E%3Cpath d='M8 31h24' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; box-shadow: 0 8px 18px rgba(109, 40, 217, .3); }
+  .demo-account { margin: 0 0 .5rem; padding: .7rem .9rem .7rem 2.6rem; border: 1px solid #d9c9ff; border-radius: 12px; background: #f6f1ff url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='8' cy='12' r='4.5' fill='none' stroke='%236d28d9' stroke-width='2.2'/%3E%3Cpath d='M12.5 12H21v3M18 12v2.5' fill='none' stroke='%236d28d9' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") .8rem center / 20px no-repeat; color: #3b2163; font-size: .9rem; }
+  .demo-account code { padding: .05rem .4rem; border-radius: 5px; background: #fff; border: 1px solid #d9c9ff; color: var(--violet); font-weight: 700; }
+  form { display: grid; grid-template-columns: 5.5rem 1fr; gap: .6rem .75rem; align-items: center; margin: 1.1rem 0 .6rem; }
+  label { color: #4b4363; font-size: .9rem; font-weight: 600; }
+  input { width: 100%; padding: .6rem .75rem; border: 1px solid #d6d0e4; border-radius: 10px; font: inherit; background: #fbfaff; }
+  input:focus { outline: 3px solid rgba(124, 58, 237, .25); border-color: #8b5cf6; background: #fff; }
+  form button { grid-column: 2; padding: .65rem; border: 0; border-radius: 10px; background: linear-gradient(90deg, #6d28d9, #8b5cf6); color: #fff; font: inherit; font-weight: 700; cursor: pointer; box-shadow: 0 8px 18px rgba(109, 40, 217, .3); }
+  form button:hover { filter: brightness(1.08); }
+  #login-error { grid-column: 1 / -1; min-height: 1.6em; margin: 0; color: #c0392b; font-size: .88rem; font-weight: 600; }
+  main > p:last-child { margin: 0; color: var(--muted); font-size: .82rem; text-align: center; }
+  footer { width: min(34rem, calc(100% - 2rem)); padding: 0 .5rem; color: #cfc4ea; font-size: .78rem; border-top: 1px solid rgba(255, 255, 255, .15); }
+  footer code { color: #fff; }
 </style>
 </head>
 <body>
@@ -56,5 +71,6 @@
     location.href = "./";
   });
 </script>
+<script src="/assets/home-link.js" defer></script>
 </body>
 </html>

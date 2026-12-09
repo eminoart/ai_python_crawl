@@ -1,2 +1,2 @@
 $ type appendix\data\2026-12-06\progress.json   (Windows, macOS는 cat. 404로 멈춘 직후)
-{"last_page": 2, "next_url": "https://crawlingstudy-dd3c9.web.app/shop/list/3.html"}
+{"last_page": 2, "next_url": "https://ai-python-crawl.vercel.app/shop/list/3.html"}

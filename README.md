@@ -84,7 +84,7 @@ python ch00/check_env.py
 
 ## 연습 무대
 
-- **온라인 연습 사이트** `https://crawlingstudy-dd3c9.web.app/` — 0~7장, 부록(/01/, /02/, /03/, /05/, /06/, /shop/). 이 책의 실습 코드로 요청해도 되는 사이트입니다.
+- **온라인 연습 사이트** `https://ai-python-crawl.vercel.app/` — 0~7장, 부록(/01/, /02/, /03/, /05/, /06/, /shop/). 이 책의 실습 코드로 요청해도 되는 사이트입니다.
 - **로컬 모의 서버** [`mock_server/`](mock_server/) — 8~11장. `crawling-lab/`에 폴더째 두고 `python mock_server/run.py`로 켜면 `http://localhost:8800/`에 가상 시세(/stock/)·채용(/jobs/)·뉴스(/news/) 사이트가 열립니다. 내 PC 안에서만 열립니다.
 - 장마다 끝의 실전 상자는 실제 인터넷의 연습용 사이트(books.toscrape.com, quotes.toscrape.com)와 공개 서비스(httpbin.org, OpenDART, 공공데이터포털, 고용노동부 RSS)를 씁니다. 바깥 서비스라 결과가 달라질 수 있습니다.
 

@@ -6,4 +6,4 @@ $ python ai_code.py   # 2026-12-05T06:29:59Z, 종료 코드 0, 10.1초
 [관찰   5.4초] 요청 deals-4.json
 모든 목록을 불러왔습니다. 데이터를 수집합니다.
 총 37건의 특가 목록이 'weekly_deals.csv'에 저장되었습니다.
-[관찰   9.8초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+[관찰   9.8초] 닫기 직전 화면: {'url': 'https://ai-python-crawl.vercel.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}

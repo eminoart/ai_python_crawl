@@ -107,9 +107,9 @@ def test_constants_match_chapter1():
     assert collect_all.PAUSE == 1
     assert collect_all.MAX_PAGES == 10
     assert collect_all.START_URL == (
-        "https://crawlingstudy-dd3c9.web.app/03/")
+        "https://ai-python-crawl.vercel.app/03/")
     assert collect_all.ROBOTS_URL == (
-        "https://crawlingstudy-dd3c9.web.app/robots.txt")
+        "https://ai-python-crawl.vercel.app/robots.txt")
 
 
 # --- 기술 감수 T1~T5 반영 확인 ---

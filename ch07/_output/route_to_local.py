@@ -6,7 +6,7 @@
 (7장은 requests 파일과 Crawl4AI 파일이 함께 있다).
 
 - Crawl4AI 브라우저(Playwright async API, 비교용 sync API도): 새 컨텍스트마다 context.route()를
-  걸어 https://crawlingstudy-dd3c9.web.app/… 요청을 로컬 서빙에서 받아
+  걸어 https://ai-python-crawl.vercel.app/… 요청을 로컬 서빙에서 받아
   그대로 돌려준다. 페이지 주소(result.url)와 출력에는 배포 주소가 찍힌다.
 - Crawl4AI robots.txt 확인(check_robots_txt=True): 브라우저가 아니라
   aiohttp로 따로 받으므로 RobotsParser.can_fetch의 주소만 로컬로 바꾼다.
@@ -30,7 +30,7 @@ from requests.adapters import HTTPAdapter
 from playwright.async_api import Browser
 from playwright.sync_api import Browser as SyncBrowser
 
-DEPLOYED = "https://crawlingstudy-dd3c9.web.app"
+DEPLOYED = "https://ai-python-crawl.vercel.app"
 GEMINI_HOST = "generativelanguage.googleapis.com"
 
 

@@ -3,7 +3,7 @@ import os
 from playwright.sync_api import sync_playwright
 
 def run():
-    url = "https://crawlingstudy-dd3c9.web.app/06/"
+    url = "https://ai-python-crawl.vercel.app/06/"
     auth_file = "auth.json"
     output_csv = "deals.csv"
 

@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-JSON_URL = "https://crawlingstudy-dd3c9.web.app/03/remaining.json"
+JSON_URL = "https://ai-python-crawl.vercel.app/03/remaining.json"
 USER_AGENT = "my-crawler/1.0 (+https://example.com/contact)"
 TIMEOUT = 10  # 초
 HERE = Path(__file__).parent  # 이 파일이 있는 폴더(ch04)

@@ -3,8 +3,8 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-LOGIN_URL = "https://crawlingstudy-dd3c9.web.app/06/login.html"
-LIST_URL = "https://crawlingstudy-dd3c9.web.app/06/"
+LOGIN_URL = "https://ai-python-crawl.vercel.app/06/login.html"
+LIST_URL = "https://ai-python-crawl.vercel.app/06/"
 AUTH_FILE = Path(__file__).parent / "auth.json"  # 비밀번호처럼 다룬다
 # 연습 사이트가 화면에 공개한 실습용 계정(실제 계정은 코드에 쓰지 않음)
 USER_ID = "demo"

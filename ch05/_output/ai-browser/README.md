@@ -6,7 +6,7 @@
 - 날짜: 2026-12-05 (UTC 06:21~06:23 요청, 각 `run*/request-time.txt`)
 - 서비스: Google Gemini API `v1beta/models/<모델>:generateContent`, 이 집필 환경의 프록시가 키를 헤더로 넣는 방식(`code/env-check.md` 3b, 1·2장과 같음). 시스템 지시·생성 설정 없이 기본값
 - 요청 본문: `request.json`(네 번 모두 같음). 프롬프트 원문 `prompt.txt`(한 문장, 편집장 기본값 17):
-  > Playwright로 https://crawlingstudy-dd3c9.web.app/06/ 의 '더 보기'를 끝까지 눌러 이번 주 특가 목록을 모두 CSV로 저장하는 파이썬 코드를 짜 줘(로그인 상태는 auth.json에 저장해 뒀어).
+  > Playwright로 https://ai-python-crawl.vercel.app/06/ 의 '더 보기'를 끝까지 눌러 이번 주 특가 목록을 모두 CSV로 저장하는 파이썬 코드를 짜 줘(로그인 상태는 auth.json에 저장해 뒀어).
 - 로그인은 `auth.json`이 있다고만 알렸다. 페이지 HTML·셀렉터·건수·지연·안내 창 같은 단서는 넣지 않았다. Gemini API는 주소를 열어 보지 않으므로(도구 없음) AI는 페이지를 보지 못한 채 답한다
 
 | 회차 | 요청한 모델 | 응답의 modelVersion | 받은 코드 | 기다리는 방법(코드 그대로) |

@@ -3,7 +3,7 @@
   python route_to_local.py http://127.0.0.1:8766 ch05/browser_collect.py
 
 - requests: 3장 route_to_local.py와 같다. Session에 어댑터를 달아
-  https://crawlingstudy-dd3c9.web.app/… 요청을 로컬 주소로 보낸다.
+  https://ai-python-crawl.vercel.app/… 요청을 로컬 주소로 보낸다.
 - Playwright(sync API): 새 브라우저 컨텍스트마다 context.route()를 걸어
   배포 주소 요청을 로컬 서빙에서 받아 그대로 돌려준다(route.fetch →
   route.fulfill). 페이지 주소·localStorage의 출처·응답 주소는 배포 주소
@@ -17,7 +17,7 @@ import requests
 from playwright.sync_api import Browser, BrowserContext, BrowserType
 from requests.adapters import HTTPAdapter
 
-DEPLOYED = "https://crawlingstudy-dd3c9.web.app"
+DEPLOYED = "https://ai-python-crawl.vercel.app"
 
 
 class LocalAdapter(HTTPAdapter):

@@ -18,7 +18,7 @@ from playwright.sync_api import sync_playwright
 
 
 def run():
-    url = "https://crawlingstudy-dd3c9.web.app/06/"
+    url = "https://ai-python-crawl.vercel.app/06/"
     csv_filename = "weekly_specials.csv"
 
     with sync_playwright() as p:
@@ -99,6 +99,6 @@ if __name__ == "__main__":
 ```
 
 ### 주의사항 (셀렉터 수정 팁)
-대상 웹사이트(`https://crawlingstudy-dd3c9.web.app/06/`)의 실제 HTML 구조에 따라 아래 코드는 수정이 필요할 수 있습니다.
+대상 웹사이트(`https://ai-python-crawl.vercel.app/06/`)의 실제 HTML 구조에 따라 아래 코드는 수정이 필요할 수 있습니다.
 1. **'더 보기' 버튼**: `page.get_by_role("button", name="더 보기")` 대신 `page.locator("#더보기버튼ID")` 형태로 정확한 요소를 집어줘야 할 수 있습니다.
 2. **상품 목록 및 텍스트**: `items = page.locator('.card')`, `item.locator('.card-title')` 부분은 실제 F12(개발자 도구)를 열어 상품 카드의 `class`나 태그명을 확인한 뒤 알맞게 수정하셔야 정확한 데이터를 가져올 수 있습니다.

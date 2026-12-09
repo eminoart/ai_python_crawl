@@ -1,5 +1,5 @@
 $ (끊긴 뒤 ch07/progress.json)
-{"last_page": 4, "next_url": "https://crawlingstudy-dd3c9.web.app/shop/list/5.html"}
+{"last_page": 4, "next_url": "https://ai-python-crawl.vercel.app/shop/list/5.html"}
 $ (끊긴 뒤 ch07/raw/)
 list-01.html
 list-02.html

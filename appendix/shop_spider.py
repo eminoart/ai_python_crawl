@@ -8,7 +8,7 @@ from pathlib import Path
 
 import scrapy
 
-START_URL = "https://crawlingstudy-dd3c9.web.app/shop/list/1.html"
+START_URL = "https://ai-python-crawl.vercel.app/shop/list/1.html"
 CARD = "li.product"  # 상품 카드 하나
 NEXT_LINK = "a.next"  # '다음' 링크
 HERE = Path(__file__).parent

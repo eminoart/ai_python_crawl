@@ -71,7 +71,7 @@ macOS는 `EDITOR=nano crontab -e`로 편집기를 열고 아래 줄을 붙여 �
 - 먼저 할 장: 7장(2부 레시피 하나)
 - 키·구독: 없음(`.env` 없음). LLM 단계는 비용과 한도 때문에 예약하지 않습니다.
 - 모의 서버: 필요 없음. 8~11장 레시피를 예약하려면 그 시각에 모의 서버가 켜져 있어야 합니다.
-- 인터넷: 연습 사이트 `https://crawlingstudy-dd3c9.web.app/shop/`
+- 인터넷: 연습 사이트 `https://ai-python-crawl.vercel.app/shop/`
 
 ## 실행하면 생기는 파일
 

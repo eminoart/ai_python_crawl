@@ -1,7 +1,7 @@
 번호 | AI 스크립트 판정 | fetch.py 코드 | fetch.py 판정 | 도착 주소
 1 | ALIVE (200) | 200 | 정상 | 
 2 | ALIVE (200) | 200 | 정상 | 
-3 | ALIVE (200) | 301>200 | 이동함 | https://crawlingstudy-dd3c9.web.app/01/
+3 | ALIVE (200) | 301>200 | 이동함 | https://ai-python-crawl.vercel.app/01/
 4 | ALIVE (200) | 200 | 정상 | 
 5 | ALIVE (200) | 302>200 | 이동함 | https://example.com/
 6 | ALIVE (200) | 302>302>200 | 이동함 | https://httpbin.org/get

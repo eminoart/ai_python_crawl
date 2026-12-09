@@ -22,7 +22,7 @@ def main():
 
         # 2. 타겟 페이지 이동
         print("페이지에 접속 중...")
-        page.goto("https://crawlingstudy-dd3c9.web.app/06/")
+        page.goto("https://ai-python-crawl.vercel.app/06/")
         page.wait_for_load_state("networkidle")
 
         # 3. '더 보기' 버튼 클릭 반복 처리

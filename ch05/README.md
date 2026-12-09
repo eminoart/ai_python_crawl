@@ -26,7 +26,7 @@
 mkdir ch05
 python ch05/first_try.py
 python ch05/open_browser.py
-playwright codegen https://crawlingstudy-dd3c9.web.app/06/
+playwright codegen https://ai-python-crawl.vercel.app/06/
 python ch05/save_login.py
 python ch05/browser_collect.py
 python ch05/catch_json.py
@@ -43,7 +43,7 @@ python ch05/practice_quotes.py
 
 - 0장에서 `playwright install chromium`으로 받은 Chromium
 - 키: 없음. 모의 서버: 필요 없음. /06/의 실습 계정은 로그인 화면에 적혀 있습니다.
-- 인터넷: 연습 사이트 `https://crawlingstudy-dd3c9.web.app/06/`, quotes.toscrape.com `/js/`(실전 상자)
+- 인터넷: 연습 사이트 `https://ai-python-crawl.vercel.app/06/`, quotes.toscrape.com `/js/`(실전 상자)
 
 ## 실행하면 생기는 파일
 

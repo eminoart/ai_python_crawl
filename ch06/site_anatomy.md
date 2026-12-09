@@ -19,7 +19,7 @@ robots.txt:
 
 ## 채운 예: /03/ 분양 단지(6장)
 
-사이트: `https://crawlingstudy-dd3c9.web.app/03/` (목록 3쪽 + 상세 24쪽)
+사이트: `https://ai-python-crawl.vercel.app/03/` (목록 3쪽 + 상세 24쪽)
 확인한 날: 2026-12-05
 robots.txt: `/03/` 허용(`Disallow`는 `/private/`·`/admin/`뿐). 목록 2쪽의 '관계자 전용 자료'(`/private/agents.html`)는 막힌 주소
 

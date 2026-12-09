@@ -19,7 +19,8 @@ CODE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(CODE_DIR))
 
 from mock_server.news import LAYOUTS, NewsSite  # noqa: E402
-from mock_server.news.common import SITE_NAME  # noqa: E402
+from mock_server.news.common import (  # noqa: E402
+    NEWS_STYLE, SITE_NAME)
 from mock_server.web import page  # noqa: E402
 
 OUT_DIR = CODE_DIR / "practice-site" / "news"
@@ -38,6 +39,24 @@ FOOTER = ("언론사·기사·인물·회사·브랜드·댓글은 모두 실습
           "것입니다.")
 
 
+def photo_css(site):
+    """정적 사본에만: 기사마다 보도사진 느낌의 가상 사진(make_images.py).
+
+    모의 서버에는 이 파일들이 없으므로 서버 화면은 SVG 그림 그대로다.
+    """
+    rules = []
+    for article in site.articles:
+        aid = article["id"]
+        rules.append(f'[data-article-id="{aid}"],\n'
+                     f'.related .card:has(a[href$="/{aid}.html"]) '
+                     f'{{ --pic: url("/assets/img/news/{aid}.webp") '
+                     "center / cover no-repeat; }")
+    return ("\n".join(rules) + "\n").encode("utf-8")
+
+
+HOME_LINK = b'<script src="/assets/home-link.js" defer></script>\n'
+
+
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
@@ -47,10 +66,15 @@ def build():
     """{news/ 아래 상대 경로: 바이트}를 만든다(테스트도 이것을 씀)."""
     site = NewsSite()
     files = {"index.html": page("비교용 사본", INDEX_BODY, SITE_NAME,
-                                FOOTER).encode("utf-8")}
+                                FOOTER, NEWS_STYLE).encode("utf-8")}
+    photos = photo_css(site)
     for layout in sorted(LAYOUTS):
         for name, data in site.static_files(layout).items():
+            data = data.replace(b"</style>", photos + b"</style>", 1)
             files[f"{layout}/{name}"] = data
+    for name in files:  # 연습 사이트 홈 버튼(배포 사본에만, 모의 서버에는 없음)
+        if name.endswith(".html"):
+            files[name] = files[name].replace(b"</body>", HOME_LINK + b"</body>", 1)
     files.update(site.api_files())
     return files
 

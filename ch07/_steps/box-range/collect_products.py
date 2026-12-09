@@ -7,7 +7,7 @@ import pandas as pd
 import requests
 from bs4 import BeautifulSoup
 
-LIST_URL = "https://crawlingstudy-dd3c9.web.app/shop/list/{}.html"
+LIST_URL = "https://ai-python-crawl.vercel.app/shop/list/{}.html"
 USER_AGENT = "my-crawler/1.0 (+https://example.com/contact)"
 TIMEOUT = 10  # 초
 PAUSE = 1  # 요청 사이에 쉬는 초

@@ -28,7 +28,7 @@ python ch02/courses.py
 python ch02/practice_books.py
 ```
 
-- 코드보다 먼저 크롬에서 `https://crawlingstudy-dd3c9.web.app/02/`를 열고 개발자도구 **요소** 탭에서 Ctrl+F(macOS Cmd+F)로 `.course-list > .course`를 검색해 개수를 셉니다.
+- 코드보다 먼저 크롬에서 `https://ai-python-crawl.vercel.app/02/`를 열고 개발자도구 **요소** 탭에서 Ctrl+F(macOS Cmd+F)로 `.course-list > .course`를 검색해 개수를 셉니다.
 - 확인: `courses.py` 첫 줄 `강좌 수: 8`, 개발자도구 검색 개수 8, 화면에서 센 강좌 카드 8. 세 숫자가 같으면 됩니다.
 - `select_lab.py`에서 `.course`·`[data-course-id]`가 11개로 나오는 것은 '함께 본 강좌' 추천 영역까지 잡기 때문입니다.
 

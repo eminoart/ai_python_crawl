@@ -55,7 +55,7 @@ python ch00/check_env.py
 - VS Code + Microsoft의 Python 확장, 크롬
 - 디스크 여유 2GB 이상(Playwright용 Chromium 관련 파일 약 700MB)
 - 키: 없음. 모의 서버: 필요 없음
-- 인터넷: 연습 사이트 `https://crawlingstudy-dd3c9.web.app/01/`, 라이브러리·브라우저 내려받기
+- 인터넷: 연습 사이트 `https://ai-python-crawl.vercel.app/01/`, 라이브러리·브라우저 내려받기
 
 ## 막히면
 

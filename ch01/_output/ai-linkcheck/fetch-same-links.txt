@@ -1,11 +1,11 @@
 번호 코드         판정
  1   200          정상
-     https://crawlingstudy-dd3c9.web.app/01/
+     https://ai-python-crawl.vercel.app/01/
  2   200          정상
-     https://crawlingstudy-dd3c9.web.app/02/
+     https://ai-python-crawl.vercel.app/02/
  3   301>200      이동함
-     https://crawlingstudy-dd3c9.web.app/01
-     -> https://crawlingstudy-dd3c9.web.app/01/
+     https://ai-python-crawl.vercel.app/01
+     -> https://ai-python-crawl.vercel.app/01/
  4   200          정상
      https://books.toscrape.com/
  5   302>200      이동함

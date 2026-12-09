@@ -5,15 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>여울 하람뜰 | 가상 분양 소식</title>
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
-  .apt-list { list-style: none; padding: 0; }
-  .apt-list li { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
-  .apt-list .region { color: #666; font-size: .9rem; margin-left: .5rem; }
-  .apt-list .staff { border-style: dashed; color: #666; font-size: .9rem; }
-  .pager a { margin-right: 1rem; }
-  dl.info { display: grid; grid-template-columns: 7rem 1fr; gap: .25rem .75rem; }
-  dl.info dt { font-weight: bold; }
-  footer { margin-top: 2rem; color: #666; font-size: .85rem; }
+  :root { --apt-a: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 200 120'%3E%3Cdefs%3E%3Cpattern id='w' width='9' height='9' patternUnits='userSpaceOnUse'%3E%3Crect x='2' y='2' width='5' height='4' fill='%23fff7e0' fill-opacity='.85'/%3E%3C/pattern%3E%3C/defs%3E%3Crect x='22' y='36' width='30' height='84' fill='%232f5d4a'/%3E%3Crect x='22' y='40' width='30' height='80' fill='url(%23w)'/%3E%3Crect x='20' y='32' width='34' height='5' fill='%232f5d4a'/%3E%3Crect x='62' y='20' width='34' height='100' fill='%232f5d4a'/%3E%3Crect x='62' y='24' width='34' height='96' fill='url(%23w)'/%3E%3Crect x='60' y='16' width='38' height='5' fill='%232f5d4a'/%3E%3Crect x='106' y='44' width='28' height='76' fill='%232f5d4a'/%3E%3Crect x='106' y='48' width='28' height='72' fill='url(%23w)'/%3E%3Crect x='104' y='40' width='32' height='5' fill='%232f5d4a'/%3E%3Crect x='144' y='28' width='32' height='92' fill='%232f5d4a'/%3E%3Crect x='144' y='32' width='32' height='88' fill='url(%23w)'/%3E%3Crect x='142' y='24' width='36' height='5' fill='%232f5d4a'/%3E%3Crect y='110' width='200' height='10' fill='%233f7d4f'/%3E%3Ccircle cx='8' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='30' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='52' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='74' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='96' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='118' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='140' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='162' cy='108' r='9' fill='%233f7d4f'/%3E%3Ccircle cx='184' cy='108' r='9' fill='%233f7d4f'/%3E%3C/svg%3E"); --apt-b: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 200 120'%3E%3Cdefs%3E%3Cpattern id='w' width='9' height='9' patternUnits='userSpaceOnUse'%3E%3Crect x='2' y='2' width='5' height='4' fill='%23fff7e0' fill-opacity='.85'/%3E%3C/pattern%3E%3C/defs%3E%3Crect x='14' y='50' width='26' height='70' fill='%233b4d63'/%3E%3Crect x='14' y='54' width='26' height='66' fill='url(%23w)'/%3E%3Crect x='12' y='46' width='30' height='5' fill='%233b4d63'/%3E%3Crect x='48' y='30' width='30' height='90' fill='%233b4d63'/%3E%3Crect x='48' y='34' width='30' height='86' fill='url(%23w)'/%3E%3Crect x='46' y='26' width='34' height='5' fill='%233b4d63'/%3E%3Crect x='88' y='14' width='36' height='106' fill='%233b4d63'/%3E%3Crect x='88' y='18' width='36' height='102' fill='url(%23w)'/%3E%3Crect x='86' y='10' width='40' height='5' fill='%233b4d63'/%3E%3Crect x='134' y='38' width='28' height='82' fill='%233b4d63'/%3E%3Crect x='134' y='42' width='28' height='78' fill='url(%23w)'/%3E%3Crect x='132' y='34' width='32' height='5' fill='%233b4d63'/%3E%3Crect x='168' y='56' width='24' height='64' fill='%233b4d63'/%3E%3Crect x='168' y='60' width='24' height='60' fill='url(%23w)'/%3E%3Crect x='166' y='52' width='28' height='5' fill='%233b4d63'/%3E%3Crect y='110' width='200' height='10' fill='%234f8a5b'/%3E%3Ccircle cx='8' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='30' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='52' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='74' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='96' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='118' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='140' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='162' cy='108' r='9' fill='%234f8a5b'/%3E%3Ccircle cx='184' cy='108' r='9' fill='%234f8a5b'/%3E%3C/svg%3E"); --forest: #1f4d3a; --leaf: #2f6b4f; --cream: #f4efe1; --gold: #c9a96e; --ink: #23302a; --muted: #6b7468; --line: #e6e0cf; --pad: max(1rem, calc(50% - 29rem)); }
+  * { box-sizing: border-box; }
+  body { --sky: linear-gradient(180deg, #bfe0f5, #eef6e9); --bld: var(--apt-a); margin: 0; font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", NanumBarunGothic, system-ui, sans-serif; line-height: 1.6; color: var(--ink); background: #faf7ef; -webkit-font-smoothing: antialiased; }
+  header { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; min-height: 64px; padding: .5rem var(--pad); color: var(--cream); background: var(--forest); border-bottom: 4px solid var(--gold); box-shadow: 0 2px 14px rgba(20, 50, 38, .3); }
+  header p { margin: 0; }
+  .logo { display: flex; align-items: center; gap: .65rem; font-weight: 800; font-size: 1.05rem; letter-spacing: -.01em; }
+  .logo::before { content: ""; flex: none; width: 36px; height: 36px; border-radius: 11px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23f4efe1'/%3E%3Cpath d='M8 20 20 9l12 11v12H8z' fill='%231f4d3a'/%3E%3Crect x='17' y='23' width='6' height='9' fill='%23f4efe1'/%3E%3Cpath d='M26 10q6 0 6 7-6 1-6-7z' fill='%237fb069'/%3E%3C/svg%3E") center / contain no-repeat; }
+  header a { display: inline-block; padding: .4rem .95rem .4rem 1.7rem; border: 1px solid rgba(244, 239, 225, .45); border-radius: 999px; color: var(--cream); font-size: .88rem; font-weight: 600; text-decoration: none; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M10 3 5 8l5 5' fill='none' stroke='%23f4efe1' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") .7rem center / 12px no-repeat; }
+  header a:hover { background-color: rgba(255, 255, 255, .12); }
+  main { max-width: 60rem; margin: 0 auto; padding: 1.75rem 1rem 3rem; }
+  #page-title { margin: 0 0 .9rem; min-height: 13rem; padding: 2.3rem 2rem; border-radius: 22px; color: var(--cream); font-size: clamp(1.55rem, 4vw, 2.2rem); letter-spacing: -.02em; background: linear-gradient(90deg, rgba(18, 48, 36, .92), rgba(31, 77, 58, .6) 45%, rgba(31, 77, 58, 0) 78%), url("/assets/img/hero/apt-aerial.webp") center 60% / cover no-repeat, #1f4d3a; box-shadow: 0 14px 30px rgba(31, 77, 58, .25); }
+  .total { display: inline-block; margin: 0 0 1.2rem; padding: .3rem .9rem; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); color: var(--leaf); font-weight: 700; font-size: .9rem; }
+  .apt-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.1rem; margin: 0; padding: 0; list-style: none; }
+  .apt-list li { display: flex; flex-direction: column; align-items: flex-start; margin: 0; padding: 0 1.1rem 1.1rem; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 1px 2px rgba(35, 48, 42, .05), 0 6px 16px rgba(35, 48, 42, .07); transition: transform .15s ease, box-shadow .15s ease; }
+  .apt-list li:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(31, 77, 58, .18); }
+  .apt-list li::before { content: ""; align-self: stretch; margin: 0 -1.1rem 1rem; aspect-ratio: 16 / 10; background: var(--pic, var(--bld) center bottom / 100% auto no-repeat), var(--sky); background-size: cover; background-position: center; }
+  .apt-list li a { color: var(--ink); font-size: 1.08rem; font-weight: 800; letter-spacing: -.01em; text-decoration: none; }
+  .apt-list li a:hover { color: var(--leaf); text-decoration: underline; }
+  .apt-list .region { margin: .5rem 0 0; padding: .15rem .7rem .15rem 1.45rem; border-radius: 999px; background: #eef5ee url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1.5a4.5 4.5 0 0 0-4.5 4.5C3.5 9.5 8 14.5 8 14.5S12.5 9.5 12.5 6A4.5 4.5 0 0 0 8 1.5z' fill='%232f6b4f'/%3E%3Ccircle cx='8' cy='6' r='1.7' fill='%23fff'/%3E%3C/svg%3E") .45rem center / 13px no-repeat; color: var(--leaf); font-size: .8rem; font-weight: 600; }
+  .apt-list .staff { border: 2px dashed #cfc8b2; background: #f7f4ea; color: var(--muted); font-size: .9rem; box-shadow: none; }
+  .apt-list .staff::before { aspect-ratio: auto; height: 6rem; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='12' y='21' width='24' height='18' rx='3' fill='%23a8a291'/%3E%3Cpath d='M17 21v-5a7 7 0 0 1 14 0v5' fill='none' stroke='%23a8a291' stroke-width='3.5'/%3E%3C/svg%3E") center / 56px no-repeat, repeating-linear-gradient(45deg, #efe9d8 0 10px, #f7f4ea 10px 20px); }
+  .apt-list .staff a { color: var(--muted); font-size: .95rem; font-weight: 600; }
+  [data-apt-id$="1"] { --sky: linear-gradient(180deg, #bfe0f5, #eef6e9); --bld: var(--apt-a); }
+  [data-apt-id$="2"] { --sky: linear-gradient(180deg, #ffd9b0, #fff3dd); --bld: var(--apt-b); }
+  [data-apt-id$="3"] { --sky: linear-gradient(180deg, #cde8d4, #f4f8ec); --bld: var(--apt-b); }
+  [data-apt-id$="4"] { --sky: linear-gradient(180deg, #a9cdea, #e3eef6); --bld: var(--apt-a); }
+  [data-apt-id$="5"] { --sky: linear-gradient(180deg, #f5c7c0, #fdece3); --bld: var(--apt-a); }
+  [data-apt-id$="6"] { --sky: linear-gradient(180deg, #d9d2f2, #f1eefa); --bld: var(--apt-b); }
+  [data-apt-id$="7"] { --sky: linear-gradient(180deg, #b7e3e0, #eaf7f3); --bld: var(--apt-a); }
+  [data-apt-id$="8"] { --sky: linear-gradient(180deg, #ffe6a8, #fff8e3); --bld: var(--apt-b); }
+  [data-apt-id$="9"] { --sky: linear-gradient(180deg, #9fbfd9, #dfe9f2); --bld: var(--apt-b); }
+  [data-apt-id$="0"] { --sky: linear-gradient(180deg, #f2d4e4, #fbf0f5); --bld: var(--apt-a); }
+  .pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6rem; margin: 2.2rem 0 .5rem; }
+  .pager span { padding: .4rem .9rem; color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .pager a { margin: 0; padding: .55rem 1.3rem; border-radius: 999px; background: var(--forest); color: var(--cream); font-weight: 700; text-decoration: none; }
+  .pager a:hover { background: var(--leaf); }
+  .apt-detail { padding: 0 1.75rem 1.75rem; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 10px 30px rgba(35, 48, 42, .08); }
+  .apt-detail::before { content: ""; display: block; margin: 0 -1.75rem 1.4rem; aspect-ratio: 21 / 8; background: var(--pic, var(--bld) center bottom / auto 92% repeat-x), var(--sky); border-bottom: 4px solid var(--gold); }
+  .apt-detail h1 { margin: 0 0 1rem; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -.02em; }
+  dl.info { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0; margin: 0 0 1.6rem; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; font-variant-numeric: tabular-nums; }
+  dl.info dt, dl.info dd { margin: 0; padding: .75rem 1rem; border-bottom: 1px solid var(--line); }
+  dl.info dt { font-weight: 700; color: var(--leaf); background: var(--cream); }
+  dl.info > :nth-last-child(-n+2) { border-bottom: 0; }
+  dl.info .price { font-size: 1.12rem; font-weight: 800; color: var(--forest); }
+  dl.info .remaining { font-weight: 800; color: #c2410c; }
+  dl.info .remaining:empty { background: linear-gradient(90deg, #f4efe1 25%, #fbf8ef 50%, #f4efe1 75%) 0 0 / 200% 100%; animation: wait 1.2s linear infinite; }
+  @keyframes wait { to { background-position: -200% 0; } }
+  .intro h2 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .6rem; font-size: 1.2rem; }
+  .intro h2::before { content: ""; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 16Q3 4 17 3q1 13-13 13z' fill='%237fb069'/%3E%3Cpath d='M4 16 13 7' stroke='%231f4d3a' stroke-width='1.3'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .intro p { margin: 0; padding: 1rem 1.2rem; border-radius: 14px; background: #f8f5ec; line-height: 1.8; }
+  footer { margin-top: 2rem; padding: 1.8rem var(--pad) 2.2rem; color: #c6d3c9; font-size: .85rem; background: #163728; border-top: 4px solid var(--gold); }
+  footer::before { content: ""; display: block; width: 30px; height: 30px; margin-bottom: .7rem; border-radius: 9px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23f4efe1'/%3E%3Cpath d='M8 20 20 9l12 11v12H8z' fill='%231f4d3a'/%3E%3Crect x='17' y='23' width='6' height='9' fill='%23f4efe1'/%3E%3Cpath d='M26 10q6 0 6 7-6 1-6-7z' fill='%237fb069'/%3E%3C/svg%3E") center / contain no-repeat; }
+  footer p { margin: 0; }
+  @media (max-width: 640px) {
+    #page-title { min-height: 9rem; padding: 1.8rem 1.3rem; }
+    .apt-detail { padding: 0 1.1rem 1.2rem; }
+    .apt-detail::before { margin: 0 -1.1rem 1.1rem; aspect-ratio: 16 / 9; }
+    dl.info { grid-template-columns: 6rem 1fr; }
+  }
+  [data-apt-id="a03"] { --pic: url("/assets/img/apt/a03.webp"); }
 </style>
 </head>
 <body>
@@ -42,13 +93,16 @@
   단지·지명·가격은 모두 실습용으로 지어낸 값입니다.</p>
 </footer>
 <script>
-  // 잔여 세대: 페이지를 연 뒤 따로 받아 채움
-  fetch("../remaining.json")
-    .then((response) => response.json())
-    .then((data) => {
-      const box = document.querySelector("#remaining");
-      box.textContent = data["a03"] + "세대";
-    });
+  // 잔여 세대: 페이지를 연 뒤 1초 있다가 따로 받아 채움(느린 사이트 흉내)
+  setTimeout(() => {
+    fetch("../remaining.json")
+      .then((response) => response.json())
+      .then((data) => {
+        const box = document.querySelector("#remaining");
+        box.textContent = data["a03"] + "세대";
+      });
+  }, 1000);
 </script>
+<script src="/assets/home-link.js" defer></script>
 </body>
 </html>

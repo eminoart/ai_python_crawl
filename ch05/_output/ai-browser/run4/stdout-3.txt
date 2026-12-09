@@ -5,4 +5,4 @@ $ python ai_code.py   # 2026-12-05T06:26:10Z, 종료 코드 0, 1.3초
 데이터 추출 중...
 총 0개의 데이터를 weekly_specials.csv에 저장합니다.
 저장 완료!
-[관찰   1.0초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 0, 'total': '', 'more': '불러오는 중…', 'notice_open': True}
+[관찰   1.0초] 닫기 직전 화면: {'url': 'https://ai-python-crawl.vercel.app/06/', 'deals': 0, 'total': '', 'more': '불러오는 중…', 'notice_open': True}

@@ -2,6 +2,9 @@
 
 원고 코드의 주소는 배포 주소 그대로다. 테스트는 code/practice-site를
 127.0.0.1에 띄우고 주소·경로 상수만 바꿔 실행한다(3~5장과 같은 방식).
+/03/apt/aNN.html은 페이지 안 스크립트가 1초 뒤에 remaining.json을 받아
+잔여 세대를 채운다(배포 사이트와 같은 파일). 그래서 서빙 쪽에서 늦출
+필요가 없다.
 - RUN_NETWORK=1: 실전 상자(books.toscrape.com)까지
 - RUN_LLM=1: 실제 Gemini 호출(GEMINI_API_KEY 필요, 2쪽만 부름).
   이 검증 환경처럼 프록시가 키를 헤더로 넣어 주는 곳에서는
@@ -11,7 +14,6 @@ import functools
 import importlib.util
 import os
 import threading
-import time
 from contextlib import contextmanager
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -22,7 +24,7 @@ CH06 = Path(__file__).parent.parent
 SITE_DIR = CH06.parent / "practice-site"
 OUTPUT_DIR = CH06 / "_output"
 STEPS_DIR = CH06 / "_steps"
-DEPLOYED = "https://crawlingstudy-dd3c9.web.app"
+DEPLOYED = "https://ai-python-crawl.vercel.app"
 
 os.environ.setdefault("CRAWL4AI_NO_CLOUD_NOTICE", "1")  # 안내 배너 끔
 
@@ -51,13 +53,8 @@ def load_module(path, name):
     return module
 
 
-def make_handler(delay):
+def make_handler():
     class Handler(SimpleHTTPRequestHandler):
-        def do_GET(self):
-            if self.path.endswith("remaining.json"):
-                time.sleep(delay)  # 실제 인터넷처럼 늦게 도착
-            return super().do_GET()
-
         def log_message(self, *args):
             pass
 
@@ -65,9 +62,9 @@ def make_handler(delay):
 
 
 @contextmanager
-def serve(delay=0.0):
+def serve():
     """연습 사이트를 http://127.0.0.1:<포트>로 서빙한다."""
-    server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(delay))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler())
     threading.Thread(target=server.serve_forever, daemon=True).start()
     try:
         yield f"http://127.0.0.1:{server.server_port}"
@@ -79,11 +76,4 @@ def serve(delay=0.0):
 @pytest.fixture(scope="session")
 def site():
     with serve() as base:
-        yield base
-
-
-@pytest.fixture(scope="session")
-def slow_site():
-    """remaining.json이 0.3초 늦게 오는 서빙(배포 사이트의 지연 흉내)."""
-    with serve(delay=0.3) as base:
         yield base

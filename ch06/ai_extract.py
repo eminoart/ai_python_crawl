@@ -13,7 +13,7 @@ from crawl4ai import (AsyncWebCrawler, BrowserConfig, CrawlerRunConfig,
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
-BASE_URL = "https://crawlingstudy-dd3c9.web.app/03/"
+BASE_URL = "https://ai-python-crawl.vercel.app/03/"
 LIST_PAGES = ["index.html", "page2.html", "page3.html"]  # 목록 3쪽
 USER_AGENT = "my-crawler/1.0 (+https://example.com/contact)"
 PAUSE = 1  # 요청 사이에 쉬는 초

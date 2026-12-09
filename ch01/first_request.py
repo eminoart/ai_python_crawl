@@ -1,7 +1,7 @@
 """연습 사이트에 첫 요청을 보내고 응답을 들여다본다."""
 import requests
 
-URL = "https://crawlingstudy-dd3c9.web.app/01/"
+URL = "https://ai-python-crawl.vercel.app/01/"
 
 
 def main():

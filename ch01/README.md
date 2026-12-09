@@ -32,7 +32,7 @@ python ch01/slow_request.py
 python ch01/fetch.py ch01/urls.txt
 ```
 
-- `fetch.py`의 인수는 7·8단계에서는 **주소 하나**(예: `python ch01/fetch.py https://crawlingstudy-dd3c9.web.app/01`), 완성본부터는 **주소 목록 파일**입니다. 완성본에 주소를 넣으면 `FileNotFoundError`가 납니다.
+- `fetch.py`의 인수는 7·8단계에서는 **주소 하나**(예: `python ch01/fetch.py https://ai-python-crawl.vercel.app/01`), 완성본부터는 **주소 목록 파일**입니다. 완성본에 주소를 넣으면 `FileNotFoundError`가 납니다.
 - 인수 없이 실행하면(VS Code 실행 버튼 포함) 사용법 한 줄만 찍고 끝납니다. 터미널에서 인수를 붙여 실행합니다.
 - `slow_request.py`는 약 10초, `fetch.py ch01/urls.txt`는 약 13초(주소 10개, 사이마다 1초) 걸립니다. 멈춘 것이 아닙니다.
 - 확인: `fetch.py` 끝의 판정별 개수가 정상 3, 이동함 3, 거부·없음 2, 너무 많이 요청함 1, 서버 오류·응답 없음 1이면 됩니다(`_output/fetch.txt`).
@@ -41,7 +41,7 @@ python ch01/fetch.py ch01/urls.txt
 ## 준비물
 
 - 키: 없음. 모의 서버: 필요 없음
-- 인터넷: 연습 사이트 `https://crawlingstudy-dd3c9.web.app/01/`·`/02/`, `httpbin.org`(요청을 받아 그대로 돌려주는 시험용 서비스), `books.toscrape.com`(스크래핑 연습용 서점 사이트), `example.com`(리디렉트 도착지)
+- 인터넷: 연습 사이트 `https://ai-python-crawl.vercel.app/01/`·`/02/`, `httpbin.org`(요청을 받아 그대로 돌려주는 시험용 서비스), `books.toscrape.com`(스크래핑 연습용 서점 사이트), `example.com`(리디렉트 도착지)
 - httpbin.org 등은 바깥 서비스라 나중에 결과가 달라질 수 있습니다.
 
 ## 실행하면 생기는 파일

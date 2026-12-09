@@ -1,4 +1,4 @@
 $ python ch05/open_browser.py
-연 주소: https://crawlingstudy-dd3c9.web.app/06/
-도착한 주소: https://crawlingstudy-dd3c9.web.app/06/login.html
+연 주소: https://ai-python-crawl.vercel.app/06/
+도착한 주소: https://ai-python-crawl.vercel.app/06/login.html
 창 제목: 파트너 로그인 | 늘쉼 파트너 포털

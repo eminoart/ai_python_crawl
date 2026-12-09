@@ -5,7 +5,7 @@ import pandas as pd
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-LIST_URL = "https://crawlingstudy-dd3c9.web.app/06/"
+LIST_URL = "https://ai-python-crawl.vercel.app/06/"
 AUTH_FILE = Path(__file__).parent / "auth.json"
 CSV_PATH = Path(__file__).parent / "deals.csv"
 HEADLESS = False  # True로 바꾸면 창 없이 실행

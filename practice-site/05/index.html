@@ -5,18 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>입주 문의 게시판 | 가상 분양 소식</title>
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
-  .qna-list { list-style: none; padding: 0; }
-  .qna-list > li { border: 1px solid #ccc; border-radius: 6px; padding: .5rem .75rem; margin: .5rem 0; }
-  .qna-list button.title { background: none; border: 0; padding: 0; font: inherit; font-weight: bold; text-align: left; cursor: pointer; color: #1a4fa0; }
-  .qna-list .meta { color: #666; font-size: .9rem; }
-  .answers { list-style: none; margin: .5rem 0 0; padding: 0 0 0 1rem; border-left: 3px solid #ddd; }
-  .answers li { margin: .4rem 0; }
-  .answers .author { font-weight: bold; margin-right: .5rem; }
-  .answers .date { color: #666; font-size: .9rem; }
-  .answers .body { margin: .15rem 0 0; }
-  .answers .empty { color: #666; }
-  footer { margin-top: 2rem; color: #666; font-size: .85rem; }
+  :root { --slate: #3d5a73; --slate-dark: #2b3f52; --mist: #e6edf3; --ink: #1e2a36; --muted: #6b7a88; --line: #dfe6ec; --pad: max(1rem, calc(50% - 25rem)); }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", NanumBarunGothic, system-ui, sans-serif; line-height: 1.6; color: var(--ink); background: #f2f5f8; -webkit-font-smoothing: antialiased; }
+  header { display: flex; align-items: center; min-height: 62px; padding: 0 var(--pad); color: #fff; background: linear-gradient(90deg, #2b3f52, #3d5a73); box-shadow: 0 2px 12px rgba(43, 63, 82, .3); }
+  .logo { display: flex; align-items: center; gap: .65rem; margin: 0; font-weight: 800; font-size: 1.05rem; }
+  .logo::before { content: ""; flex: none; width: 36px; height: 36px; border-radius: 11px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23e6edf3'/%3E%3Cpath d='M8 10h24a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H18l-7 6v-6H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z' fill='%233d5a73'/%3E%3Cpath d='M13 21l7-6 7 6v5H13z' fill='%23e6edf3'/%3E%3C/svg%3E") center / contain no-repeat; }
+  main { max-width: 52rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  main > h1 { display: flex; align-items: flex-end; gap: .7rem; min-height: 9rem; margin: 0 0 1rem; padding: 1.4rem 1.6rem; border-radius: 18px; color: #fff; font-size: clamp(1.45rem, 4vw, 1.9rem); letter-spacing: -.02em; background: linear-gradient(0deg, rgba(30, 45, 60, .85), rgba(30, 45, 60, .15) 75%), url("/assets/img/hero/qna.webp") center / cover no-repeat, var(--slate); }
+  main > h1::before { content: ""; flex: none; width: 42px; height: 42px; border-radius: 12px; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='6' y='8' width='36' height='32' rx='6' fill='%233d5a73'/%3E%3Cpath d='M13 18h22M13 25h22M13 32h14' stroke='%23cfdbe6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat, #fff; }
+  main > p { margin: 0 0 1rem; color: var(--muted); }
+  #total { display: inline-block; margin: 0 0 .8rem; padding: .25rem .85rem; border-radius: 999px; background: var(--mist); color: var(--slate-dark); font-weight: 700; font-size: .88rem; }
+  .qna-list { margin: 0; padding: 0; list-style: none; overflow: hidden; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--slate); border-radius: 16px; box-shadow: 0 6px 20px rgba(30, 42, 54, .06); }
+  #total:empty { padding: 0; }
+  .qna-list > li { margin: 0; padding: 1rem 1.25rem; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; transition: background .15s ease; }
+  .qna-list > li:last-child { border-bottom: 0; }
+  .qna-list > li:hover { background: #f7fafc; }
+  .qna-list button.title { display: flex; align-items: flex-start; gap: .6rem; width: 100%; padding: 0; border: 0; background: none; font: inherit; font-weight: 700; font-size: 1.02rem; text-align: left; color: var(--ink); cursor: pointer; }
+  .qna-list button.title::before { content: ""; flex: none; width: 22px; height: 22px; margin-top: .12rem; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='7' fill='%233d5a73'/%3E%3Ccircle cx='11.5' cy='11.5' r='5' fill='none' stroke='%23fff' stroke-width='2.2'/%3E%3Cpath d='M14 14l4 4' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .qna-list button.title:hover { color: var(--slate); text-decoration: underline; }
+  .qna-list .meta { margin-top: .25rem; padding-left: 1.95rem; color: var(--muted); font-size: .85rem; }
+  .answers { margin: .8rem 0 .2rem 1.95rem; padding: .3rem 1rem; list-style: none; background: #f3f6f9; border-left: 3px solid #7b93a8; border-radius: 0 12px 12px 0; }
+  .answers li { margin: 0; padding: .65rem 0 .65rem 1.4rem; border-bottom: 1px dashed #d3dce5; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 3v5a3 3 0 0 0 3 3h7m-3-3 3 3-3 3' fill='none' stroke='%237b93a8' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 0 .9rem / 14px no-repeat; }
+  .answers li:last-child { border-bottom: 0; }
+  .answers .author { display: inline-block; margin-right: .5rem; padding: .05rem .6rem; border-radius: 999px; background: var(--slate); color: #fff; font-size: .76rem; font-weight: 700; }
+  .answers .date { color: var(--muted); font-size: .82rem; font-variant-numeric: tabular-nums; }
+  .answers .body { margin: .3rem 0 0; }
+  .answers .empty { padding-left: 0; background: none; color: var(--muted); font-style: italic; }
+  footer { margin-top: 2rem; padding: 1.6rem var(--pad) 2rem; color: #b9c6d2; font-size: .85rem; background: var(--slate-dark); }
+  footer p { margin: 0; }
 </style>
 </head>
 <body>
@@ -84,5 +101,6 @@
       }
     });
 </script>
+<script src="/assets/home-link.js" defer></script>
 </body>
 </html>

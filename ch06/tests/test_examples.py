@@ -65,8 +65,13 @@ def test_template_prints_markdown(site, monkeypatch, capsys):
     out = capsys.readouterr().out.replace(site, DEPLOYED)
     expected = output_lines("crawl_template.txt")
     start = expected.index("가상 분양 소식 · 실습용")
-    assert out.splitlines()[-len(expected[start:]):] == expected[start:]
-    assert "37세대" in out  # 잔여 세대가 그려진 뒤의 마크다운
+    lines = out.splitlines()
+    assert lines[-len(expected[start:]):] == expected[start:]
+    # 잔여 세대는 1초 뒤에 채워지므로 기본 설정(기다리지 않음)으로는 빈칸
+    assert lines[lines.index("잔여 세대") + 1] == ""
+    assert "세대\n## 단지 소개" not in out
+    # 홈 버튼(닫힌 섀도 DOM)은 마크다운에 들어오지 않는다
+    assert "연습 사이트 홈" not in out
 
 
 def test_template_respects_robots(site, monkeypatch, capsys):
@@ -141,25 +146,31 @@ def run_css_step(path, site, tmp_path, monkeypatch):
     return pd.read_csv(tmp_path / "css.csv", encoding="utf-8-sig")
 
 
-def test_no_wait_misses_remaining_on_slow_site(slow_site, tmp_path,
-                                               monkeypatch):
-    df = run_css_step(STEP04, slow_site, tmp_path, monkeypatch)
+# 상세 페이지는 1초 뒤에 잔여 세대를 채운다(배포 사이트와 같은 파일).
+# 완성본(wait_for 있음)이 다 채우는 것은 test_css_24_rows_and_sold_out_zero.
+
+def test_no_wait_misses_remaining(site, tmp_path, monkeypatch):
+    df = run_css_step(STEP04, site, tmp_path, monkeypatch)
     assert len(df) == 24
     assert df["잔여세대"].isna().sum() == 24  # 그려지기 전에 읽음
 
 
-def test_wait_for_fills_remaining_on_slow_site(slow_site, tmp_path,
-                                               monkeypatch):
-    df = run_css_step(STEP05, slow_site, tmp_path, monkeypatch)
+def test_wait_for_fills_remaining(site, tmp_path, monkeypatch):
+    df = run_css_step(STEP05, site, tmp_path, monkeypatch)
     assert df["잔여세대"].notna().all()
+    sold_out = df.loc[df["잔여세대"] == "0세대", "단지코드"]
+    assert list(sold_out) == ["a09", "a21"]
 
 
-def test_final_fills_remaining_on_slow_site(slow_site, tmp_path,
-                                            monkeypatch, capsys):
-    point(ai_extract, monkeypatch, slow_site, tmp_path)
-    asyncio.run(ai_extract.main())
-    df = pd.read_csv(tmp_path / "css.csv", encoding="utf-8-sig")
-    assert df["잔여세대"].notna().all()
+def test_step_outputs_match_check_txt():
+    """4단계 대조는 빈칸 24(a01~a24), 5단계는 120 일치."""
+    step04 = output_lines("step04-check.txt")
+    assert step04[1] == ("일치 96 · 불일치 0 · 빈칸 24 · "
+                         "LLM 오류 세지 않음(llm.csv 없음)")
+    blanks = [line.split()[0] for line in step04[2:]]
+    assert blanks == [f"a{n:02d}" for n in range(1, 25)]
+    step05 = output_lines("step05-check.txt")
+    assert step05[1].startswith("일치 120 · 불일치 0 · 빈칸 0")
 
 
 def test_steps_differ_only_where_planned():
@@ -369,14 +380,15 @@ def test_keyless_file_errors_only_a12():
     assert list(df.loc[df["오류"].notna(), "단지코드"]) == ["a12"]
 
 
-def test_ai_extract_output_is_keyless_run():
-    """ai_extract.txt는 after-fix-run2 실행 화면 그대로(time 줄 뺌)."""
-    console = (OUTPUT_DIR / "llm" / "after-fix-run2" / "console.txt")
+def test_ai_extract_output_is_deployed_run():
+    """ai_extract.txt는 배포 주소 실행 deployed-run3 화면 그대로."""
+    console = (OUTPUT_DIR / "llm" / "deployed-run3" / "console.txt")
     lines = console.read_text(encoding="utf-8").splitlines()
     shown = (OUTPUT_DIR / "ai_extract.txt").read_text(
         encoding="utf-8").splitlines()
     assert shown == lines[:7]
     assert shown[5].startswith("LLM: 24행 → llm.csv (오류 1건)")
+    assert "입력 34,776" in shown[6]
 
 
 def test_check_without_llm(css_csv, tmp_path, monkeypatch, capsys):
@@ -401,7 +413,8 @@ def test_base_copy_matches_chapter4_rules():
 
 @pytest.mark.parametrize("run", ["run1", "run2", "run3", "final",
                                  "after-fix-run1", "after-fix-run2",
-                                 "after-fix-run3"])
+                                 "after-fix-run3", "deployed-run1",
+                                 "deployed-run2", "deployed-run3"])
 def test_llm_run_files(run):
     folder = OUTPUT_DIR / "llm" / run
     df = pd.read_csv(folder / "llm.csv", encoding="utf-8-sig")
@@ -412,7 +425,7 @@ def test_llm_run_files(run):
     assert "응답 modelVersion: {'gemini-3.5-flash-lite':" in info
     log = (folder / "gemini-log.jsonl").read_text(encoding="utf-8")
     assert "key=" not in log  # 키가 기록에 남지 않았다
-    if run.startswith("after-fix"):  # 스키마 수정 뒤 완성본 그대로
+    if run.startswith(("after-fix", "deployed")):  # 스키마 수정 뒤 완성본
         assert "dummy" not in log
         first = json.loads(log.splitlines()[0])
         text = first["prompt"]["contents"][0]["parts"][0]["text"]

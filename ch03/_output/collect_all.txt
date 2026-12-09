@@ -2,7 +2,7 @@ $ python ch03/collect_all.py
 목록 1쪽: 링크 9개
 목록 2쪽: 링크 9개
 목록 3쪽: 링크 8개
-건너뜀(robots.txt): https://crawlingstudy-dd3c9.web.app/private/agents.html
+건너뜀(robots.txt): https://ai-python-crawl.vercel.app/private/agents.html
 200 a01.html
 200 a02.html
 200 a03.html
@@ -29,4 +29,4 @@ $ python ch03/collect_all.py
 200 a24.html
 요청 28번, 약 27초
 상세 링크 25개, 중복을 빼면 24개
-건너뛴 주소: ['https://crawlingstudy-dd3c9.web.app/private/agents.html']
+건너뛴 주소: ['https://ai-python-crawl.vercel.app/private/agents.html']

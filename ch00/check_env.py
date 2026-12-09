@@ -5,7 +5,7 @@ from importlib.metadata import version
 import requests
 from playwright.sync_api import sync_playwright
 
-PRACTICE_URL = "https://crawlingstudy-dd3c9.web.app/01/"
+PRACTICE_URL = "https://ai-python-crawl.vercel.app/01/"
 PACKAGES = ["requests", "beautifulsoup4", "lxml",
             "pandas", "playwright"]
 

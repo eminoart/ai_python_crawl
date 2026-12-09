@@ -1,3 +1,3 @@
-$ python ch01/fetch.py https://crawlingstudy-dd3c9.web.app/01
+$ python ch01/fetch.py https://ai-python-crawl.vercel.app/01
 상태 코드: [301, 200]
-도착 주소: https://crawlingstudy-dd3c9.web.app/01/
+도착 주소: https://ai-python-crawl.vercel.app/01/

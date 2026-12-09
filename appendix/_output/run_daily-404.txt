@@ -2,7 +2,7 @@ $ python appendix/run_daily.py   (같은 날 다시, 목록 3쪽이 404인 사�
 목록 1쪽: 상품 12개
 목록 2쪽: 상품 12개
 결과: 수집 못 함 / -
-메모: 404 File not found https://crawlingstudy-dd3c9.web.app/shop/list/3.html
+메모: 404 File not found https://ai-python-crawl.vercel.app/shop/list/3.html
 상태 코드: 200 3번 · 404 1번
 기록: logs/run_log.csv / 종료 코드 2
 (종료 코드 2)

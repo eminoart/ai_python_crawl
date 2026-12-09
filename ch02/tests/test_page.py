@@ -16,7 +16,8 @@ def count(selector):
 def test_head_and_no_script():
     assert SOUP.select_one('meta[charset="UTF-8"]') is not None
     assert SOUP.html["lang"] == "ko"
-    assert count("script") == 0
+    # 연습 사이트 홈 버튼(사람 브라우저에서만 그림) 말고는 스크립트가 없다
+    assert count('script:not([src="/assets/home-link.js"])') == 0
 
 
 def test_ids_are_unique():

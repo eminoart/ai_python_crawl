@@ -9,4 +9,4 @@ $ python ai_code.py   # 2026-12-05T06:30:20Z, 종료 코드 0, 11.8초
 모든 목록 로딩 완료! 데이터를 수집합니다.
 총 37건의 특가 상품 수집 완료.
 성공적으로 'weekly_deals.csv' 파일로 저장되었습니다.
-[관찰  11.5초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}
+[관찰  11.5초] 닫기 직전 화면: {'url': 'https://ai-python-crawl.vercel.app/06/', 'deals': 37, 'total': '총 37건', 'more': '(없음)', 'notice_open': False}

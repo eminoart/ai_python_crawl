@@ -1,8 +1,8 @@
 🔍 총 11개의 링크 검사를 시작합니다... (동시 작업 수: 10)
 
-[🟢 OK] https://crawlingstudy-dd3c9.web.app/01/ (응답 코드: 200)
-[🟢 OK] https://crawlingstudy-dd3c9.web.app/02/ (응답 코드: 200)
-[🟢 OK] https://crawlingstudy-dd3c9.web.app/01 (응답 코드: 200)
+[🟢 OK] https://ai-python-crawl.vercel.app/01/ (응답 코드: 200)
+[🟢 OK] https://ai-python-crawl.vercel.app/02/ (응답 코드: 200)
+[🟢 OK] https://ai-python-crawl.vercel.app/01 (응답 코드: 200)
 [🟢 OK] https://books.toscrape.com/ (응답 코드: 200)
 [🟢 OK] https://httpbin.org/redirect-to?url=https://example.com/ (응답 코드: 200)
 [🟢 OK] https://httpbin.org/redirect/2 (응답 코드: 200)

@@ -44,7 +44,7 @@ python ch07/practice_books.py
 - 먼저 읽을 장: 6장
 - 키(리뷰 LLM 단계만, 없어도 됨): `ch07/.env.example`을 `ch07/.env`로 복사하고 `GEMINI_API_KEY=` 뒤에 6장에서 만든 키를 붙입니다.
 - 모의 서버: 필요 없음
-- 인터넷: 연습 사이트 `https://crawlingstudy-dd3c9.web.app/shop/`, Gemini API(LLM 단계), books.toscrape.com(실전 상자)
+- 인터넷: 연습 사이트 `https://ai-python-crawl.vercel.app/shop/`, Gemini API(LLM 단계), books.toscrape.com(실전 상자)
 - `chart.py`의 한글 글꼴은 Windows 맑은 고딕, macOS AppleGothic입니다. 글꼴이 없으면 경고와 함께 글자가 네모로 나옵니다.
 
 ## 키·구독 없이 따라 하기

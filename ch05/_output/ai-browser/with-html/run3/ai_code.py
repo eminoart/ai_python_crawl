@@ -13,7 +13,7 @@ def main():
 
         # 2. 페이지 이동
         print("페이지에 접속 중입니다...")
-        page.goto("https://crawlingstudy-dd3c9.web.app/06/")
+        page.goto("https://ai-python-crawl.vercel.app/06/")
 
         # 3. 안내 팝업 닫기 (클릭 방해 요소 제거)
         notice_close_btn = page.locator("#notice-close")

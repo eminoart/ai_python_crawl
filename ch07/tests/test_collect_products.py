@@ -302,7 +302,7 @@ def test_constants_match_earlier_chapters():
         assert module.TIMEOUT == 10
         assert module.PAUSE == 1
     assert collect_products.START_URL == (
-        "https://crawlingstudy-dd3c9.web.app/shop/list/1.html")
+        "https://ai-python-crawl.vercel.app/shop/list/1.html")
     assert collect_products.MAX_PAGES == 30
 
 

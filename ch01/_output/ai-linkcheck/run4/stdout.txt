@@ -1,8 +1,8 @@
 총 10개의 링크 검사를 시작합니다...
 
-[살아 있음] https://crawlingstudy-dd3c9.web.app/01/ (상태 코드: 200)
-[살아 있음] https://crawlingstudy-dd3c9.web.app/02/ (상태 코드: 200)
-[살아 있음] https://crawlingstudy-dd3c9.web.app/01 (상태 코드: 200)
+[살아 있음] https://ai-python-crawl.vercel.app/01/ (상태 코드: 200)
+[살아 있음] https://ai-python-crawl.vercel.app/02/ (상태 코드: 200)
+[살아 있음] https://ai-python-crawl.vercel.app/01 (상태 코드: 200)
 [살아 있음] https://books.toscrape.com/ (상태 코드: 200)
 [살아 있음] https://httpbin.org/redirect-to?url=https://example.com/ (상태 코드: 200)
 [살아 있음] https://httpbin.org/redirect/2 (상태 코드: 200)

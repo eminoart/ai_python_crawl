@@ -4,23 +4,167 @@
 <meta charset="utf-8">
 <title>새록생활 3분기 매출 812억 원… 리필 세제가 끌어올렸다 - 아침뜰일보(가상)</title>
 <style>
-body { font-family: sans-serif; max-width: 960px; margin: 0 auto;
-       padding: 16px; line-height: 1.6; color: #222; }
+:root { --scene0: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Cpath d='M0 100V62h14V40h16v22h10V28h20v34h8V48h18v14h12V36h18v26h10V54h18v46z' fill='%231d2b45' fill-opacity='.78'/%3E%3C/svg%3E"); --scene1: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Cpath d='M14 84 52 58l26 12 34-34 32-14' fill='none' stroke='%231d2b45' stroke-width='6' stroke-linejoin='round'/%3E%3Cpath d='M14 100h132' stroke='%231d2b45' stroke-width='4'/%3E%3C/svg%3E"); --scene2: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Cg fill='%231d2b45' fill-opacity='.78'%3E%3Ccircle cx='52' cy='46' r='12'/%3E%3Ccircle cx='80' cy='40' r='14'/%3E%3Ccircle cx='108' cy='46' r='12'/%3E%3Cpath d='M30 100q0-34 22-34t22 34zM56 100q0-40 24-40t24 40zM86 100q0-34 22-34t22 34z'/%3E%3C/g%3E%3C/svg%3E"); --scene3: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Ccircle cx='118' cy='30' r='12' fill='%23fff' fill-opacity='.8'/%3E%3Cpath d='M0 100V70q40-30 80 0t80-8v38z' fill='%231d2b45' fill-opacity='.78'/%3E%3C/svg%3E"); --scene4: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Cpath d='M10 100V56l30-16v16l30-16v16l30-16V22h12v18h10V30h10v70z' fill='%231d2b45' fill-opacity='.78'/%3E%3C/svg%3E"); --photo: var(--scene0);
+  --sky: linear-gradient(160deg, #c9d6ea, #eef2f8);
+  --ink: #16181d; --navy: #13264a; --red: #c8102e; --muted: #6b7280;
+  --line: #e3e3e0; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #f3f2ee;
+  line-height: 1.65; -webkit-font-smoothing: antialiased;
+  font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic",
+  "Noto Sans KR", NanumBarunGothic, system-ui, sans-serif; }
+header { position: sticky; top: 0; z-index: 10;
+  padding: 0 max(16px, calc(50% - 512px)); background: var(--navy);
+  border-bottom: 3px solid var(--red);
+  box-shadow: 0 2px 14px rgba(19, 38, 74, .35); }
 header a { color: inherit; text-decoration: none; }
-table { border-collapse: collapse; width: 100%; }
-th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
-td.num, td.price, td.change, td.rate, td.volume { text-align: right; }
-.up { color: #c62828; } .down { color: #1565c0; }
-nav.pager a, nav.pager strong { margin: 0 4px; }
-footer { margin-top: 32px; font-size: 0.85em; color: #666; }
-code { background: #f3f3f3; padding: 1px 4px; }
+.site-name { display: flex; align-items: center; gap: 12px; margin: 0;
+  min-height: 68px; color: #fff; font-size: 28px; font-weight: 900;
+  letter-spacing: -.04em; font-family: "Noto Serif KR", "Nanum Myeongjo",
+  NanumMyeongjo, AppleMyungjo, Batang, serif; }
+.site-name::before { content: ""; flex: none; width: 40px; height: 40px;
+  border-radius: 50%; background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='24' r='9' fill='%23f2b632'/%3E%3Cpath d='M4 30h32M9 35h22' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M20 6v5M8 12l3 3M32 12l-3 3' stroke='%23f2b632' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / 80% no-repeat, #1f3a6b; }
+main { max-width: 1024px; margin: 0 auto; padding: 28px 16px 48px; }
+a { color: inherit; }
+main a { text-decoration: none; }
+main a:hover { text-decoration: underline; }
+code { padding: 1px 6px; border-radius: 4px; background: #e9e8e2; }
+footer { padding: 24px max(16px, calc(50% - 512px)) 32px;
+  color: #a9b1c2; font-size: .82em; background: #0e1a33;
+  border-top: 3px solid var(--red); }
+footer::before { content: ""; display: block; width: 28px; height: 28px;
+  margin-bottom: 8px; border-radius: 50%;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http%3A//www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='24' r='9' fill='%23f2b632'/%3E%3Cpath d='M4 30h32M9 35h22' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M20 6v5M8 12l3 3M32 12l-3 3' stroke='%23f2b632' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / 80% no-repeat, #1f3a6b; }
+.layouts { display: grid; grid-template-columns: repeat(auto-fit,
+  minmax(240px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+.layouts a { display: block; padding: 22px 24px 22px 92px;
+  border: 1px solid var(--line); border-radius: 14px; background:
+  var(--scene1) 20px center / 56px no-repeat, #fff; font-weight: 800;
+  font-size: 1.1em; }
+.layouts li + li a { background: var(--scene0) 20px center / 56px
+  no-repeat, #fff; }
+@media (max-width: 640px) {
+  .site-name { min-height: 58px; font-size: 23px; }
+  main { padding: 20px 14px 36px; }
+}
 
-.news-list { list-style: none; padding: 0; }
-.news-item { border-bottom: 1px solid #ddd; padding: 8px 0; }
-.news-item h2 { font-size: 1.15em; margin: 0; }
-.info span { margin-right: 8px; color: #666; font-size: 0.9em; }
-aside { margin-top: 24px; background: #f7f7f7; padding: 8px 16px; }
-.comment { border-bottom: 1px solid #eee; padding: 4px 0; }
+main { background: #fff; border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line); }
+.section-title { margin: 0 0 4px; padding-bottom: 10px; font-size: 1.5em;
+  border-bottom: 3px solid var(--ink); }
+.section-title::before { content: ""; display: inline-block; width: 10px;
+  height: 22px; margin-right: 10px; vertical-align: -3px;
+  background: var(--red); }
+.total { margin: 8px 0 4px; color: var(--muted); font-size: .88em; }
+.news-list { list-style: none; padding: 0; margin: 0; }
+.news-item { display: flow-root; padding: 18px 0;
+  border-bottom: 1px solid var(--line); }
+.news-item::before { content: ""; float: right; width: 168px;
+  aspect-ratio: 16 / 10; margin: 4px 0 6px 18px; border-radius: 3px;
+  background: var(--pic, var(--photo) center bottom / 92% no-repeat),
+  var(--sky); }
+.news-item h2 { margin: 0 0 6px; font-size: 1.22em; line-height: 1.45;
+  font-family: "Noto Serif KR", "Nanum Myeongjo", NanumMyeongjo,
+  AppleMyungjo, Batang, serif; font-weight: 800; }
+.summary { margin: 0 0 8px; color: #4b5060; font-size: .94em; }
+.info { margin: 0; font-size: .85em; }
+.info span { margin-right: 10px; color: var(--muted); }
+.info .category { color: var(--navy); font-weight: 700; }
+.info .comment-count { color: var(--red); }
+nav.pager { display: flex; justify-content: center; gap: 4px;
+  margin: 28px 0 0; }
+nav.pager a, nav.pager strong { min-width: 34px; padding: 4px 10px;
+  border: 1px solid #cfd3da; text-align: center; font-size: .92em;
+  background: #fff; }
+nav.pager strong { background: var(--navy); border-color: var(--navy);
+  color: #fff; }
+.news-article, .related, .comments { max-width: 760px;
+  margin-left: auto; margin-right: auto; }
+.news-article { padding-bottom: 8px; }
+.news-article .category { display: inline-block; margin: 0 0 8px;
+  padding: 2px 10px; background: var(--navy); color: #fff;
+  font-size: .8em; font-weight: 700; }
+.headline { margin: 0 0 14px; font-size: 2em; line-height: 1.35;
+  letter-spacing: -.03em; font-family: "Noto Serif KR", "Nanum Myeongjo",
+  NanumMyeongjo, AppleMyungjo, Batang, serif; font-weight: 800; }
+.byline { margin: 0 0 22px; padding: 8px 0; color: var(--muted);
+  font-size: .88em; border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--line); }
+.byline span { margin-right: 12px; }
+.article-body { font-size: 1.1em; line-height: 1.9; font-family:
+  "Noto Serif KR", "Nanum Myeongjo", NanumMyeongjo, AppleMyungjo,
+  Batang, serif; }
+.article-body::before { content: ""; display: block; aspect-ratio: 16 / 8;
+  margin-bottom: 20px; background: var(--pic, var(--photo) center bottom
+  / auto 86% no-repeat), var(--sky); }
+.copyright { color: var(--muted); font-size: .82em; }
+aside { margin-top: 28px; padding: 6px 18px 10px; background: #f6f6f3;
+  border-top: 3px solid var(--navy); }
+aside h2 { font-size: 1.05em; }
+aside li { margin: 4px 0; }
+.comments { margin-top: 28px; }
+.comments h2 { font-size: 1.1em; padding-bottom: 8px;
+  border-bottom: 2px solid var(--ink); }
+.comments .count { color: var(--red); }
+.comment-list { list-style: none; padding: 0; }
+.comment { padding: 10px 0; border-bottom: 1px solid #eee; }
+.comment .nick { font-weight: 700; }
+.comment .time { color: var(--muted); font-size: .85em; }
+.comment .text { margin: 4px 0; }
+.comment .likes { color: var(--muted); font-size: .82em; }
+@media (max-width: 640px) {
+  .news-item::before { width: 104px; margin-left: 12px; }
+  .headline { font-size: 1.55em; }
+}
+[data-article-id$="0"] { --photo: var(--scene0); --sky: linear-gradient(160deg, #c9d6ea, #eef2f8); }
+[data-article-id$="1"] { --photo: var(--scene1); --sky: linear-gradient(160deg, #f3d9c4, #fbf1e8); }
+[data-article-id$="2"] { --photo: var(--scene2); --sky: linear-gradient(160deg, #cfe3d8, #f0f7f2); }
+[data-article-id$="3"] { --photo: var(--scene3); --sky: linear-gradient(160deg, #e2d5ee, #f6f1fa); }
+[data-article-id$="4"] { --photo: var(--scene4); --sky: linear-gradient(160deg, #f4e4b8, #fbf6e6); }
+[data-article-id$="5"] { --photo: var(--scene0); --sky: linear-gradient(160deg, #bfd3e6, #e9f0f7); }
+[data-article-id$="6"] { --photo: var(--scene1); --sky: linear-gradient(160deg, #e9c9c9, #f8eded); }
+[data-article-id$="7"] { --photo: var(--scene2); --sky: linear-gradient(160deg, #d3dfd0, #f2f6f0); }
+[data-article-id$="8"] { --photo: var(--scene3); --sky: linear-gradient(160deg, #d8d8e8, #f3f3f8); }
+[data-article-id$="9"] { --photo: var(--scene4); --sky: linear-gradient(160deg, #efd9c0, #faf3ea); }[data-article-id="n020"],
+.related .card:has(a[href$="/n020.html"]) { --pic: url("/assets/img/news/n020.webp") center / cover no-repeat; }
+[data-article-id="n019"],
+.related .card:has(a[href$="/n019.html"]) { --pic: url("/assets/img/news/n019.webp") center / cover no-repeat; }
+[data-article-id="n018"],
+.related .card:has(a[href$="/n018.html"]) { --pic: url("/assets/img/news/n018.webp") center / cover no-repeat; }
+[data-article-id="n017"],
+.related .card:has(a[href$="/n017.html"]) { --pic: url("/assets/img/news/n017.webp") center / cover no-repeat; }
+[data-article-id="n016"],
+.related .card:has(a[href$="/n016.html"]) { --pic: url("/assets/img/news/n016.webp") center / cover no-repeat; }
+[data-article-id="n015"],
+.related .card:has(a[href$="/n015.html"]) { --pic: url("/assets/img/news/n015.webp") center / cover no-repeat; }
+[data-article-id="n014"],
+.related .card:has(a[href$="/n014.html"]) { --pic: url("/assets/img/news/n014.webp") center / cover no-repeat; }
+[data-article-id="n013"],
+.related .card:has(a[href$="/n013.html"]) { --pic: url("/assets/img/news/n013.webp") center / cover no-repeat; }
+[data-article-id="n012"],
+.related .card:has(a[href$="/n012.html"]) { --pic: url("/assets/img/news/n012.webp") center / cover no-repeat; }
+[data-article-id="n011"],
+.related .card:has(a[href$="/n011.html"]) { --pic: url("/assets/img/news/n011.webp") center / cover no-repeat; }
+[data-article-id="n010"],
+.related .card:has(a[href$="/n010.html"]) { --pic: url("/assets/img/news/n010.webp") center / cover no-repeat; }
+[data-article-id="n009"],
+.related .card:has(a[href$="/n009.html"]) { --pic: url("/assets/img/news/n009.webp") center / cover no-repeat; }
+[data-article-id="n008"],
+.related .card:has(a[href$="/n008.html"]) { --pic: url("/assets/img/news/n008.webp") center / cover no-repeat; }
+[data-article-id="n007"],
+.related .card:has(a[href$="/n007.html"]) { --pic: url("/assets/img/news/n007.webp") center / cover no-repeat; }
+[data-article-id="n006"],
+.related .card:has(a[href$="/n006.html"]) { --pic: url("/assets/img/news/n006.webp") center / cover no-repeat; }
+[data-article-id="n005"],
+.related .card:has(a[href$="/n005.html"]) { --pic: url("/assets/img/news/n005.webp") center / cover no-repeat; }
+[data-article-id="n004"],
+.related .card:has(a[href$="/n004.html"]) { --pic: url("/assets/img/news/n004.webp") center / cover no-repeat; }
+[data-article-id="n003"],
+.related .card:has(a[href$="/n003.html"]) { --pic: url("/assets/img/news/n003.webp") center / cover no-repeat; }
+[data-article-id="n002"],
+.related .card:has(a[href$="/n002.html"]) { --pic: url("/assets/img/news/n002.webp") center / cover no-repeat; }
+[data-article-id="n001"],
+.related .card:has(a[href$="/n001.html"]) { --pic: url("/assets/img/news/n001.webp") center / cover no-repeat; }
 </style>
 </head>
 <body>
@@ -84,5 +228,6 @@ function render(c) {
 </script>
 </main>
 <footer>이 사이트의 언론사·기사·인물·회사·브랜드·댓글은 모두 지어낸 것입니다. 댓글 닉네임은 가상이며 앞 두 글자만 보입니다.</footer>
+<script src="/assets/home-link.js" defer></script>
 </body>
 </html>

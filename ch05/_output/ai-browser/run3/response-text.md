@@ -25,7 +25,7 @@ def main():
         page = context.new_page()
         
         # 목표 페이지 이동
-        url = "https://crawlingstudy-dd3c9.web.app/06/"
+        url = "https://ai-python-crawl.vercel.app/06/"
         print(f"{url} 페이지로 이동 중...")
         page.goto(url)
         page.wait_for_load_state("networkidle")

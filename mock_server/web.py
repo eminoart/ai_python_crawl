@@ -3,7 +3,7 @@ import json
 from dataclasses import dataclass, field
 from html import escape
 from http.cookies import CookieError, SimpleCookie
-from urllib.parse import parse_qsl
+from urllib.parse import parse_qsl, quote
 
 HTML = "text/html; charset=utf-8"
 JSON = "application/json; charset=utf-8"
@@ -21,6 +21,14 @@ nav.pager a, nav.pager strong { margin: 0 4px; }
 footer { margin-top: 32px; font-size: 0.85em; color: #666; }
 code { background: #f3f3f3; padding: 1px 4px; }
 """
+
+
+def svg_url(viewbox, shapes):
+    """SVG 그림을 CSS url(…) 값으로(그림 파일·외부 주소 없이 쓴다)."""
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' "
+           f"viewBox='{viewbox}'>{shapes}</svg>")
+    return ('url("data:image/svg+xml,'
+            + quote(svg, safe=" /='(),.-;") + '")')
 
 
 @dataclass

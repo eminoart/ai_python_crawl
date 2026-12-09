@@ -15,7 +15,7 @@ from crawl4ai import (AsyncWebCrawler, BrowserConfig, CrawlerRunConfig,
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
-START_URL = "https://crawlingstudy-dd3c9.web.app/shop/list/1.html"
+START_URL = "https://ai-python-crawl.vercel.app/shop/list/1.html"
 USER_AGENT = "my-crawler/1.0 (+https://example.com/contact)"
 PAUSE = 1  # 요청 사이에 쉬는 초
 LLM_PAUSE = 4  # LLM 단계 간격(초): 1초면 무료 등급 한도에 걸렸음

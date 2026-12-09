@@ -1,6 +1,6 @@
-https://crawlingstudy-dd3c9.web.app/01/
-https://crawlingstudy-dd3c9.web.app/02/
-https://crawlingstudy-dd3c9.web.app/01
+https://ai-python-crawl.vercel.app/01/
+https://ai-python-crawl.vercel.app/02/
+https://ai-python-crawl.vercel.app/01
 https://books.toscrape.com/
 https://httpbin.org/redirect-to?url=https://example.com/
 https://httpbin.org/redirect/2

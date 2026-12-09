@@ -14,7 +14,7 @@ def main():
 
         # 목표 페이지로 이동
         print("페이지로 이동 중...")
-        page.goto("https://crawlingstudy-dd3c9.web.app/06/")
+        page.goto("https://ai-python-crawl.vercel.app/06/")
         page.wait_for_load_state("networkidle")
 
         # 1. '더 보기' 버튼 끝까지 누르기 Loop

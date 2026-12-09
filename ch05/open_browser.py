@@ -1,7 +1,7 @@
 """브라우저 창을 띄워 특가 목록 쪽을 열고, 어디에 도착했는지 본다."""
 from playwright.sync_api import sync_playwright
 
-URL = "https://crawlingstudy-dd3c9.web.app/06/"
+URL = "https://ai-python-crawl.vercel.app/06/"
 
 
 def main():

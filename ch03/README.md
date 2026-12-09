@@ -36,7 +36,7 @@ python ch03/practice_books.py
 ## 준비물
 
 - 키: 없음. 모의 서버: 필요 없음
-- 인터넷: 연습 사이트 `https://crawlingstudy-dd3c9.web.app/03/`과 `/robots.txt`, books.toscrape.com(실전 상자). `regex_mini.py`·`clean_save.py`는 인터넷이 필요 없습니다.
+- 인터넷: 연습 사이트 `https://ai-python-crawl.vercel.app/03/`과 `/robots.txt`, books.toscrape.com(실전 상자). `regex_mini.py`·`clean_save.py`는 인터넷이 필요 없습니다.
 
 ## 실행하면 생기는 파일
 

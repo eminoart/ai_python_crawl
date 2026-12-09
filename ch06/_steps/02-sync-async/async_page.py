@@ -3,7 +3,7 @@ import asyncio
 
 from playwright.async_api import async_playwright
 
-URL = "https://crawlingstudy-dd3c9.web.app/03/apt/a01.html"
+URL = "https://ai-python-crawl.vercel.app/03/apt/a01.html"
 
 
 async def main():

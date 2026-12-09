@@ -2,7 +2,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-URL = "https://crawlingstudy-dd3c9.web.app/02/"
+URL = "https://ai-python-crawl.vercel.app/02/"
 USER_AGENT = "my-crawler/1.0 (+https://example.com/contact)"
 HEADERS = {"User-Agent": USER_AGENT}
 TIMEOUT = 10  # 초

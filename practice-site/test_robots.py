@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.robotparser import RobotFileParser
 
 ROBOTS = Path(__file__).with_name("robots.txt")
-SITE = "https://crawlingstudy-dd3c9.web.app"
+SITE = "https://ai-python-crawl.vercel.app"
 
 
 def make_parser():

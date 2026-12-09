@@ -5,4 +5,4 @@ $ python ai_code.py   # 2026-12-05T06:25:32Z, 종료 코드 0, 1.7초
 총 0회 '더 보기' 클릭 완료.
 수집된 상품 개수: 0개
 성공적으로 'this_week_specials.csv' 파일에 저장되었습니다.
-[관찰   1.5초] 닫기 직전 화면: {'url': 'https://crawlingstudy-dd3c9.web.app/06/', 'deals': 10, 'total': '총 37건', 'more': '더 보기', 'notice_open': True}
+[관찰   1.5초] 닫기 직전 화면: {'url': 'https://ai-python-crawl.vercel.app/06/', 'deals': 10, 'total': '총 37건', 'more': '더 보기', 'notice_open': True}

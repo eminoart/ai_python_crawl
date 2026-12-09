@@ -78,7 +78,8 @@ def test_no_personal_looking_data():
 
 def test_index_page_loads_json_from_same_site():
     html = (SITE_DIR / "05" / "index.html").read_text(encoding="utf-8")
-    assert "<script src" not in html  # 외부 라이브러리 없음
+    home = '<script src="/assets/home-link.js" defer></script>'  # 연습 사이트 홈 버튼
+    assert "<script src" not in html.replace(home, "")  # 외부 라이브러리 없음
     assert "http" not in html.split("<script>")[1]
     assert 'const API = "/05/api/";' in html
     assert 'API + "questions.json"' in html

@@ -1,1 +1,1 @@
-Playwright로 https://crawlingstudy-dd3c9.web.app/06/ 의 '더 보기'를 끝까지 눌러 이번 주 특가 목록을 모두 CSV로 저장하는 파이썬 코드를 짜 줘(로그인 상태는 auth.json에 저장해 뒀어).
+Playwright로 https://ai-python-crawl.vercel.app/06/ 의 '더 보기'를 끝까지 눌러 이번 주 특가 목록을 모두 CSV로 저장하는 파이썬 코드를 짜 줘(로그인 상태는 auth.json에 저장해 뒀어).

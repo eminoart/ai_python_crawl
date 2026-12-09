@@ -26,7 +26,7 @@ python ch04/qna_collect.py
 python ch04/practice_quotes.py
 ```
 
-- 코드 전에 크롬에서 `https://crawlingstudy-dd3c9.web.app/03/apt/a01.html`을 열고 개발자도구 **네트워크** 탭 → **Fetch/XHR** → 새로고침으로 `remaining.json`을 찾습니다. /05/도 같은 방법으로 `questions.json`과 질문을 누를 때 생기는 `answers/q01.json`을 봅니다.
+- 코드 전에 크롬에서 `https://ai-python-crawl.vercel.app/03/apt/a01.html`을 열고 개발자도구 **네트워크** 탭 → **Fetch/XHR** → 새로고침으로 `remaining.json`을 찾습니다. /05/도 같은 방법으로 `questions.json`과 질문을 누를 때 생기는 `answers/q01.json`을 봅니다.
 - `qna_collect.py`는 요청 13번, 사이마다 1초라 13초쯤 걸립니다. 멈춘 것이 아닙니다.
 - 확인: `fill_remaining.py`의 `잔여세대     0`과 `잔여세대가 빈칸인 단지: []`, `qna_collect.py`의 `질문 12건, 답변 15건`과 `답변 수가 목록과 다른 질문: []`.
 - `requests.exceptions.JSONDecodeError`가 나면 화면 주소를 넣은 것입니다. 네트워크 탭에서 Fetch/XHR 요청의 요청 URL을 복사해 씁니다.

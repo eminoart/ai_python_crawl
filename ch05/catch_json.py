@@ -4,7 +4,7 @@ from pathlib import Path
 import requests
 from playwright.sync_api import sync_playwright
 
-LIST_URL = "https://crawlingstudy-dd3c9.web.app/06/"
+LIST_URL = "https://ai-python-crawl.vercel.app/06/"
 AUTH_FILE = Path(__file__).parent / "auth.json"
 USER_AGENT = "my-crawler/1.0 (+https://example.com/contact)"
 TIMEOUT = 10  # 초

@@ -75,8 +75,8 @@
 
 ```text
  3   301>200       이동함
-     https://crawlingstudy-dd3c9.web.app/01
-     -> https://crawlingstudy-dd3c9.web.app/01/
+     https://ai-python-crawl.vercel.app/01
+     -> https://ai-python-crawl.vercel.app/01/
  5   302>200       이동함
      https://httpbin.org/redirect-to?url=https://example.com/
      -> https://example.com/
@@ -319,7 +319,7 @@ CSV에는 머리줄만 있고 데이터는 0행이었습니다. 원인은 셋입
 
 <details><summary>해답</summary>
 
-빈칸 24가 남았기 때문입니다. 24곳 × 5칸 = 120칸 중 `잔여세대` 24칸이 모두 비었고, 완판 a09·a21의 0까지 비었습니다. 이 출력은 `remaining.json`을 0.3초 늦게 보낸 저자 환경에서 찍었고, Crawl4AI는 기본으로 `domcontentloaded` 뒤 0.1초만 기다려 값이 채워지기 전에 HTML을 가져갔습니다. `WAIT_FOR = "css:.remaining:not(:empty)"`를 넣자 `일치 120 · 불일치 0 · 빈칸 0`이 됐습니다. 맞는 것도 대조해서 압니다.
+빈칸 24가 남았기 때문입니다. 24곳 × 5칸 = 120칸 중 `잔여세대` 24칸이 모두 비었고, 완판 a09·a21의 0까지 비었습니다. 연습 사이트는 잔여 세대를 페이지를 연 뒤 1초 있다가 채우는데, Crawl4AI는 기본으로 `domcontentloaded` 뒤 0.1초만 기다려 값이 채워지기 전에 HTML을 가져갔습니다. `WAIT_FOR = "css:.remaining:not(:empty)"`를 넣자 `일치 120 · 불일치 0 · 빈칸 0`이 됐습니다. 맞는 것도 대조해서 압니다.
 
 근거: `ch06/_output/step04-check.txt`·`step05-check.txt`, 6장 3·4단계, 그림 6-2.
 </details>

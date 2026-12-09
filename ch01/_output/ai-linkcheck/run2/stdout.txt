@@ -1,12 +1,12 @@
 🔗 총 10개의 링크를 검사합니다...
 
 🔴 [실패] https://httpbin.org/status/404 -> 이유: HTTP 404
-🟢 [성공] https://crawlingstudy-dd3c9.web.app/01 (200)
+🟢 [성공] https://ai-python-crawl.vercel.app/01 (200)
 🔴 [실패] https://httpbin.org/status/500 -> 이유: HTTP 500
-🟢 [성공] https://crawlingstudy-dd3c9.web.app/02/ (200)
+🟢 [성공] https://ai-python-crawl.vercel.app/02/ (200)
 🔴 [실패] https://httpbin.org/status/403 -> 이유: HTTP 403
 🔴 [실패] https://httpbin.org/status/429 -> 이유: HTTP 429
-🟢 [성공] https://crawlingstudy-dd3c9.web.app/01/ (200)
+🟢 [성공] https://ai-python-crawl.vercel.app/01/ (200)
 🟢 [성공] https://httpbin.org/redirect/2 (200)
 🟢 [성공] https://books.toscrape.com/ (200)
 🟢 [성공] https://httpbin.org/redirect-to?url=https://example.com/ (200)

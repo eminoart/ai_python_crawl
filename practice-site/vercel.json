@@ -1,0 +1,75 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/01",
+      "destination": "/01/",
+      "statusCode": 301
+    },
+    {
+      "source": "/02",
+      "destination": "/02/",
+      "statusCode": 301
+    },
+    {
+      "source": "/03",
+      "destination": "/03/",
+      "statusCode": 301
+    },
+    {
+      "source": "/04",
+      "destination": "/04/",
+      "statusCode": 301
+    },
+    {
+      "source": "/05",
+      "destination": "/05/",
+      "statusCode": 301
+    },
+    {
+      "source": "/06",
+      "destination": "/06/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shop",
+      "destination": "/shop/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news",
+      "destination": "/news/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/v1",
+      "destination": "/news/v1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/news/v2",
+      "destination": "/news/v2/",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}

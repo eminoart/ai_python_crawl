@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크롤링 연습 사이트 | AI에게 맡기고 검수하는 파이썬 크롤링 데이터 수집</title>
+<meta name="description" content="책 「AI에게 맡기고 검수하는 파이썬 크롤링 데이터 수집」의 실습용 가상 사이트 모음. 쇼핑·분양·뉴스·교육·숙소 포털 페이지와 숨은 API를 마음껏 긁어 보세요.">
+<style>
+  :root { --navy:#14213d; --navy2:#1f2f57; --orange:#f28c28; --ink:#14213d; --muted:#5b6475; --line:#e5e8ef; --bg:#f6f8fc; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.65; word-break: keep-all; }
+  a { color: inherit; }
+  .wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* 상단 띠 */
+  .top { position: sticky; top: 0; z-index: 10; background: rgba(20,33,61,.96); backdrop-filter: blur(6px); color: #fff; }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 3.5rem; gap: 1rem; }
+  .brand { display: flex; align-items: center; gap: .6rem; font-weight: 800; text-decoration: none; letter-spacing: -.01em; }
+  .brand i { width: 1.7rem; height: 1.7rem; border-radius: .45rem; background: var(--orange); display: grid; place-items: center; font-style: normal; font-size: .95rem; color: var(--navy); }
+  .top nav { display: flex; gap: 1.2rem; font-size: .9rem; }
+  .top nav a { text-decoration: none; opacity: .85; }
+  .top nav a:hover { opacity: 1; color: var(--orange); }
+
+  /* 첫 화면 */
+  .hero { background: radial-gradient(60rem 30rem at 85% -10%, #2b4380 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, #0e1830 100%); color: #fff; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 3rem; align-items: center; padding-top: 4.5rem; padding-bottom: 4.5rem; }
+  .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: var(--orange); border: 1px solid rgba(242,140,40,.5); border-radius: 99px; padding: .2rem .75rem; margin-bottom: 1.2rem; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); line-height: 1.2; margin: 0 0 1rem; letter-spacing: -.03em; }
+  .hero h1 em { font-style: normal; color: var(--orange); }
+  .tools { display: flex; flex-wrap: wrap; gap: .45rem; margin: -1rem 0 1.8rem; }
+  .tools span { font-size: .82rem; font-weight: 600; color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 99px; padding: .25rem .75rem; }
+  .tools span.key { background: var(--orange); border-color: var(--orange); color: var(--navy); }
+  .hero p.lead { font-size: 1.08rem; color: #d6dcea; margin: 0 0 2rem; max-width: 36rem; }
+  .cta { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .btn { display: inline-flex; align-items: center; gap: .4rem; padding: .8rem 1.3rem; border-radius: .7rem; font-weight: 700; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.primary { background: var(--orange); color: var(--navy); box-shadow: 0 8px 24px rgba(242,140,40,.35); }
+  .btn.ghost { border: 1px solid rgba(255,255,255,.35); color: #fff; }
+  .cover { justify-self: center; position: relative; }
+  .cover img { width: min(17rem, 100%); height: auto; aspect-ratio: 520 / 703; object-fit: cover; border-radius: .5rem; box-shadow: 0 30px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); transform: rotate(2deg); display: block; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2.5rem; max-width: 36rem; }
+  .stats div { border-left: 2px solid var(--orange); padding-left: .75rem; }
+  .stats b { display: block; font-size: 1.5rem; line-height: 1.2; }
+  .stats span { font-size: .8rem; color: #b8c1d6; }
+
+  section { padding: 4.5rem 0; }
+  .sec-head { margin-bottom: 2rem; }
+  .sec-head small { color: var(--orange); font-weight: 800; letter-spacing: .08em; font-size: .8rem; }
+  .sec-head h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: .3rem 0 .5rem; letter-spacing: -.02em; }
+  .sec-head p { color: var(--muted); margin: 0; max-width: 44rem; }
+
+  /* 실습 사이트 카드 */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr)); gap: 1.25rem; }
+  .card { position: relative; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; text-decoration: none; background: #fff; transition: transform .18s, box-shadow .18s, border-color .18s; }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(20,33,61,.12); border-color: transparent; }
+  .thumb { height: 8.5rem; position: relative; display: flex; align-items: flex-end; padding: 1rem; color: #fff; }
+  .thumb .ic { position: absolute; right: 1rem; top: 1rem; width: 3.2rem; height: 3.2rem; border-radius: .9rem; background: rgba(255,255,255,.18); display: grid; place-items: center; font-size: 1.6rem; }
+  .thumb .site { font-weight: 800; font-size: 1.15rem; text-shadow: 0 1px 2px rgba(0,0,0,.2); }
+  .body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+  .chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+  .chip { font-size: .72rem; font-weight: 700; padding: .15rem .55rem; border-radius: 99px; background: #eef2fb; color: #33446e; }
+  .chip.ch { background: var(--navy); color: #fff; }
+  .body p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .body code { font-size: .8rem; color: var(--navy2); background: var(--bg); padding: .1rem .35rem; border-radius: .3rem; }
+  .go { margin-top: auto; font-weight: 700; font-size: .9rem; color: var(--navy2); }
+  .card:hover .go { color: var(--orange); }
+  .t-edu { background: linear-gradient(135deg, #2563eb, #1e40af); }
+  .t-apt { background: linear-gradient(135deg, #2f7d4f, #1d5a37); }
+  .t-qna { background: linear-gradient(135deg, #5b7083, #3c4d5c); }
+  .t-stay { background: linear-gradient(135deg, #5b21b6, #2e1065); }
+  .t-shop { background: linear-gradient(135deg, #f08a6c, #c8553d); }
+  .t-news { background: linear-gradient(135deg, #1f2937, #111827); }
+  .t-local { background: linear-gradient(135deg, #0f766e, #134e4a); }
+  .t-basic { background: linear-gradient(135deg, #64748b, #334155); }
+
+  /* 장별 지도 */
+  .alt { background: var(--bg); }
+  .tbl { overflow-x: auto; border-radius: 1rem; }
+  table.map { width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; font-size: .93rem; }
+  .map th, .map td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .map th { background: var(--navy); color: #fff; font-weight: 700; font-size: .85rem; }
+  .map tr:last-child td { border-bottom: 0; }
+  .map td:first-child { font-weight: 800; white-space: nowrap; color: var(--navy2); }
+  .map .where { font-size: .78rem; font-weight: 700; padding: .1rem .5rem; border-radius: 99px; white-space: nowrap; }
+  .where.web { background: #fff1e3; color: #b45309; }
+  .where.local { background: #e8eefc; color: #1e3a8a; }
+
+  /* 두 무대 */
+  .stages { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+  .stage { min-width: 0; border-radius: 1rem; padding: 1.6rem; border: 1px solid var(--line); background: #fff; }
+  .stage h3 { margin: 0 0 .5rem; font-size: 1.15rem; }
+  .stage ul { margin: .5rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+  .stage pre { background: var(--navy); color: #e5e9f5; padding: .9rem 1rem; border-radius: .7rem; overflow-x: auto; white-space: pre-wrap; word-break: break-all; font-size: .85rem; margin: .8rem 0 0; }
+
+  /* 예의 */
+  .rules { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); gap: 1rem; }
+  .rule { padding: 1.2rem; border-radius: .9rem; background: #fff; border: 1px solid var(--line); }
+  .rule b { display: block; margin-bottom: .3rem; }
+  .rule span { color: var(--muted); font-size: .9rem; }
+  .rule .n { display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--orange); color: var(--navy); font-weight: 800; margin-bottom: .6rem; }
+
+  footer { background: #0e1830; color: #aab3c8; padding: 2.5rem 0; font-size: .85rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+  footer a { color: #fff; }
+
+  @media (max-width: 860px) {
+    .hero .wrap { grid-template-columns: 1fr; padding-top: 3rem; padding-bottom: 3rem; }
+    .cover { order: -1; } .cover img { width: 8.5rem; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stages { grid-template-columns: 1fr; }
+    .top nav { display: none; }
+    .map th:nth-child(3), .map td:nth-child(3) { display: none; }
+    .map td:first-child { white-space: normal; }
+    .stats b { font-size: 1.25rem; }
+    body { overflow-x: hidden; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><i>⌁</i>크롤링 연습 사이트</a>
+    <nav>
+      <a href="#sites">실습 사이트</a>
+      <a href="#map">장별 지도</a>
+      <a href="#stages">두 무대</a>
+      <a href="#manners">긁기 전에</a>
+      <a href="https://github.com/eminoart/ai_python_crawl">예제 코드</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">책 실습용 가상 사이트</span>
+      <h1>수집은 AI에게,<br><em>판단은 나에게.</em></h1>
+      <p class="lead">「AI에게 맡기고 검수하는 파이썬 크롤링 데이터 수집」을 따라 하며 마음껏 긁어 보는 연습장입니다. 쇼핑몰·분양 소식·뉴스·교육 회사·숙소 포털은 모두 가상이고, 상호·상품·가격·리뷰는 실습용으로 지어낸 값입니다.</p>
+      <div class="tools" aria-label="책에서 쓰는 도구"><span>Python</span><span>requests</span><span>Beautiful Soup</span><span class="key">Playwright</span><span class="key">Crawl4AI</span><span class="key">Claude Code Skill</span><span>Scrapy</span></div>
+      <div class="cta">
+        <a class="btn primary" href="#sites">실습 사이트 둘러보기 →</a>
+        <a class="btn ghost" href="https://github.com/eminoart/ai_python_crawl">GitHub 예제 코드</a>
+      </div>
+      <div class="stats">
+        <div><b>7곳</b><span>온라인 실습 사이트</span></div>
+        <div><b>115개</b><span>쇼핑몰 상품</span></div>
+        <div><b>896개</b><span>상품 리뷰</span></div>
+        <div><b>24곳</b><span>분양 단지</span></div>
+      </div>
+    </div>
+    <div class="cover"><img src="/assets/cover.jpg" alt="책 표지: AI에게 맡기고 검수하는 파이썬 크롤링 데이터 수집" width="520" height="703"></div>
+  </div>
+</div>
+
+<section id="sites">
+  <div class="wrap">
+    <div class="sec-head">
+      <small>PRACTICE SITES</small>
+      <h2>온라인 실습 사이트</h2>
+      <p>책의 각 장이 이 주소로 요청을 보냅니다. 페이지 구조를 바꾸지 않고 유지하므로 책에 실린 출력과 같은 결과를 볼 수 있습니다.</p>
+    </div>
+    <div class="grid">
+      <a class="card" href="/01/">
+        <div class="thumb t-basic"><span class="ic">⇄</span><span class="site">기본 연습 페이지</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">0·1장</span><span class="chip">HTTP</span><span class="chip">상태 코드</span></div>
+        <p>첫 요청과 응답 읽기. <code>/01</code>로 보내면 301로 <code>/01/</code>에 도착하고, 없는 주소는 404를 돌려줍니다.</p><span class="go">/01/ 열기 →</span></div>
+      </a>
+      <a class="card" href="/02/">
+        <div class="thumb t-edu"><span class="ic">✎</span><span class="site">배움다리</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">2장</span><span class="chip">HTML 구조</span><span class="chip">CSS 셀렉터</span></div>
+        <p>가상 교육 회사의 제휴 기관 강좌 안내. 스크립트 없는 정적 HTML에서 원하는 값만 집어 옵니다.</p><span class="go">/02/ 열기 →</span></div>
+      </a>
+      <a class="card" href="/03/">
+        <div class="thumb t-apt"><span class="ic">⌂</span><span class="site">가람 늘봄채 · 분양 소식</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">3·4·6장</span><span class="chip">여러 쪽</span><span class="chip">늦게 채워지는 칸</span><span class="chip">Crawl4AI</span></div>
+        <p>3쪽 목록과 단지 상세 24쪽. '잔여 세대' 칸은 페이지를 열고 1초 뒤에 <code>remaining.json</code>으로 채워집니다. 6장에서 Crawl4AI로 이 칸을 기다려 읽습니다.</p><span class="go">/03/ 열기 →</span></div>
+      </a>
+      <a class="card" href="/05/">
+        <div class="thumb t-qna"><span class="ic">?</span><span class="site">입주 문의 게시판</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">4장</span><span class="chip">숨은 API</span><span class="chip">JSON</span></div>
+        <p>받은 HTML에는 목록이 비어 있고, 스크립트가 질문 12건을 JSON으로 받아 그립니다. 개발자도구 Network 탭에서 찾아보세요.</p><span class="go">/05/ 열기 →</span></div>
+      </a>
+      <a class="card" href="/06/">
+        <div class="thumb t-stay"><span class="ic">⚿</span><span class="site">늘쉼 파트너 포털</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">5장</span><span class="chip">로그인</span><span class="chip">더 보기</span><span class="chip">Playwright</span></div>
+        <p>공개 실습 계정 <code>demo</code> / <code>demo1234</code>. 안내 창을 닫고, 늦게 뜨는 '더 보기'를 눌러 특가 37건을 모읍니다.</p><span class="go">/06/ 열기 →</span></div>
+      </a>
+      <a class="card" href="/shop/">
+        <div class="thumb t-shop"><span class="ic">🧶</span><span class="site">포근결 옷가게</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">7장·부록</span><span class="chip">페이지 넘기기</span><span class="chip">리뷰 API</span><span class="chip">Crawl4AI</span></div>
+        <p>겨울 상의 115개, 10쪽. 번호 창은 5개씩이라 번호만 따라가면 60개에서 멈춥니다. 상품마다 리뷰는 API로 20개씩.</p><span class="go">/shop/ 열기 →</span></div>
+      </a>
+      <a class="card" href="/news/">
+        <div class="thumb t-news"><span class="ic">▤</span><span class="site">아침뜰일보</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">10장</span><span class="chip">레이아웃 개편</span><span class="chip">셀렉터 깨짐</span></div>
+        <p>같은 기사 20건의 개편 전(v1)·개편 뒤(v2) 사본. 어제 되던 셀렉터가 오늘 조용히 틀리는 장면을 비교합니다.</p><span class="go">/news/ 열기 →</span></div>
+      </a>
+      <a class="card" href="https://github.com/eminoart/ai_python_crawl/tree/main/mock_server">
+        <div class="thumb t-local"><span class="ic">⚙</span><span class="site">로컬 모의 서버 (내 PC)</span></div>
+        <div class="body"><div class="chips"><span class="chip ch">8~11장</span><span class="chip">403·429</span><span class="chip">쿠키 로그인</span><span class="chip">레이아웃 전환</span></div>
+        <p>증권·채용·뉴스 페이지를 내 PC에서 띄웁니다. 차단 응답과 <code>Retry-After</code>, 세션 로그인처럼 서버가 움직여야 하는 장면은 여기서.</p><span class="go">mock_server 코드 보기 →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="map" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <small>CHAPTER MAP</small>
+      <h2>장별 실습 지도</h2>
+      <p>1부는 순서대로, 2부는 필요한 레시피부터. 서버가 실제로 동작해야 하는 장면(차단, 쿠키 로그인, 레이아웃 전환)은 내 PC에서 띄우는 로컬 모의 서버에서 합니다.</p>
+    </div>
+    <div class="tbl"><table class="map">
+      <thead><tr><th>장</th><th>배우는 것</th><th>주소</th><th>무대</th></tr></thead>
+      <tbody>
+        <tr><td>0장</td><td>작업대 차리기, 긁기 전에 지킬 것</td><td><code>/01/</code>, <code>/robots.txt</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>1장</td><td>HTTP 요청·응답, 상태 코드, 개발자도구</td><td><code>/01/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>2장</td><td>HTML 구조와 CSS 셀렉터</td><td><code>/02/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>3장</td><td>링크 따라가기, 정제, 저장</td><td><code>/03/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>4장</td><td>숨은 API와 JSON</td><td><code>/03/remaining.json</code>, <code>/05/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>5장</td><td>Playwright로 브라우저 움직이기</td><td><code>/06/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>6장</td><td>Crawl4AI로 뽑고 사람이 검수하기(동기·비동기)</td><td><code>/03/apt/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>7장</td><td>쇼핑: 상품·가격·리뷰, 마지막 쪽까지</td><td><code>/shop/</code></td><td><span class="where web">온라인</span></td></tr>
+        <tr><td>8장</td><td>금융: 주가·공시, 403·429와 동시 수집</td><td>모의 서버 <code>/stock/</code></td><td><span class="where local">내 PC</span></td></tr>
+        <tr><td>9장</td><td>채용·공공데이터: 로그인과 인증키</td><td>모의 서버 <code>/jobs/</code></td><td><span class="where local">내 PC</span></td></tr>
+        <tr><td>10장</td><td>뉴스·커뮤니티: 어제 되던 코드가 깨질 때</td><td><code>/news/</code> + 모의 서버</td><td><span class="where web">온라인</span> <span class="where local">내 PC</span></td></tr>
+        <tr><td>11장</td><td>Claude Code Skill로 에이전트에게 맡기기</td><td>모의 서버 <code>/news/</code></td><td><span class="where local">내 PC</span></td></tr>
+        <tr><td>부록</td><td>매일 돌리기, Scrapy로 옮기기</td><td><code>/shop/</code></td><td><span class="where web">온라인</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stages">
+  <div class="wrap">
+    <div class="sec-head">
+      <small>TWO STAGES</small>
+      <h2>실습 무대는 두 곳</h2>
+    </div>
+    <div class="stages">
+      <div class="stage">
+        <h3>① 온라인 연습 사이트 (지금 이곳)</h3>
+        <p>정적 페이지만 있는 연습장입니다. 1~7장·10장·부록이 이 주소로 요청합니다.</p>
+        <ul><li>로그인 서버·데이터베이스 없음(5장 로그인은 브라우저 저장소 흉내)</li><li>차단 응답(403·429)을 주지 않음</li><li>분석 스크립트·쿠키 배너·추적 코드 없음</li></ul>
+      </div>
+      <div class="stage">
+        <h3>② 로컬 모의 서버 (내 PC)</h3>
+        <p>8~11장에서 띄웁니다. 429와 <code>Retry-After</code>, 쿠키 세션 로그인, 같은 주소의 레이아웃 전환처럼 서버가 움직여야 하는 장면을 만듭니다.</p>
+        <pre>python mock_server/run.py
+# → http://localhost:8800/stock/ · /jobs/ · /news/</pre>
+        <ul><li>예제 저장소의 <code>mock_server/</code> 폴더, 자세한 실행은 각 장 첫머리 상자</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="manners" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <small>BEFORE YOU CRAWL</small>
+      <h2>긁기 전에 지킬 것</h2>
+      <p>이 사이트는 책의 실습 코드로 요청해도 됩니다. 실제 사이트에서도 같은 습관을 지켜 주세요.</p>
+    </div>
+    <div class="rules">
+      <div class="rule"><span class="n">1</span><b>robots.txt 먼저</b><span>사이트 주인의 뜻을 적은 안내문입니다. <a href="/robots.txt">이 사이트의 robots.txt</a></span></div>
+      <div class="rule"><span class="n">2</span><b>요청 사이 1초 이상</b><span>서버에 부담을 주지 않게 쉬어 가며 요청합니다.</span></div>
+      <div class="rule"><span class="n">3</span><b>이용약관 확인</b><span>수집·이용 조건은 사이트마다 다릅니다.</span></div>
+      <div class="rule"><span class="n">4</span><b>개인정보는 모으지 않기</b><span>공개돼 있어도 닉네임·연락처는 수집하지 않습니다.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>「AI에게 맡기고 검수하는 파이썬 크롤링 데이터 수집」 실습 사이트 · 이민호·이진범</span>
+    <span><a href="https://github.com/eminoart/ai_python_crawl">예제 코드 (MIT)</a> · 모든 상호·상품·가격·리뷰·기사는 가상입니다</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -14,6 +14,8 @@ import random
 import shutil
 from datetime import date, timedelta
 from pathlib import Path
+from string import Template
+from urllib.parse import quote
 
 SEED = 7
 PRODUCT_TOTAL = 115
@@ -425,37 +427,182 @@ def average(reviews):
 
 # ---- HTML -----------------------------------------------------------
 
-STYLE = """\
-  body { font-family: system-ui, sans-serif; max-width: 48rem; \
-margin: 0 auto; padding: 0 1rem; line-height: 1.6; color: #222; }
-  header { border-bottom: 1px solid #ddd; }
-  .logo a { color: inherit; text-decoration: none; font-weight: bold; }
-  .product-list { list-style: none; padding: 0; display: grid; \
-grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .6rem; }
-  .product { border: 1px solid #ccc; border-radius: 6px; \
-padding: .5rem .75rem; }
-  .product p { margin: .15rem 0; font-size: .9rem; }
-  .price del { color: #888; margin-right: .3rem; }
-  .price .now { color: #c0392b; }
-  .price .rate { color: #c0392b; font-size: .85rem; margin-left: .3rem; }
-  .rating { color: #555; }
-  .badge { display: inline-block; background: #555; color: #fff; \
-font-size: .75rem; padding: 0 .4rem; border-radius: 4px; margin-left: .3rem; }
-  .pager { margin: 1rem 0; }
-  .pager a, .pager strong { margin-right: .6rem; }
+def svg_url(viewbox, shapes):
+    """SVG 그림을 CSS url(…) 값으로(그림 파일·외부 주소 없이)."""
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' "
+           f"viewBox='{viewbox}'>{shapes}</svg>")
+    return ('url("data:image/svg+xml,'
+            + quote(svg, safe=" /='(),.-;") + '")')
+
+
+# 상품 사진: assets/img/shop/<상품>.webp(make_images.py가 만든 가상 사진)
+# 사진이 오기 전에는 상품 번호 끝자리마다 다른 바탕색을 깐다
+SWEATER = ("M32 14 43 10Q50 18 57 10L68 14Q80 18 84 34L92 80 82 83 74 "
+           "44V90H26V44L18 83 8 80 16 34Q20 18 32 14Z")
+PHOTO_BG = ["#efe6dc", "#e8eef2", "#f6e3dc", "#eef0e6", "#f3ece2",
+            "#e9e6f0", "#f7efe0", "#e6efec", "#f2e8e8", "#ececec"]
+IMG_DIR = "/assets/img"
+
+
+def photo_css(products):
+    """이 쪽에 나오는 상품의 사진 자리(목록 카드와 상세가 같은 사진)."""
+    return "".join(
+        f'  [data-product-id="{p["id"]}"] {{ --pic: '
+        f'url("{IMG_DIR}/shop/{p["id"]}.webp"); '
+        f'--bg: {PHOTO_BG[int(p["id"][-1])]}; }}\n' for p in products)
+
+
+ICONS = svg_url("0 0 96 24", (
+    "<g fill='none' stroke='#2b2622' stroke-width='1.8' "
+    "stroke-linecap='round' stroke-linejoin='round'>"
+    "<circle cx='10' cy='10' r='6'/><path d='m15 15 5 5'/>"
+    "<path d='M48 20s-8-5-8-10a4.2 4.2 0 0 1 8-2 4.2 4.2 0 0 1 8 2c0 "
+    "5-8 10-8 10z'/><path d='M76 8h14l-1.5 13h-11zM79 8a4 4 0 0 1 8 0'/>"
+    "</g>"))
+LOGO = svg_url("0 0 40 40", (
+    "<rect width='40' height='40' rx='12' fill='#ff6f61'/>"
+    f"<path transform='translate(6 7) scale(.28)' d='{SWEATER}' "
+    "fill='#fff5ec'/><path d='M14 28h12' stroke='#ff6f61' "
+    "stroke-width='1.6' stroke-dasharray='2 2'/>"))
+STYLE = Template("""\
+  :root { --coral: #ff6f61; --coral-dark: #e4574a; --ink: #2b2622; \
+--muted: #8a7f76; --line: #eee6dc; --beige: #f6efe6; \
+--pad: max(1rem, calc(50% - 35rem)); --bg: #f3ece2; --pic: none; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Pretendard, "Apple SD Gothic Neo", \
+"Malgun Gothic", "Noto Sans KR", NanumBarunGothic, system-ui, sans-serif; \
+line-height: 1.6; color: var(--ink); background: #fff; \
+border-top: 5px solid var(--coral); -webkit-font-smoothing: antialiased; }
+  header { position: sticky; top: 0; z-index: 10; display: flex; \
+flex-wrap: wrap; align-items: center; gap: .4rem 1rem; min-height: 66px; \
+padding: .4rem var(--pad); background: rgba(255, 255, 255, .96); \
+border-bottom: 1px solid var(--line); \
+box-shadow: 0 4px 18px rgba(43, 38, 34, .06); }
+  body:has(.product-detail) > header { position: relative; }
+  header::after { content: ""; width: 96px; height: 24px; \
+margin-left: auto; background: $icons center / contain no-repeat; }
+  header p { margin: 0; }
+  .logo { display: flex; align-items: center; gap: .55rem; \
+color: var(--muted); font-size: .8rem; }
+  .logo::before { content: ""; width: 38px; height: 38px; flex: none; \
+background: $logo center / contain no-repeat; }
+  .logo a { color: var(--ink); text-decoration: none; font-weight: 800; \
+font-size: 1.3rem; letter-spacing: -.03em; }
+  header > p:not(.logo) a { display: inline-block; \
+padding: .3rem .85rem; border: 1px solid var(--line); \
+border-radius: 999px; color: var(--ink); font-size: .85rem; \
+text-decoration: none; background: var(--beige); }
+  main { max-width: 72rem; margin: 0 auto; padding: 1.75rem 1rem 3rem; }
+  main > h1 { margin: .3rem 0 .4rem; font-size: clamp(1.5rem, 4vw, 2rem); \
+letter-spacing: -.03em; }
+  main > h1:first-child:not(#page-title) { min-height: 13rem; \
+margin: 0 0 1.5rem; padding: 2.5rem 2rem; border-radius: 24px; \
+color: #3a2a20; font-size: clamp(1.8rem, 6vw, 2.8rem); \
+background: linear-gradient(90deg, rgba(255, 248, 242, .92), \
+rgba(255, 248, 242, .55) 45%, rgba(255, 248, 242, 0) 70%), \
+url("/assets/img/hero/shop.webp") center / cover no-repeat, #f6efe6; }
+  main > p { color: #5d544c; }
+  .category-link { display: inline-block; margin-right: .4rem; \
+padding: .8rem 1.6rem; border-radius: 999px; background: var(--coral); \
+color: #fff; font-weight: 800; text-decoration: none; \
+box-shadow: 0 10px 22px rgba(255, 111, 97, .32); }
+  .category-link:hover { background: var(--coral-dark); }
+  .total { margin: 0 0 1.4rem; padding-bottom: .9rem; \
+border-bottom: 2px solid var(--ink); color: var(--muted); \
+font-size: .9rem; }
+  .product-list { list-style: none; margin: 0; padding: 0; display: grid; \
+grid-template-columns: repeat(auto-fill, minmax(min(12.5rem, 44%), 1fr)); \
+gap: 2rem 1rem; }
+  .product { position: relative; padding: 0; border: 0; }
+  .product::before, .product-detail::before { content: ""; display: block; \
+aspect-ratio: 4 / 5; border-radius: 14px; \
+background: var(--pic) center / cover no-repeat, var(--bg); \
+transition: filter .2s ease; }
+  .product:hover::before { filter: brightness(.95) saturate(1.05); }
+  .product:has(.soldout)::before, .product-detail:has(.soldout)::before { \
+filter: grayscale(.8) opacity(.6); }
+  .product .name { display: block; margin-top: .8rem; color: var(--ink); \
+font-size: .93rem; line-height: 1.45; text-decoration: none; }
+  .product .name:hover { text-decoration: underline; }
+  .product p { margin: .25rem 0; font-size: .9rem; }
+  .price { display: flex; flex-wrap: wrap; align-items: baseline; \
+gap: 0 .35rem; font-variant-numeric: tabular-nums; }
+  .price del { flex-basis: 100%; order: 0; color: #b3a99f; \
+font-size: .8rem; }
+  .price .rate { order: 1; color: var(--coral); font-size: 1.05rem; \
+font-weight: 800; }
+  .price .now { order: 2; color: var(--ink); font-size: 1.05rem; \
+font-weight: 800; }
+  .rating { color: var(--muted); font-size: .8rem !important; }
+  .rating .score { color: #f59e0b; font-weight: 700; margin-right: .2rem; }
+  .badge { display: inline-block; padding: .15rem .55rem; \
+border-radius: 6px; background: var(--ink); color: #fff; \
+font-size: .75rem; font-weight: 700; }
+  .product .badge { position: absolute; top: .7rem; left: .7rem; \
+z-index: 2; }
+  .pager { display: flex; flex-wrap: wrap; justify-content: center; \
+gap: .4rem; margin: 3rem 0 .6rem; }
+  .pager a, .pager strong { display: inline-flex; align-items: center; \
+justify-content: center; min-width: 2.5rem; height: 2.5rem; \
+padding: 0 .8rem; border: 1px solid var(--line); border-radius: 999px; \
+background: #fff; color: var(--ink); font-size: .92rem; \
+text-decoration: none; font-variant-numeric: tabular-nums; }
+  .pager a:hover { border-color: var(--coral); color: var(--coral); }
+  .pager .current { background: var(--ink); border-color: var(--ink); \
+color: #fff; }
+  .pager .prev, .pager .next { background: var(--beige); font-weight: 700; }
+  .page-info { margin: 0; text-align: center; color: var(--muted); \
+font-size: .85rem; }
+  .product-detail { position: relative; display: flow-root; }
+  .product-detail::before { float: left; width: min(100%, 26rem); \
+margin: 0 2.5rem 1.5rem 0; }
+  .product-detail .category { display: inline-block; margin: .2rem 0 0; \
+padding: .1rem .65rem; border-radius: 999px; background: #ffe9e4; \
+color: var(--coral-dark); font-size: .8rem; font-weight: 700; }
+  .product-detail h1 { margin: .5rem 0 .6rem; \
+font-size: clamp(1.4rem, 4vw, 1.9rem); letter-spacing: -.03em; }
+  .product-detail .badge { margin-bottom: .6rem; }
+  .product-detail > .price { margin: 0 0 1.2rem; padding-bottom: 1.2rem; \
+border-bottom: 1px solid var(--line); }
+  .product-detail > .price .rate, .product-detail > .price .now { \
+font-size: 1.6rem; }
   dl.info { display: grid; grid-template-columns: 5rem 1fr; \
-gap: .25rem .75rem; }
-  dl.info dt { font-weight: bold; }
-  .review-list { list-style: none; padding: 0; }
-  .review { border-top: 1px solid #eee; padding: .5rem 0; }
-  .review .stars { color: #e67e22; margin-right: .5rem; }
-  .review .date, .review .option { color: #666; font-size: .85rem; \
-margin-right: .5rem; }
-  .review .body { margin: .2rem 0 0; }
-  #more-reviews { display: block; width: 100%; padding: .6rem; \
-font-size: 1rem; margin: 1rem 0; }
-  footer { margin-top: 2rem; color: #666; font-size: .85rem; \
-border-top: 1px solid #ddd; }"""
+gap: .55rem .75rem; margin: 0 0 1.5rem; font-size: .92rem; }
+  dl.info dt { color: var(--muted); font-weight: 600; }
+  dl.info dd { margin: 0; }
+  .description, .reviews { clear: both; margin-top: 1rem; \
+padding-top: 1.5rem; border-top: 8px solid var(--beige); }
+  .description h2, .reviews h2 { margin: 0 0 .8rem; font-size: 1.2rem; }
+  .description p { color: #4a423b; line-height: 1.8; }
+  .review-summary { display: inline-block; margin: 0 0 1rem; \
+padding: .6rem 1.1rem; border-radius: 14px; background: var(--beige); }
+  .review-summary .avg { color: var(--coral); font-size: 1.5rem; \
+font-weight: 800; vertical-align: -2px; }
+  .review-summary .count { font-weight: 700; }
+  .review-list { list-style: none; padding: 0; margin: 0; }
+  .review { padding: 1rem 0; border-top: 1px solid var(--line); }
+  .review .stars { margin-right: .5rem; color: #f5a524; \
+letter-spacing: .05em; }
+  .review .date, .review .option { margin-right: .5rem; \
+color: var(--muted); font-size: .82rem; }
+  .review .option { padding: .05rem .5rem; border-radius: 6px; \
+background: var(--beige); }
+  .review .body { margin: .45rem 0 0; color: #3b342e; }
+  .review-list .empty { padding: 2rem 0; color: var(--muted); \
+text-align: center; }
+  #more-reviews { display: block; width: 100%; margin: 1rem 0; \
+padding: .85rem; border: 1px solid var(--ink); border-radius: 12px; \
+background: #fff; color: var(--ink); font: inherit; font-weight: 700; \
+cursor: pointer; }
+  #more-reviews:hover { background: var(--ink); color: #fff; }
+  footer { margin-top: 2rem; padding: 2rem var(--pad) 2.4rem; \
+color: #bdb2a7; font-size: .82rem; background: #2b2622; \
+border-top: 0; }
+  footer::before { content: ""; display: block; width: 30px; \
+height: 30px; margin-bottom: .6rem; \
+background: $logo center / contain no-repeat; }
+  footer p { margin: 0; }
+""").substitute(icons=ICONS, logo=LOGO)
 
 FOOTER = f"""<footer>
   <p>이 책의 7장·부록 실습 페이지입니다.
@@ -464,7 +611,7 @@ FOOTER = f"""<footer>
 </footer>"""
 
 
-def page(title, body, script=""):
+def page(title, body, script="", products=()):
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -473,12 +620,13 @@ def page(title, body, script=""):
 <title>{title} | {SHOP_NAME}</title>
 <style>
 {STYLE}
-</style>
+{photo_css(products)}</style>
 </head>
 <body>
 {body}
 {FOOTER}
-{script}</body>
+{script}<script src="/assets/home-link.js" defer></script>
+</body>
 </html>
 """
 
@@ -560,7 +708,7 @@ def list_page(number, last, products):
   </ul>
 {pager_html(number, last)}
 </main>"""
-    return page(f"겨울 상의 {number}쪽", body)
+    return page(f"겨울 상의 {number}쪽", body, products=products)
 
 
 DETAIL_SCRIPT = """<script>
@@ -653,7 +801,7 @@ def detail_page(product, list_number):
     </section>
   </article>
 </main>"""
-    return page(product["name"], body, DETAIL_SCRIPT)
+    return page(product["name"], body, DETAIL_SCRIPT, [product])
 
 
 def index_page(last):

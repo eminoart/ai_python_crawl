@@ -3,7 +3,7 @@ $ (ch05/auth.json 내용, 실습 계정 demo의 가짜 로그인 표시)
   "cookies": [],
   "origins": [
     {
-      "origin": "https://crawlingstudy-dd3c9.web.app",
+      "origin": "https://ai-python-crawl.vercel.app",
       "localStorage": [
         {
           "name": "partner_login",

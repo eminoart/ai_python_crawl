@@ -2,7 +2,7 @@
 
   python route_to_local.py http://127.0.0.1:8763 ch03/collect_all.py
 
-requests.Session에 어댑터를 달아 https://crawlingstudy-dd3c9.web.app/…
+requests.Session에 어댑터를 달아 https://ai-python-crawl.vercel.app/…
 요청을 http://127.0.0.1:8763/…로 보낸다. 스크립트의 주소 상수·출력은
 그대로라 출력에는 배포 주소가 찍힌다(hosts 파일로 돌리는 것과 같은 효과).
 독자가 쓰는 파일이 아니다(코드 검증관용).
@@ -13,7 +13,7 @@ import sys
 import requests
 from requests.adapters import HTTPAdapter
 
-DEPLOYED = "https://crawlingstudy-dd3c9.web.app"
+DEPLOYED = "https://ai-python-crawl.vercel.app"
 
 
 class LocalAdapter(HTTPAdapter):

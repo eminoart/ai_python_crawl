@@ -17,7 +17,7 @@ def scrape_weekly_deals():
         page = context.new_page()
 
         # 2. 페이지 이동
-        page.goto("https://crawlingstudy-dd3c9.web.app/06/")
+        page.goto("https://ai-python-crawl.vercel.app/06/")
 
         # 3. 안내 팝업 모달이 띄워져 있다면 닫기 (클릭 방해 방지)
         notice_close_btn = page.locator("#notice-close")

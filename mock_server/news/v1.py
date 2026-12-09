@@ -9,18 +9,79 @@
 """
 from html import escape
 
-from mock_server.news.common import (comments_script, link, news_page,
-                                     plain_time)
-from mock_server.web import STYLE
+from mock_server.news.common import (NEWS_STYLE, comments_script, link,
+                                     news_page, photo_rules, plain_time)
 
-V1_STYLE = STYLE + """
-.news-list { list-style: none; padding: 0; }
-.news-item { border-bottom: 1px solid #ddd; padding: 8px 0; }
-.news-item h2 { font-size: 1.15em; margin: 0; }
-.info span { margin-right: 8px; color: #666; font-size: 0.9em; }
-aside { margin-top: 24px; background: #f7f7f7; padding: 8px 16px; }
-.comment { border-bottom: 1px solid #eee; padding: 4px 0; }
-"""
+V1_STYLE = NEWS_STYLE + """
+main { background: #fff; border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line); }
+.section-title { margin: 0 0 4px; padding-bottom: 10px; font-size: 1.5em;
+  border-bottom: 3px solid var(--ink); }
+.section-title::before { content: ""; display: inline-block; width: 10px;
+  height: 22px; margin-right: 10px; vertical-align: -3px;
+  background: var(--red); }
+.total { margin: 8px 0 4px; color: var(--muted); font-size: .88em; }
+.news-list { list-style: none; padding: 0; margin: 0; }
+.news-item { display: flow-root; padding: 18px 0;
+  border-bottom: 1px solid var(--line); }
+.news-item::before { content: ""; float: right; width: 168px;
+  aspect-ratio: 16 / 10; margin: 4px 0 6px 18px; border-radius: 3px;
+  background: var(--pic, var(--photo) center bottom / 92% no-repeat),
+  var(--sky); }
+.news-item h2 { margin: 0 0 6px; font-size: 1.22em; line-height: 1.45;
+  font-family: "Noto Serif KR", "Nanum Myeongjo", NanumMyeongjo,
+  AppleMyungjo, Batang, serif; font-weight: 800; }
+.summary { margin: 0 0 8px; color: #4b5060; font-size: .94em; }
+.info { margin: 0; font-size: .85em; }
+.info span { margin-right: 10px; color: var(--muted); }
+.info .category { color: var(--navy); font-weight: 700; }
+.info .comment-count { color: var(--red); }
+nav.pager { display: flex; justify-content: center; gap: 4px;
+  margin: 28px 0 0; }
+nav.pager a, nav.pager strong { min-width: 34px; padding: 4px 10px;
+  border: 1px solid #cfd3da; text-align: center; font-size: .92em;
+  background: #fff; }
+nav.pager strong { background: var(--navy); border-color: var(--navy);
+  color: #fff; }
+.news-article, .related, .comments { max-width: 760px;
+  margin-left: auto; margin-right: auto; }
+.news-article { padding-bottom: 8px; }
+.news-article .category { display: inline-block; margin: 0 0 8px;
+  padding: 2px 10px; background: var(--navy); color: #fff;
+  font-size: .8em; font-weight: 700; }
+.headline { margin: 0 0 14px; font-size: 2em; line-height: 1.35;
+  letter-spacing: -.03em; font-family: "Noto Serif KR", "Nanum Myeongjo",
+  NanumMyeongjo, AppleMyungjo, Batang, serif; font-weight: 800; }
+.byline { margin: 0 0 22px; padding: 8px 0; color: var(--muted);
+  font-size: .88em; border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--line); }
+.byline span { margin-right: 12px; }
+.article-body { font-size: 1.1em; line-height: 1.9; font-family:
+  "Noto Serif KR", "Nanum Myeongjo", NanumMyeongjo, AppleMyungjo,
+  Batang, serif; }
+.article-body::before { content: ""; display: block; aspect-ratio: 16 / 8;
+  margin-bottom: 20px; background: var(--pic, var(--photo) center bottom
+  / auto 86% no-repeat), var(--sky); }
+.copyright { color: var(--muted); font-size: .82em; }
+aside { margin-top: 28px; padding: 6px 18px 10px; background: #f6f6f3;
+  border-top: 3px solid var(--navy); }
+aside h2 { font-size: 1.05em; }
+aside li { margin: 4px 0; }
+.comments { margin-top: 28px; }
+.comments h2 { font-size: 1.1em; padding-bottom: 8px;
+  border-bottom: 2px solid var(--ink); }
+.comments .count { color: var(--red); }
+.comment-list { list-style: none; padding: 0; }
+.comment { padding: 10px 0; border-bottom: 1px solid #eee; }
+.comment .nick { font-weight: 700; }
+.comment .time { color: var(--muted); font-size: .85em; }
+.comment .text { margin: 4px 0; }
+.comment .likes { color: var(--muted); font-size: .82em; }
+@media (max-width: 640px) {
+  .news-item::before { width: 104px; margin-left: 12px; }
+  .headline { font-size: 1.55em; }
+}
+""" + photo_rules("[data-article-id")
 
 
 def item(article, links, comment_count):
