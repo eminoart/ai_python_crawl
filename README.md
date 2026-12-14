@@ -119,3 +119,9 @@ python ch00/check_env.py
 ## 라이선스
 
 MIT. [`LICENSE`](LICENSE)를 봅니다.
+
+### 함께 쓰는 소프트웨어
+
+6장 이후 예제는 Crawl4AI(Apache-2.0)를 씁니다. Crawl4AI 라이선스의 표기 조건에 따라 아래 문장을 적습니다.
+
+This product includes software developed by UncleCode (https://x.com/unclecode) as part of the Crawl4AI project (https://github.com/unclecode/crawl4ai).
