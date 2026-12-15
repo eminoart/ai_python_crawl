@@ -49,15 +49,30 @@ def salary_bands(jobs):
     return bands[bands["공고"] > 0]  # 공고가 없는 구간은 뺌
 
 
-def draw_salary(bands, count):
+def band_text(jobs, bands, unit=""):
+    """구간 이름 → 범위 글자. 끝값이 '이상' 공고의 하한이면(상한을 밝힌
+    공고로는 닿지 않으면) 상한을 지어내지 않고 '이상'으로 적는다."""
+    bins = pd.cut(jobs["경력_최소"], BINS, labels=LABELS)
+    known = jobs.groupby(bins, observed=False)["연봉_최대"].max()
+    texts = {}
+    for name, (low, high, _) in bands.iterrows():
+        if pd.isna(known.get(name)) or known[name] < high:  # 상한 미공개
+            span = f"{low:,}~{high:,}" if low < high else f"{high:,}"
+            texts[name] = f"{span}{unit} 이상"
+        else:
+            texts[name] = f"{low:,}~{high:,}{unit}"
+    return texts
+
+
+def draw_salary(bands, count, texts):
     fig, ax = plt.subplots(figsize=(8, 5))
     x = range(len(bands))
     ax.bar(x, bands["높음"] - bands["낮음"], bottom=bands["낮음"],
            width=0.5, color="tab:blue", alpha=0.5)
     for column in ["낮음", "높음"]:  # 끝점. 1건 구간은 막대 없이 점만
         ax.scatter(x, bands[column], color="tab:blue", zorder=3)
-    for i, (low, high, n) in enumerate(bands.itertuples(index=False)):
-        ax.annotate(f"{low:,}~{high:,}\n({n}건)", (i, high),
+    for i, (name, (low, high, n)) in enumerate(bands.iterrows()):
+        ax.annotate(f"{texts[name]}\n({n}건)", (i, high),
                     xytext=(0, 6), textcoords="offset points",  # 점 위
                     ha="center", va="bottom", fontsize=9)
     ax.set_xticks(list(x), bands.index)
@@ -90,9 +105,10 @@ def main():
     bands = salary_bands(jobs)
     reasons = " · ".join(f"{why} {n}건" for why, n in dropped.items())
     print(f"연봉(검수 통과 {len(jobs)}건, {reasons} 제외):")
-    print("  " + " · ".join(f"{name} {low:,}~{high:,}만 원({n}건)"
-                            for name, (low, high, n) in bands.iterrows()))
-    draw_salary(bands, len(jobs))
+    texts = band_text(jobs, bands, "만 원")
+    print("  " + " · ".join(f"{name} {texts[name]}({n}건)"
+                            for name, (_, _, n) in bands.iterrows()))
+    draw_salary(bands, len(jobs), band_text(jobs, bands))
     print("저장:", SKILLS_PATH.name, SALARY_PATH.name)
 
 
